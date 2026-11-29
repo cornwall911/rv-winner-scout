@@ -1815,17 +1815,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLSSYDPB",
-    "title": "Starlink Mini Magnetic Roof Car Mount with Built-In Booster &amp; 3m Cable",
-    "type": "winner",
-    "score": 82.55,
-    "price": 119.99,
-    "bsr": 119249,
-    "image_url": "https://m.media-amazon.com/images/I/71xnsW93bVL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSSYDPB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDYPV2HV",
     "title": "RV Tankless Water Heater, Propane gas, 12V DC, CSA Certified",
     "type": "winner",
@@ -1870,17 +1859,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HB9V7Q2D",
-    "title": "75 x 33&quot; RV Door Cover, Magnetic RV Door Insulated Cover for Winter",
-    "type": "winner",
-    "score": 82.5,
-    "price": 37.99,
-    "bsr": 15962,
-    "image_url": "https://m.media-amazon.com/images/I/81ctQfvQ8CL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HB9V7Q2D",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H1Q4CX8C",
     "title": "12V 12000 BTU Split Truck Air Conditioner, Super Quiet Fast Cooling DC Parking AC for Semi Truck, RV, Camper, Construction Ve",
     "type": "winner",
@@ -1911,6 +1889,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Nam45vuFL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK6MY2RV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLSSYDPB",
+    "title": "Starlink Mini Magnetic Roof Car Mount with Built-In Booster &amp; 3m Cable",
+    "type": "winner",
+    "score": 82.35,
+    "price": 119.99,
+    "bsr": 131429,
+    "image_url": "https://m.media-amazon.com/images/I/71xnsW93bVL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSSYDPB",
     "walmart_url": null
   },
   {
@@ -2692,6 +2681,17 @@
     "bsr": 14713,
     "image_url": "https://m.media-amazon.com/images/I/71NT0jB6UvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H798WNYX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HB9V7Q2D",
+    "title": "75 x 33&quot; RV Door Cover, Magnetic RV Door Insulated Cover for Winter",
+    "type": "winner",
+    "score": 80.05,
+    "price": 37.99,
+    "bsr": 19815,
+    "image_url": "https://m.media-amazon.com/images/I/81ctQfvQ8CL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HB9V7Q2D",
     "walmart_url": null
   },
   {
@@ -5838,6 +5838,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61sdfKSCcOL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5BTXSVN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGF44YWX",
+    "title": "LUHLEE 218 LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
+    "type": "should_test",
+    "score": 71.4,
+    "price": 43.69,
+    "bsr": 10831,
+    "image_url": "https://m.media-amazon.com/images/I/911x20YVNEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF44YWX",
     "walmart_url": null
   },
   {
@@ -16302,17 +16313,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGF44YWX",
-    "title": "LUHLEE 218 LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
-    "type": "candidate",
-    "score": 61.75,
-    "price": 43.69,
-    "bsr": 12675,
-    "image_url": "https://m.media-amazon.com/images/I/911x20YVNEL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF44YWX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6V2T6GW",
     "title": "Magnetic Solar Lights Outdoor, 600LM 92 LED Solar Motion Light for RV Shed | 360° Rotatable Head, Solar+USB Charging, Strong",
     "type": "candidate",
@@ -16632,6 +16632,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 59.9,
+    "price": 269.0,
+    "bsr": 127194,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBBH8BVD",
     "title": "Roomark Loveseat Recliner with Massage and Heat, Wall Hugger Manual Recline Sofa for RV,Home Theater Seating,Living Room,Smal",
     "type": "candidate",
@@ -16673,17 +16684,6 @@
     "bsr": 167095,
     "image_url": "https://m.media-amazon.com/images/I/71gARxbwm5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HG162QQL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 59.55,
-    "price": 269.0,
-    "bsr": 85347,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
@@ -18521,17 +18521,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/716qEK9+KrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNK18FSS",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDYZL8XJ",
-    "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover, Gray, 31.5 ft | Adjustable Straps, UV Rain Snow Protection, Foldable Stor",
-    "type": "candidate",
-    "score": 55.0,
-    "price": 99.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71mC4O1Wn9L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDYZL8XJ",
     "walmart_url": null
   },
   {
@@ -20600,6 +20589,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61fGYV33mKL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHFDH2P5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDYZL8XJ",
+    "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover, Gray, 31.5 ft",
+    "type": "candidate",
+    "score": 52.15,
+    "price": 109.0,
+    "bsr": 12415,
+    "image_url": "https://m.media-amazon.com/images/I/71mC4O1Wn9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDYZL8XJ",
     "walmart_url": null
   },
   {
@@ -23892,17 +23892,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPSWLB37",
-    "title": "RV Antenna Amplified Roof Mount 4K 1080P for All TVs, 10m Cable",
-    "type": "candidate",
-    "score": 49.0,
-    "price": 59.49,
-    "bsr": 259113,
-    "image_url": "https://m.media-amazon.com/images/I/71-c-RcYpgL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPSWLB37",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDNRJWGW",
     "title": "Glooglitter 3 ft RV Heated Sewer Hose Cover, Black | RV Sewer Hose Kit, -20°F RVs Heated Waste Discharge Hosepipe Sleeve, Win",
     "type": "candidate",
@@ -26400,6 +26389,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H73WKJVX",
+    "title": "Antenna Replacement for Furrion Back Up RV Camera",
+    "type": "candidate",
+    "score": 47.0,
+    "price": 6.99,
+    "bsr": 1208708,
+    "image_url": "https://m.media-amazon.com/images/I/61vIl1CBcUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H73WKJVX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HG4FZ6DN",
     "title": "BBTO RV Water Inlet Funnel 4.72 Inch Wide Mouth Fresh Water Filler, White | Travel Trailer Essentials Accessories, Quick Fill",
     "type": "candidate",
@@ -26752,6 +26752,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPSWLB37",
+    "title": "RV Antenna Amplified Roof Mount 4K 1080P for All TVs, 10m Cable",
+    "type": "candidate",
+    "score": 46.55,
+    "price": 59.49,
+    "bsr": 500154,
+    "image_url": "https://m.media-amazon.com/images/I/71-c-RcYpgL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPSWLB37",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H38K4GNV",
     "title": "4&quot; x 20FT RV Underbelly Tape, Waterproof Flexible Belly Repair Tape with Permanent Adhesive, Seal Tears for Mobile Home Camper Travel Trailer (Black)",
     "type": "candidate",
@@ -26771,17 +26782,6 @@
     "bsr": 42891,
     "image_url": "https://m.media-amazon.com/images/I/718PS78I1qL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGKPYXLZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HB4BXHC5",
-    "title": "RV TV Antenna Roof Mounted, Portable RV Antenna for Camper，Black",
-    "type": "candidate",
-    "score": 46.5,
-    "price": 66.99,
-    "bsr": 889565,
-    "image_url": "https://m.media-amazon.com/images/I/71VFmRxMiFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HB4BXHC5",
     "walmart_url": null
   },
   {
@@ -27068,6 +27068,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51o6PMQl-XL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9LJH38P",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HB4BXHC5",
+    "title": "RV TV Antenna Roof Mounted, Portable RV Antenna for Camper，Black",
+    "type": "candidate",
+    "score": 46.25,
+    "price": 66.99,
+    "bsr": 1015354,
+    "image_url": "https://m.media-amazon.com/images/I/71VFmRxMiFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HB4BXHC5",
     "walmart_url": null
   },
   {
@@ -28124,17 +28135,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61CD9YFsAwL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7W7D5JG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H73WKJVX",
-    "title": "Antenna Replacement for Furrion Back Up RV Camera",
-    "type": "candidate",
-    "score": 45.5,
-    "price": 6.99,
-    "bsr": 1171928,
-    "image_url": "https://m.media-amazon.com/images/I/61vIl1CBcUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H73WKJVX",
     "walmart_url": null
   },
   {
@@ -33770,17 +33770,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HS52BQR4",
-    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
-    "type": "candidate",
-    "score": 38.5,
-    "price": 287.36,
-    "bsr": 492905,
-    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7BDRTW8",
     "title": "RV Entry Door 26&quot; W x 36&quot; H Camper Teardrop Door for Driver Side | Aluminum Alloy Teardrop Trailer Door with Tempered Glass a",
     "type": "candidate",
@@ -35255,6 +35244,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HS52BQR4",
+    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
+    "type": "candidate",
+    "score": 35.75,
+    "price": 287.4,
+    "bsr": 686546,
+    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF52GPDX",
     "title": "2.5&quot; USA Black American Flag Hitch Cover",
     "type": "candidate",
@@ -36454,6 +36454,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNX3H851",
+    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
+    "type": "candidate",
+    "score": 33.5,
+    "price": 64.99,
+    "bsr": 1543665,
+    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4QHVDSH",
     "title": "Propane Tank Base Stabilizer Tray 12.6 Inch Gas Cylinder Holder Stand | Black PP Gas Tank Storage Base for Home and RV Use",
     "type": "candidate",
@@ -36781,17 +36792,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MlVDc5xuL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKS5XL75",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNX3H851",
-    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
-    "type": "candidate",
-    "score": 32.8,
-    "price": 64.99,
-    "bsr": 1410948,
-    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
     "walmart_url": null
   },
   {
@@ -37697,6 +37697,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPDNKLS5",
+    "title": "KYX Snowmobile Dolly with 1750 LBS Capacity,Heavy Duty Snowmobile Dolly Set",
+    "type": "candidate",
+    "score": 31.5,
+    "price": 50.99,
+    "bsr": 14155,
+    "image_url": "https://m.media-amazon.com/images/I/71qgXC4yb9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPDNKLS5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF83G56S",
     "title": "50&quot; RV Awning Inner Drive Arm Fit for Solera Regal 69&quot; Awning Arm Assembly Fit 50&quot;x1.75&quot; Black Aluminum Rail Anti-Rust Powder-Coated 383152 Awning Replacement Arm",
     "type": "candidate",
@@ -37936,17 +37947,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61UHkPRLouL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGM4QGGK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPDNKLS5",
-    "title": "KYX Snowmobile Dolly with 1750 LBS Capacity,Heavy Duty Snowmobile Dolly Set",
-    "type": "candidate",
-    "score": 31.0,
-    "price": 50.99,
-    "bsr": 18887,
-    "image_url": "https://m.media-amazon.com/images/I/71qgXC4yb9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPDNKLS5",
     "walmart_url": null
   },
   {
@@ -39094,17 +39094,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9NZNYXZ",
-    "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
-    "type": "candidate",
-    "score": 27.95,
-    "price": 14.24,
-    "bsr": 8290,
-    "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGWWKMB3",
     "title": "The 81360 Interior LED Dome Light,1000 Lumens,6000K White Light",
     "type": "candidate",
@@ -39278,6 +39267,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61lU4s6S9mL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMC8XD48",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9NZNYXZ",
+    "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
+    "type": "candidate",
+    "score": 27.2,
+    "price": 14.24,
+    "bsr": 10285,
+    "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
     "walmart_url": null
   },
   {
@@ -40513,17 +40513,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ7K7RLH",
-    "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
-    "type": "candidate",
-    "score": 17.7,
-    "price": 26.88,
-    "bsr": 277425,
-    "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H4PTCT91",
     "title": "[2 PACK] W10407212 Refrigerator Door Gasket Replacement Compatible with Whirlpool, Maytag, KitchenAid Refrigerator Door Seal, Replaces Part Number W10407146 W10873938 2683744 Fridge Door Gasket",
     "type": "candidate",
@@ -40565,6 +40554,17 @@
     "bsr": 14884,
     "image_url": "https://m.media-amazon.com/images/I/61Dz-8w1PdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4D8ZM13",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ7K7RLH",
+    "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
+    "type": "candidate",
+    "score": 17.45,
+    "price": 26.88,
+    "bsr": 175994,
+    "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
     "walmart_url": null
   },
   {
