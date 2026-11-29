@@ -495,6 +495,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFMSXN93",
+    "title": "AUTO-VOX Solar Wireless Backup Camera, 1 Minute DIY Install, 5&quot; HD Monito",
+    "type": "winner",
+    "score": 89.35,
+    "price": 103.99,
+    "bsr": 14293,
+    "image_url": "https://m.media-amazon.com/images/I/71RCj5626sL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFMSXN93",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKYXJH9L",
     "title": "8KW Diesel Heater, 12V/24V Parking Heater with App Control and LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
     "type": "winner",
@@ -858,17 +869,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFMSXN93",
-    "title": "AUTO-VOX Solar Wireless Backup Camera, 1 Minute DIY Install, 5&quot; HD Monito",
-    "type": "winner",
-    "score": 88.3,
-    "price": 103.99,
-    "bsr": 12659,
-    "image_url": "https://m.media-amazon.com/images/I/71RCj5626sL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFMSXN93",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN52B8LJ",
     "title": "65000BTU RV Tankless Propane Water Heater Front Outlet with 15x15in Door | Propane RV Hot Water Heater with Remote Controller",
     "type": "winner",
@@ -965,6 +965,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71qbX2hzDpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCLPJ1RN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ5GTZLY",
+    "title": "10L Large Diesel Heater, 8KW 240V/110V/12V/24V All in One Diesel Air Heater with LCD Switch, Remote Control, Suitable for Truck, RV, Home, Car, Campers, Boat, White",
+    "type": "winner",
+    "score": 87.25,
+    "price": 189.98,
+    "bsr": 18191,
+    "image_url": "https://m.media-amazon.com/images/I/71bMPsJfn5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ5GTZLY",
     "walmart_url": null
   },
   {
@@ -2156,6 +2167,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HH8G5N4Q",
+    "title": "AUTO-VOX Wireless RV Backup Camera System,Dual Lens Rear and Side Coverage",
+    "type": "winner",
+    "score": 81.65,
+    "price": 303.98,
+    "bsr": 14061,
+    "image_url": "https://m.media-amazon.com/images/I/71t-DUyO6cL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH8G5N4Q",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HD7GY4DL",
     "title": "66.33&#x27;&#x27; Sleeper Sofa Bed Queen Size, Convertible Couch for RVs, Black",
     "type": "winner",
@@ -2395,17 +2417,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61MEo2YblnL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCBN8RJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH8G5N4Q",
-    "title": "AUTO-VOX Wireless RV Backup Camera System,Dual Lens Rear and Side Coverage",
-    "type": "winner",
-    "score": 81.0,
-    "price": 303.98,
-    "bsr": 20608,
-    "image_url": "https://m.media-amazon.com/images/I/71t-DUyO6cL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH8G5N4Q",
     "walmart_url": null
   },
   {
@@ -2736,17 +2747,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81fHTrOFVLL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5V43GPB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJCYZQTB",
-    "title": "CTOLITY XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel | LiFePO4 Battery, 2400W AC Output, Fast Recharge",
-    "type": "winner",
-    "score": 80.0,
-    "price": 849.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810kfQ8kkYL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
     "walmart_url": null
   },
   {
@@ -3198,6 +3198,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/810ycJ760OL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6ZD82CS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJCYZQTB",
+    "title": "XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel",
+    "type": "should_test",
+    "score": 78.7,
+    "price": 849.99,
+    "bsr": 18044,
+    "image_url": "https://m.media-amazon.com/images/I/810kfQ8kkYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
     "walmart_url": null
   },
   {
@@ -4103,6 +4114,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8C42VZ7",
+    "title": "5000W Portable Inverter Generator for Home Emergency Backup Power, 30A Outlet, Gas Powered Generator for Camping, RV Ready, Outdoor, Jobsite with ECO Mode, Parallel Capable, EPA Compliant",
+    "type": "should_test",
+    "score": 76.7,
+    "price": 422.49,
+    "bsr": 18309,
+    "image_url": "https://m.media-amazon.com/images/I/71FBqfYbKpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8C42VZ7",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHRNLSZZ",
     "title": "RV Fiberglass Gloss Oil Shine Restorer, 100ML RV Oxidation Remover (2)",
     "type": "should_test",
@@ -4686,17 +4708,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8C42VZ7",
-    "title": "5000W Portable Inverter Generator for Home Emergency Backup Power, 30A Outlet, Gas Powered Generator for Camping, RV Ready, Outdoor, Jobsite with ECO Mode, Parallel Capable, EPA Compliant",
-    "type": "should_test",
-    "score": 75.25,
-    "price": 422.49,
-    "bsr": 19236,
-    "image_url": "https://m.media-amazon.com/images/I/71FBqfYbKpL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8C42VZ7",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2YGNTMR",
     "title": "2 Pack Wireless Motion Sensor Truck Bed Lights Battery Powered",
     "type": "should_test",
@@ -5101,6 +5112,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71lWMprlVlL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8SPMDMZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCMN6LFC",
+    "title": "ECO-WORTHY RV Macerator Pump 12V Portable Macerator Waste Pump 12GPM Suction 3.2 feet Lift 10 feet Quick Release Sewage Pump for RV Camper Boat Kitchen",
+    "type": "should_test",
+    "score": 74.0,
+    "price": 71.99,
+    "bsr": 17163,
+    "image_url": "https://m.media-amazon.com/images/I/71QWRdk3DKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCMN6LFC",
     "walmart_url": null
   },
   {
@@ -5577,6 +5599,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFVJC7R5",
+    "title": "AP400 Portable Power Station, 345Wh 500W LFP Solar Generator",
+    "type": "should_test",
+    "score": 72.25,
+    "price": 143.99,
+    "bsr": 17384,
+    "image_url": "https://m.media-amazon.com/images/I/71qUIjhxI6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFVJC7R5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HB5CXQCD",
     "title": "RV Skirting for Winter, Travel Trailers &amp; 5th Wheels, 3-Way Secure, 3.2FTx85.3FT Winter RV Protection, Windproof Insulation,",
     "type": "should_test",
@@ -5651,17 +5684,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/612n2mjJK9L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDSVXQTG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFVJC7R5",
-    "title": "AP400 Portable Power Station, 345Wh 500W LFP Solar Generator",
-    "type": "should_test",
-    "score": 71.75,
-    "price": 143.99,
-    "bsr": 20662,
-    "image_url": "https://m.media-amazon.com/images/I/71qUIjhxI6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFVJC7R5",
     "walmart_url": null
   },
   {
@@ -7491,6 +7513,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJYTZ4PY",
+    "title": "4PCS Curved Carbon Fiber Backup Camera Rain Shield for Commuting",
+    "type": "should_test",
+    "score": 67.1,
+    "price": 6.59,
+    "bsr": 12797,
+    "image_url": "https://m.media-amazon.com/images/I/71PkfkLtGmL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJYTZ4PY",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7BKD16S",
     "title": "12V 15000 BTU RV Air Conditioner, Heating&amp;Cooling Electric Rooftop Quiet Thin Electric Parking AC Unit Efficient Scroll Compr",
     "type": "should_test",
@@ -8360,17 +8393,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCMN6LFC",
-    "title": "ECO-WORTHY RV Macerator Pump 12V Portable Macerator Waste Pump 12GPM Suction 3.2 feet Lift 10 feet Quick Release Sewage Pump for RV Camper Boat Kitchen",
-    "type": "should_test",
-    "score": 65.0,
-    "price": 57.59,
-    "bsr": 16633,
-    "image_url": "https://m.media-amazon.com/images/I/71QWRdk3DKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCMN6LFC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8HF9VH5",
     "title": "Precogni RV Propane Gas Detector Replacement of #31011, Hardwired—12V DC with Digital Display and Screwdriver for Motorhome T",
     "type": "should_test",
@@ -8789,6 +8811,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H7C349DW",
+    "title": "368 LED Magnetic Solar Lights Outdoor Waterproof with Motion Sensor",
+    "type": "should_test",
+    "score": 64.45,
+    "price": 24.79,
+    "bsr": 14842,
+    "image_url": "https://m.media-amazon.com/images/I/71v2MkvC6BL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H7C349DW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H74W9YMD",
     "title": "STARYLINE 1000W Portable Power Station 1024Wh LiFePO4 for Outdoor &amp; Home | Solar Power Bank with Panels Included,5 Ports 6-8h",
     "type": "should_test",
@@ -9138,17 +9171,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51ly4e7sBtL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HB9TPR79",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H7C349DW",
-    "title": "368 LED Magnetic Solar Lights Outdoor Waterproof with Motion Sensor",
-    "type": "should_test",
-    "score": 63.9,
-    "price": 24.79,
-    "bsr": 13652,
-    "image_url": "https://m.media-amazon.com/images/I/71v2MkvC6BL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H7C349DW",
     "walmart_url": null
   },
   {
@@ -13326,7 +13348,7 @@
     "type": "should_test",
     "score": 57.0,
     "price": 24.99,
-    "bsr": 14641,
+    "bsr": 16984,
     "image_url": "https://m.media-amazon.com/images/I/71xMZH2s0qL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDHM6XDG",
     "walmart_url": null
@@ -15928,17 +15950,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJLXKRBT",
-    "title": "8Pcs Car Camera Cover, Backup Camera Rain Shield, Rear View Lens Protector",
-    "type": "candidate",
-    "score": 64.3,
-    "price": 8.99,
-    "bsr": 14328,
-    "image_url": "https://m.media-amazon.com/images/I/7148yYD2lmL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJLXKRBT",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHF8X4GC",
     "title": "MITCHENIFY RV Fresh Water Inlet Funnel with Hose &amp; Suction Cup, RV Gadgets | Universal Funnel, 5-inch Wide Mouth, 360°Flexibl",
     "type": "candidate",
@@ -16049,17 +16060,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJW4L1N1",
-    "title": "8Pcs Waterproof Rear View Camera Rain Shield Cover",
-    "type": "candidate",
-    "score": 63.05,
-    "price": 12.99,
-    "bsr": 12664,
-    "image_url": "https://m.media-amazon.com/images/I/71YFOB-urkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJW4L1N1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2HD5QJX",
     "title": "POVTOR Multi-Color Motion Activated RV Step Lights, 2 Pack | Magnetic&amp;Adhesive Tape Mounting, Battery Powered, RGBW&amp;WW Colors",
     "type": "candidate",
@@ -16115,17 +16115,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJYTZ4PY",
-    "title": "TSIEBRV 4PCS Curved Carbon Fiber Backup Camera Rain Shield for Commuting | Waterproof PVC Rear View Camera Rain Cover,Compact",
-    "type": "candidate",
-    "score": 62.85,
-    "price": 6.59,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71PkfkLtGmL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJYTZ4PY",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNHRY87G",
     "title": "3D Printed RV Step Boots | Press Fit, Compatible with MorRyde Step Above RV Steps",
     "type": "candidate",
@@ -16167,6 +16156,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71WDIe0i6-L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4FCSV61",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJW4L1N1",
+    "title": "8Pcs Waterproof Rear View Camera Rain Shield Cover",
+    "type": "candidate",
+    "score": 62.45,
+    "price": 12.99,
+    "bsr": 12439,
+    "image_url": "https://m.media-amazon.com/images/I/71YFOB-urkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJW4L1N1",
     "walmart_url": null
   },
   {
@@ -16401,6 +16401,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJLXKRBT",
+    "title": "8Pcs Car Camera Cover, Backup Camera Rain Shield, Rear View Lens Protector",
+    "type": "candidate",
+    "score": 61.0,
+    "price": 8.99,
+    "bsr": 14010,
+    "image_url": "https://m.media-amazon.com/images/I/7148yYD2lmL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJLXKRBT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HD1BFHBN",
     "title": "L.a.moonmico 1/4 Inch RV Propane Quick Connect Y Splitter Solid Brass | 2 Way Quick Disconnect Adapter with Dual Shutoff Valv",
     "type": "candidate",
@@ -16453,6 +16464,17 @@
     "bsr": 42131,
     "image_url": "https://m.media-amazon.com/images/I/61AltqKqSaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJNMFBS8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMVMNCFV",
+    "title": "4 Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Lens Hood Car Reversing Cover",
+    "type": "candidate",
+    "score": 60.7,
+    "price": 7.99,
+    "bsr": 12776,
+    "image_url": "https://m.media-amazon.com/images/I/71So726tFrL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVMNCFV",
     "walmart_url": null
   },
   {
@@ -18576,6 +18598,17 @@
     "bsr": 304138,
     "image_url": "https://m.media-amazon.com/images/I/61ZEwWR6ToL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7BLJ7J5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCNBRXQ7",
+    "title": "9x12 FT RV Outdoor Mat, Lightweight Foldable Blue-Gray RV Patio Rug",
+    "type": "candidate",
+    "score": 55.0,
+    "price": 59.99,
+    "bsr": 15990,
+    "image_url": "https://m.media-amazon.com/images/I/71MVBF+KHkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCNBRXQ7",
     "walmart_url": null
   },
   {
@@ -24519,17 +24552,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8JZSWNX",
-    "title": "RV Extension Cord 25 FT 50 Amp NEMA 14-50P to 14-50R Heavy Duty Black",
-    "type": "candidate",
-    "score": 48.5,
-    "price": 89.99,
-    "bsr": 14237,
-    "image_url": "https://m.media-amazon.com/images/I/71EsYva7ylL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8JZSWNX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKGP31J4",
     "title": "Thetford 325191GAL Awning Cleaner",
     "type": "candidate",
@@ -25176,6 +25198,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71sns8aj7uL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7HQB4KG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8JZSWNX",
+    "title": "RV Extension Cord 25 FT 50 Amp NEMA 14-50P to 14-50R Heavy Duty Black",
+    "type": "candidate",
+    "score": 47.75,
+    "price": 89.99,
+    "bsr": 17790,
+    "image_url": "https://m.media-amazon.com/images/I/71EsYva7ylL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8JZSWNX",
     "walmart_url": null
   },
   {
@@ -31207,17 +31240,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMVMNCFV",
-    "title": "4 Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Le",
-    "type": "candidate",
-    "score": 42.25,
-    "price": 8.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71So726tFrL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMVMNCFV",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ2SRZ5L",
     "title": "Fenjidrop 12V RV Air Conditioner, 11000BTU 12 Volt AC Unit for Trucks, Campers, Vans, Split System with Remote, Fast Cooling,",
     "type": "candidate",
@@ -35233,17 +35255,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGRW675H",
-    "title": "100 lb Propane Tank Cover for Outside Waterproof 600D Heavy Duty Black",
-    "type": "candidate",
-    "score": 35.9,
-    "price": 24.99,
-    "bsr": 17459,
-    "image_url": "https://m.media-amazon.com/images/I/71GY9Nj0-1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGRW675H",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF52GPDX",
     "title": "2.5&quot; USA Black American Flag Hitch Cover",
     "type": "candidate",
@@ -37023,6 +37034,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51RBfcH0stL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6X8ZL4S",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGRW675H",
+    "title": "100 lb Propane Tank Cover for Outside Waterproof 600D Heavy Duty Black",
+    "type": "candidate",
+    "score": 32.4,
+    "price": 24.99,
+    "bsr": 14934,
+    "image_url": "https://m.media-amazon.com/images/I/71GY9Nj0-1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGRW675H",
     "walmart_url": null
   },
   {
