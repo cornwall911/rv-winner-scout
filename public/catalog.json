@@ -1562,17 +1562,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HP1S6511",
-    "title": "RV Slide-Out Mouse Guard Compatible with Lippert Slide-Outs, 2 Pack (black) | Split Ring + Support Rod + Gap Cover + Insects",
-    "type": "winner",
-    "score": 83.2,
-    "price": 12.98,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/719QKGt59aL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP1S6511",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H1L4BNN3",
     "title": "12V Rooftop RV Air Conditioner with Cooling and Heating, 12000BTU 12 Volt AC Unit, Ultra Thin Low Profile Ultra Quiet Easy In",
     "type": "winner",
@@ -2145,17 +2134,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGPNJLK8",
-    "title": "XIHIRCD Magnetic RV Insulated Door Cover, 33x75in/84x190cm Thermal Curtain",
-    "type": "winner",
-    "score": 82.1,
-    "price": 27.99,
-    "bsr": 99484,
-    "image_url": "https://m.media-amazon.com/images/I/71sKDT4UAgL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGPNJLK8",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HK4D3SCX",
     "title": "12V RV Air Conditioner, DC RV AC Unit 10,000 BTU Cooling and 3,500 BTU Heating, 12V AC Unit with Heat, Rooftop Camper Air Conditioner for RVs, Vans, Trucks, Trailers, Boats",
     "type": "winner",
@@ -2373,6 +2351,17 @@
     "bsr": 59670,
     "image_url": "https://m.media-amazon.com/images/I/71wagEarFiL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN5GVWSS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HG14Z3S8",
+    "title": "Garvee Vehicle Awning 6.6x10ft Roof Rack Pull-Out Sun Shade UV50+ PU3000mm Waterproof 600D Oxford Ripstop 4x4 Side Awning for SUV Truck Van Camping Overland with Storage Bag",
+    "type": "winner",
+    "score": 81.35,
+    "price": 129.99,
+    "bsr": 618161,
+    "image_url": "https://m.media-amazon.com/images/I/71L71SBiCjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG14Z3S8",
     "walmart_url": null
   },
   {
@@ -3993,6 +3982,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H88MX35S",
+    "title": "MoonMount Oval Heavy Duty Vacuum Anchor for Awnings, Camping Accessories",
+    "type": "should_test",
+    "score": 77.5,
+    "price": 44.0,
+    "bsr": 214984,
+    "image_url": "https://m.media-amazon.com/images/I/51T7PXRJshL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H88MX35S",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H1GYXTF6",
     "title": "RV Exterior Sprayer Kit Without Port, 16.4FT Coiled Water Hose with 8-Pattern Sprayer &amp; GHT 3/4&quot; Quick Connect Adapter,Waterproof Bag Anti-Kink Coil Hose",
     "type": "should_test",
@@ -4433,17 +4433,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H88MX35S",
-    "title": "MoonMount Oval Heavy Duty Vacuum Anchor for Awnings, Camping Accessories",
-    "type": "should_test",
-    "score": 76.25,
-    "price": 44.0,
-    "bsr": 132451,
-    "image_url": "https://m.media-amazon.com/images/I/51T7PXRJshL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H88MX35S",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYVSHS5R",
     "title": "PAULINN RV Screen Door Protector for Dogs, Adjusts from 16.5 to 30.5 inch, Adjustable Camper Screen Door Guard w/Screw Mount,",
     "type": "should_test",
@@ -4510,6 +4499,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ52TG3B",
+    "title": "RV Insulated Door Cover, Magnetic Thermal Door Curtain, Black",
+    "type": "should_test",
+    "score": 76.0,
+    "price": 39.99,
+    "bsr": 153204,
+    "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H29R1YHP",
     "title": "Portable Blackout Curtains with Suction Cups, Temporary Shades for Windows No Tools, Travel RV Window Coverings, Retractable",
     "type": "should_test",
@@ -4573,6 +4573,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81AX1ADyGAL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCZXHJZV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGPNJLK8",
+    "title": "XIHIRCD Magnetic RV Insulated Door Cover, 33x75in/84x190cm Thermal Curtain",
+    "type": "should_test",
+    "score": 75.8,
+    "price": 28.99,
+    "bsr": 104225,
+    "image_url": "https://m.media-amazon.com/images/I/71sKDT4UAgL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGPNJLK8",
     "walmart_url": null
   },
   {
@@ -4694,17 +4705,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71Eof7DJaUL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H941GS9J",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ52TG3B",
-    "title": "RV Insulated Door Cover, Magnetic Thermal Door Curtain, Black",
-    "type": "should_test",
-    "score": 75.7,
-    "price": 39.99,
-    "bsr": 419264,
-    "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
     "walmart_url": null
   },
   {
@@ -5159,6 +5159,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNP4H57F",
+    "title": "VANNCAMP Bug Screen for 2015-2026 Ford Transit High Roof Van Rear Door",
+    "type": "should_test",
+    "score": 74.35,
+    "price": 99.0,
+    "bsr": 85495,
+    "image_url": "https://m.media-amazon.com/images/I/81fpUrUEX4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNP4H57F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBB5FYFR",
     "title": "65&quot; 3-in-1 Corduroy RV Sleeper Sofa with Swivel Table",
     "type": "should_test",
@@ -5335,17 +5346,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNP4H57F",
-    "title": "VANNCAMP Bug Screen for 2015-2026 Ford Transit High Roof Van Rear Door",
-    "type": "should_test",
-    "score": 74.0,
-    "price": 99.0,
-    "bsr": 64602,
-    "image_url": "https://m.media-amazon.com/images/I/81fpUrUEX4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNP4H57F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH3M98N4",
     "title": "Vehicle Awning 4.9&#x27;×6.5&#x27;, Retractable Car SUV Truck Van Camper Awning | Roof Rack Pull-out Side Sun Shade UV50+600D Oxford Wa",
     "type": "should_test",
@@ -5464,6 +5464,17 @@
     "bsr": 61920,
     "image_url": "https://m.media-amazon.com/images/I/81GfFTm4e5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8XKTSBP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKF9GJRY",
+    "title": "Starlink Mini Case, Aluminum Frame &amp; EVA Foam, Rain &amp; Dust Proof",
+    "type": "should_test",
+    "score": 73.5,
+    "price": 29.99,
+    "bsr": 144367,
+    "image_url": "https://m.media-amazon.com/images/I/618SAayE52L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKF9GJRY",
     "walmart_url": null
   },
   {
@@ -6534,17 +6545,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HK48HY9F",
-    "title": "2 Pcs 79&quot; x 71&quot; Van Privacy Curtains, Self-adhesive Rv Cab Divider Curtains",
-    "type": "should_test",
-    "score": 70.0,
-    "price": 20.99,
-    "bsr": 65697,
-    "image_url": "https://m.media-amazon.com/images/I/71rXeFbvm5L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK48HY9F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7BC6SKC",
     "title": "12,000 lbs Electric Trailer Jack Kit Made for Bulldog Jacks 1824200100 | 12V Electric Conversion Kit Made for Bulldog Single-",
     "type": "should_test",
@@ -7136,17 +7136,6 @@
     "bsr": 140814,
     "image_url": "https://m.media-amazon.com/images/I/71wLwPWvTmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6PRX7TZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKF9GJRY",
-    "title": "Starlink Mini Case, Aluminum Frame &amp; EVA Foam, Rain &amp; Dust Proof",
-    "type": "should_test",
-    "score": 68.2,
-    "price": 29.99,
-    "bsr": 85928,
-    "image_url": "https://m.media-amazon.com/images/I/618SAayE52L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKF9GJRY",
     "walmart_url": null
   },
   {
@@ -8646,6 +8635,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H6SBBX4Y",
+    "title": "2-Pack RV Awning Support Poles, 44-116 in Fiberglass Telescoping Tarp Poles",
+    "type": "should_test",
+    "score": 65.05,
+    "price": 69.99,
+    "bsr": 118667,
+    "image_url": "https://m.media-amazon.com/images/I/81f6yThKuWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6SBBX4Y",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8HF9VH5",
     "title": "Precogni RV Propane Gas Detector Replacement of #31011, Hardwired—12V DC with Digital Display and Screwdriver for Motorhome T",
     "type": "should_test",
@@ -9669,6 +9669,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDY72LZZ",
+    "title": "RV Windshield Curtains 120x40 for Class A Motorhome, Insulated Blackout",
+    "type": "should_test",
+    "score": 63.45,
+    "price": 124.49,
+    "bsr": 192954,
+    "image_url": "https://m.media-amazon.com/images/I/81LNdNKuYfL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDY72LZZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCL2N5JH",
     "title": "Apexlife 2 Piece RV Couch Covers for Jackknife Sofa Bed, Brown | 2-Piece Set Stretchable Jackknife Sofa Cover Fits Most Campe",
     "type": "should_test",
@@ -9842,17 +9853,6 @@
     "bsr": 334723,
     "image_url": "https://m.media-amazon.com/images/I/51Syg3gLEoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCLLN2LL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDY72LZZ",
-    "title": "RV Windshield Curtains 120x40 for Class A Motorhome, Insulated Blackout",
-    "type": "should_test",
-    "score": 63.15,
-    "price": 93.0,
-    "bsr": 145475,
-    "image_url": "https://m.media-amazon.com/images/I/81LNdNKuYfL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDY72LZZ",
     "walmart_url": null
   },
   {
@@ -10645,6 +10645,17 @@
     "bsr": 122022,
     "image_url": "https://m.media-amazon.com/images/I/61KtLOf7PSL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7H16JBF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK48HY9F",
+    "title": "2 Pcs 79&quot; x 71&quot; Van Privacy Curtains, Self-adhesive Rv Cab Divider Curtains",
+    "type": "should_test",
+    "score": 62.35,
+    "price": 20.99,
+    "bsr": 92911,
+    "image_url": "https://m.media-amazon.com/images/I/71rXeFbvm5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK48HY9F",
     "walmart_url": null
   },
   {
@@ -17084,12 +17095,12 @@
   },
   {
     "asin": "B0HC3P83K2",
-    "title": "4 Pack Heavy Duty Suction Cup Anchors for RV Awnings and Camping Tarps | Strong Vacuum Suction Cup Hooks with D-Rings and 8 S",
+    "title": "4 Pack Heavy Duty Suction Cup Anchors for RV Awnings and Camping Tarps",
     "type": "candidate",
     "score": 60.5,
-    "price": 19.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71UIqXqUSHL._AC_UL300_SR300,200_.jpg",
+    "price": 17.99,
+    "bsr": 413242,
+    "image_url": "https://m.media-amazon.com/images/I/71UIqXqUSHL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC3P83K2",
     "walmart_url": null
   },
@@ -17215,6 +17226,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HB4L61VG",
+    "title": "Magnetic RV Screen Door Curtain 33x75 in",
+    "type": "candidate",
+    "score": 59.75,
+    "price": 11.99,
+    "bsr": 555433,
+    "image_url": "https://m.media-amazon.com/images/I/81tGkkHm-2L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HB4L61VG",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGN3429Y",
     "title": "Foam Cannon + Salt Snapper Bundle – Garden Hose Foam Sprayer &amp; Marine Salt Remover Wash for RV, Boat, Truck &amp; Trailer – No Pressure Washer Needed",
     "type": "candidate",
@@ -17314,17 +17336,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H6SBBX4Y",
-    "title": "2-Pack RV Awning Support Poles, 44-116 in Fiberglass Telescoping Tarp Poles",
-    "type": "candidate",
-    "score": 59.2,
-    "price": 69.99,
-    "bsr": 181945,
-    "image_url": "https://m.media-amazon.com/images/I/81f6yThKuWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H6SBBX4Y",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7RSJNR5",
     "title": "Gollense Waterproof RV Couch Cover for Jackknife Sofa Bed Long 2 PCS Green | Stretch Fabric, Anti-Slip Ties, Machine Washable",
     "type": "candidate",
@@ -17421,17 +17432,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61N4zgK+eVL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H3P9PL38",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HB4L61VG",
-    "title": "Magnetic RV Screen Door Curtain 33x75 in",
-    "type": "candidate",
-    "score": 58.75,
-    "price": 11.99,
-    "bsr": 760976,
-    "image_url": "https://m.media-amazon.com/images/I/81tGkkHm-2L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HB4L61VG",
     "walmart_url": null
   },
   {
@@ -18015,6 +18015,17 @@
     "bsr": 181633,
     "image_url": "https://m.media-amazon.com/images/I/71yiWJLVGaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGLDH2MX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ5GCH5Z",
+    "title": "12Pcs RV Awning Piping Rail Hooks for Motorhome Caravan Tent Hook",
+    "type": "candidate",
+    "score": 57.0,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/71hUCP5GziL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ5GCH5Z",
     "walmart_url": null
   },
   {
@@ -22088,17 +22099,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFVH54DX",
-    "title": "BrightSoul 21‘’ RV Awning Motor Fit for Carefree Travel&#x27;r R001326BLK 12V | Right-hand Motor Head Assembly for Select Current/",
-    "type": "candidate",
-    "score": 51.25,
-    "price": 129.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61X6jRc6NIL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFVH54DX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6JH24B9",
     "title": "camperxlite 12V LED Puck Lights, RV Boat Recessed Ceiling Light 3” 3CCT 3000K/4000K/6000K 3W Full Aluminum for Caravan Interi",
     "type": "candidate",
@@ -23837,17 +23837,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH86J6DZ",
-    "title": "Replacement 418203 RV Awning Drive Head Gear Pack, Fits 373566 &amp; 266149",
-    "type": "candidate",
-    "score": 49.75,
-    "price": 26.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/71ju5McYl8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH86J6DZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGLVK7YF",
     "title": "Manual Retractable RV Steps, 2-Step Foldable Aluminum Alloy Camper Steps | Manual RV Step for Campervans, Off-Road Vehicles,",
     "type": "candidate",
@@ -24992,6 +24981,28 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFSJGVY1",
+    "title": "R001832 12V RV Awning Drive Motor",
+    "type": "candidate",
+    "score": 48.75,
+    "price": 63.56,
+    "bsr": 426592,
+    "image_url": "https://m.media-amazon.com/images/I/61j8jiuNbvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFSJGVY1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH8YRBLY",
+    "title": "45Pcs Heavy Duty Lock Grip Tarp Clips Kit with Carabiners",
+    "type": "candidate",
+    "score": 48.75,
+    "price": 17.59,
+    "bsr": 517945,
+    "image_url": "https://m.media-amazon.com/images/I/813OYOCR1ZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH8YRBLY",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF84ZPHX",
     "title": "ElaraBerry 2 Pcs 20 lb Propane Tank Mount Brackets with Strap Holders | Heavy Duty Propane Tank Holder for Car Rv Trailers Tr",
     "type": "candidate",
@@ -25663,17 +25674,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHJ8S99N",
-    "title": "RV Awning Adjustable Pitch Arm 30&quot; for Dometic 9100/9200 Power W/Fasteners | Fits Dometic 9100/9200 Power Awning Main Hardwar",
-    "type": "candidate",
-    "score": 48.0,
-    "price": 118.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VK2pb4WjL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHJ8S99N",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLT2WHD4",
     "title": "6 Step RV Ladder Steel Handrail Portable Outdoor Stair for Trailer Pool | Textured Steps / Ergonomic Handrails / Free-Standin",
     "type": "candidate",
@@ -26265,6 +26265,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81qBi3TsIxL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HS7TYKFV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9KXBV28",
+    "title": "CREATCABIN 5.5 Yards Awning Rail Piping Rv Awning Rail Insert Black 6.8mm",
+    "type": "candidate",
+    "score": 47.75,
+    "price": 14.89,
+    "bsr": 439131,
+    "image_url": "https://m.media-amazon.com/images/I/7164RwR64gL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9KXBV28",
     "walmart_url": null
   },
   {
@@ -26936,17 +26947,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81YenIxE6jL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5JXVVN2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ5GCH5Z",
-    "title": "12Pcs RV Awning Piping Rail Hooks for Motorhome Caravan Tent Hook | Double‑layer polyester fabric hook, holds up to 4.5kg, sl",
-    "type": "candidate",
-    "score": 47.0,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hUCP5GziL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ5GCH5Z",
     "walmart_url": null
   },
   {
@@ -28732,6 +28732,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HP1S6511",
+    "title": "RV Slide-Out Mouse Guard Compatible with Lippert Slide-Outs, 2 Pack (black)",
+    "type": "candidate",
+    "score": 45.5,
+    "price": 12.98,
+    "bsr": 297985,
+    "image_url": "https://m.media-amazon.com/images/I/719QKGt59aL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP1S6511",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H96VJHKJ",
     "title": "Flame King 0–90 Ohm Twin-Site Remote Dial Gauge for Vertical Non RV Propane Tanks (Bolt-On Design)",
     "type": "candidate",
@@ -29502,6 +29513,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9Q8T58K",
+    "title": "10PCS Tarp Clips Heavy Duty Lock Grip with 10 Ball Bungee Cords",
+    "type": "candidate",
+    "score": 45.0,
+    "price": 8.99,
+    "bsr": 196667,
+    "image_url": "https://m.media-amazon.com/images/I/71cPTJcAHkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9Q8T58K",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HC6PG67D",
     "title": "GIMWA 2.6 Gal Collapsible Baby Bottle Wash Basin with Drain Plug",
     "type": "candidate",
@@ -29675,17 +29697,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/8153sxXRg0L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6NXMLDW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFSJGVY1",
-    "title": "R001832 12V RV Awning Drive Motor",
-    "type": "candidate",
-    "score": 44.75,
-    "price": 63.56,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/61j8jiuNbvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFSJGVY1",
     "walmart_url": null
   },
   {
@@ -29950,6 +29961,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/710g-krFtfL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4QSJYL9",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFVH54DX",
+    "title": "BrightSoul 21‘’ RV Awning Motor Fit for Carefree Travel&#x27;r R001326BLK 12V",
+    "type": "candidate",
+    "score": 44.25,
+    "price": 129.99,
+    "bsr": 436785,
+    "image_url": "https://m.media-amazon.com/images/I/61X6jRc6NIL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFVH54DX",
     "walmart_url": null
   },
   {
@@ -30247,17 +30269,6 @@
     "bsr": 24977,
     "image_url": "https://m.media-amazon.com/images/I/61b2jfLekpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFMCM4HL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9Q8T58K",
-    "title": "10PCS Tarp Clips Heavy Duty Lock Grip with 10 Ball Bungee Cords",
-    "type": "candidate",
-    "score": 44.0,
-    "price": 8.99,
-    "bsr": 126187,
-    "image_url": "https://m.media-amazon.com/images/I/71cPTJcAHkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9Q8T58K",
     "walmart_url": null
   },
   {
@@ -31119,17 +31130,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HP9DBT8K",
-    "title": "20 Pcs Tarp Clips Heavy Duty Lock Grip Shade Clips for Tarps Tarp Clamps",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 6.99,
-    "bsr": 538983,
-    "image_url": "https://m.media-amazon.com/images/I/71+xzdSG3tL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP9DBT8K",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBP3F6DL",
     "title": "T1028 RV Sewer Hose Adapter, 3 inch Rotating Rigid Pipe Adapter with Bayonet Hooks",
     "type": "candidate",
@@ -31182,6 +31182,17 @@
     "bsr": 1012499,
     "image_url": "https://m.media-amazon.com/images/I/81mV++317mL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8384SSG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HP9DBT8K",
+    "title": "20 Pcs Tarp Clips Heavy Duty Lock Grip Shade Clips for Tarps Tarp Clamps",
+    "type": "candidate",
+    "score": 43.25,
+    "price": 6.49,
+    "bsr": 489919,
+    "image_url": "https://m.media-amazon.com/images/I/71+xzdSG3tL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP9DBT8K",
     "walmart_url": null
   },
   {
@@ -31779,6 +31790,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HH86J6DZ",
+    "title": "Replacement 418203 RV Awning Drive Head Gear Pack, Fits 373566 &amp; 266149",
+    "type": "candidate",
+    "score": 42.5,
+    "price": 21.59,
+    "bsr": 567392,
+    "image_url": "https://m.media-amazon.com/images/I/71ju5McYl8L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH86J6DZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJVRPWWS",
     "title": "Foldable Wash Basin, Small Portable Sink Tub with Hook for Travel",
     "type": "candidate",
@@ -31787,17 +31809,6 @@
     "bsr": 144291,
     "image_url": "https://m.media-amazon.com/images/I/51oJU+8SVfL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJVRPWWS",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH8YRBLY",
-    "title": "45Pcs Heavy Duty Lock Grip Tarp Clips Kit with Carabiners | Nylon Lock Grip Tarp Clamps with Adjustable Screw for Camping, RV",
-    "type": "candidate",
-    "score": 42.5,
-    "price": 17.59,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/813OYOCR1ZL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH8YRBLY",
     "walmart_url": null
   },
   {
@@ -32293,17 +32304,6 @@
     "bsr": 105255,
     "image_url": "https://m.media-amazon.com/images/I/71QhacRizkL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6P38T6F",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HR5Z23F3",
-    "title": "Water Catcher with Hose for RV Awning, Rain Collector for Outdoor Camping",
-    "type": "candidate",
-    "score": 42.2,
-    "price": 9.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/61DV6OE9r0L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HR5Z23F3",
     "walmart_url": null
   },
   {
@@ -33176,6 +33176,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HR5Z23F3",
+    "title": "Water Catcher with Hose for RV Awning, Rain Collector for Outdoor Camping",
+    "type": "candidate",
+    "score": 40.75,
+    "price": 9.99,
+    "bsr": 169204,
+    "image_url": "https://m.media-amazon.com/images/I/61DV6OE9r0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HR5Z23F3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8SJST99",
     "title": "RV Slide Out Seal Kit 018-316 EK Seal Base with 2-7/8&quot; Wiper &amp; 018-312-EKD",
     "type": "candidate",
@@ -33448,6 +33459,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Wx3BMrj9L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDPF7N4W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHJ8S99N",
+    "title": "RV Awning Adjustable Pitch Arm 30&quot; for Dometic 9100/9200 Power W/Fasteners",
+    "type": "candidate",
+    "score": 40.25,
+    "price": 118.0,
+    "bsr": 576264,
+    "image_url": "https://m.media-amazon.com/images/I/61VK2pb4WjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHJ8S99N",
     "walmart_url": null
   },
   {
@@ -33748,6 +33770,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBRFTPVN",
+    "title": "4 Pack RV Awning Arm Safety Strap 2&quot; x 16&quot; Extended Length",
+    "type": "candidate",
+    "score": 40.0,
+    "price": 14.99,
+    "bsr": 521168,
+    "image_url": "https://m.media-amazon.com/images/I/81sSjyEGX4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBRFTPVN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCXZ1PJY",
     "title": "RV Electric Tongue Jack Cover, PVC Mesh, Flag Print, Universal Fit | Heavy-Duty 0.5mm PVC-Coated Reinforced Mesh, Durable D R",
     "type": "candidate",
@@ -33756,17 +33789,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61XBw2GjlPL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCXZ1PJY",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBRFTPVN",
-    "title": "4 Pack RV Awning Arm Safety Strap 2&quot; x 16&quot; Extended Length",
-    "type": "candidate",
-    "score": 39.75,
-    "price": 14.99,
-    "bsr": 558843,
-    "image_url": "https://m.media-amazon.com/images/I/81sSjyEGX4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBRFTPVN",
     "walmart_url": null
   },
   {
@@ -35893,6 +35915,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGLL51NB",
+    "title": "RV Awning Drive Shaft Shear Pin Fits Solera LC273478 LC93FR, Regal Head",
+    "type": "candidate",
+    "score": 36.45,
+    "price": 27.99,
+    "bsr": 197545,
+    "image_url": "https://m.media-amazon.com/images/I/51IlsjARoRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGLL51NB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HG23N7YF",
     "title": "Butyl Sealant Tape, 13Ft 5/16 Inch Waterproof Headlight Rope",
     "type": "candidate",
@@ -35978,17 +36011,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71Nn-87PDSL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC3SSVLX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGF1JGKP",
-    "title": "3317085.000U RV Awning End Cap Kit Compatible with Dometic 9200 Series | Includes left idler and right motor end caps; rigid",
-    "type": "candidate",
-    "score": 36.25,
-    "price": 19.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61H-aWB3-WL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF1JGKP",
     "walmart_url": null
   },
   {
@@ -36429,6 +36451,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61rcyaZl2qL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6G1NRWR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPBTGY61",
+    "title": "KIMISS Awning Bracket Thickened Steel Mount",
+    "type": "candidate",
+    "score": 35.5,
+    "price": 49.58,
+    "bsr": 586805,
+    "image_url": "https://m.media-amazon.com/images/I/61Pj5wQ+2sL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPBTGY61",
     "walmart_url": null
   },
   {
@@ -36993,6 +37026,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHRZ1V2L",
+    "title": "Rooftop Tent Window Rod, 6-Pack Steel Support Poles, 2 X 92cm &amp; 4 X 84cm",
+    "type": "candidate",
+    "score": 34.25,
+    "price": 64.99,
+    "bsr": 431724,
+    "image_url": "https://m.media-amazon.com/images/I/41u0e+LCiAL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHRZ1V2L",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5QBQL7Y",
     "title": "JoyLamoria Travel Trailer Curtain Camo Hunting Reed Wetland Curtains | Light Filtering Semi Sheer Privacy Curtain Tier for Ha",
     "type": "candidate",
@@ -37144,17 +37188,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71k6BcCc4AL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLKGYY3Z",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGLL51NB",
-    "title": "RV Awning Drive Shaft Shear Pin Fits Solera LC273478 LC93FR, Regal Head",
-    "type": "candidate",
-    "score": 33.95,
-    "price": 27.99,
-    "bsr": 561001,
-    "image_url": "https://m.media-amazon.com/images/I/51IlsjARoRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGLL51NB",
     "walmart_url": null
   },
   {
@@ -37455,17 +37488,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPBTGY61",
-    "title": "KIMISS Awning Bracket Thickened Steel Mount | Roof Rack Fit, Black Powder-coated Steel, Quick-release Pins, RV SUV van Travel",
-    "type": "candidate",
-    "score": 33.4,
-    "price": 4958.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Pj5wQ+2sL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPBTGY61",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ19ZFBV",
     "title": "RV Waste Valve Handle T1003-6MN Replacement for Camco RV Sewer Valve Handle",
     "type": "candidate",
@@ -37760,6 +37782,17 @@
     "bsr": 630662,
     "image_url": "https://m.media-amazon.com/images/I/61p4SUp5uML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQNZ4F1Q",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8NB5P82",
+    "title": "3317085.000U RV Awning Motor Cover Kit Replacement for Dometic 9200 Series",
+    "type": "candidate",
+    "score": 33.0,
+    "price": 18.99,
+    "bsr": 551476,
+    "image_url": "https://m.media-amazon.com/images/I/61BdYESBKAL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8NB5P82",
     "walmart_url": null
   },
   {
@@ -38203,17 +38236,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8NB5P82",
-    "title": "3317085.000U RV Awning Motor Cover Kit Replacement for Dometic 9200 Series | Compatible with Dometic Hardware 8962001.400U 89",
-    "type": "candidate",
-    "score": 32.0,
-    "price": 18.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61BdYESBKAL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8NB5P82",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H4KNDQDR",
     "title": "431840 Awning Arm Repair Pin Kit for Power RV Camper Trailer Awning 540900 | RV Awning Arm Repair Pin W/Spacers Kit 431840 54",
     "type": "candidate",
@@ -38244,17 +38266,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61s5aE47WcL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCJZ8KJK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHCZ4V6B",
-    "title": "Drive Shaft Head Pin for Lippert Solera Regal, Replaces LC93FR",
-    "type": "candidate",
-    "score": 32.0,
-    "price": 14.68,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/51bBktckCgL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHCZ4V6B",
     "walmart_url": null
   },
   {
@@ -38709,6 +38720,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHCZ4V6B",
+    "title": "Drive Shaft Head Pin for Lippert Solera Regal, Replaces LC93FR",
+    "type": "candidate",
+    "score": 31.45,
+    "price": 14.38,
+    "bsr": 539836,
+    "image_url": "https://m.media-amazon.com/images/I/51bBktckCgL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHCZ4V6B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF83G56S",
     "title": "50&quot; RV Awning Inner Drive Arm Fit for Solera Regal 69&quot; Awning Arm Assembly Fit 50&quot;x1.75&quot; Black Aluminum Rail Anti-Rust Powder-Coated 383152 Awning Replacement Arm",
     "type": "candidate",
@@ -38929,17 +38951,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJD76CDB",
-    "title": "QueJXim RV Awning Idler Head Pin Assembly LC266141 Fits Solera Arm 1 Pc | Stainless Steel Motorized side canopy roller tube s",
-    "type": "candidate",
-    "score": 31.0,
-    "price": 30.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51x23sYwC1L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJD76CDB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGM4QGGK",
     "title": "12V DC Car Refrigerator Power Cord for Alpicool, Bodega, Euhomy, BougeRV | 12V/24V Car Fridge Freezer Power Cord Compatible W",
     "type": "candidate",
@@ -39080,6 +39091,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/51v+4-jVs1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H93XDY3X",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ7CNC9K",
+    "title": "Dump Trailer Tarp Kit with Tarp, Rear Anti-Sail Bow Set, Aluminum Telescoping Tarp Roller, Double Pocket, All Mounting Hardware Included – 7&#x27;*16&#x27;",
+    "type": "candidate",
+    "score": 30.75,
+    "price": 239.99,
+    "bsr": 512349,
+    "image_url": "https://m.media-amazon.com/images/I/71AjquxSxdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ7CNC9K",
     "walmart_url": null
   },
   {
@@ -39611,6 +39633,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJD76CDB",
+    "title": "RV Awning Idler Head Pin Assembly LC266141 Fits Solera Arm 1 Pc",
+    "type": "candidate",
+    "score": 29.5,
+    "price": 25.99,
+    "bsr": 429255,
+    "image_url": "https://m.media-amazon.com/images/I/51x23sYwC1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJD76CDB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8DWVVGP",
     "title": "LLPTA Satin Aluminum RV Awning Rafter Claw for Dometic Sunchaser II | Heavy duty satin aluminum awning rafter claw rivet set,",
     "type": "candidate",
@@ -39817,6 +39850,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/41aA7h5k7UL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFWLM5NQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGF1JGKP",
+    "title": "3317085.000U RV Awning End Cap Kit Compatible with Dometic 9200 Series",
+    "type": "candidate",
+    "score": 28.7,
+    "price": 18.88,
+    "bsr": 410414,
+    "image_url": "https://m.media-amazon.com/images/I/61H-aWB3-WL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF1JGKP",
     "walmart_url": null
   },
   {
