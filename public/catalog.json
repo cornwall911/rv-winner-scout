@@ -2205,7 +2205,7 @@
     "type": "winner",
     "score": 82.0,
     "price": 82.84,
-    "bsr": null,
+    "bsr": 1928,
     "image_url": "https://m.media-amazon.com/images/I/71Mpk7eqTRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZGF2SWX",
     "walmart_url": null
@@ -4972,17 +4972,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFJJJ4J2",
-    "title": "Magnetic RV Insulated Door Cover for Winter, Curtain Size 30&#x27;&#x27; x 75&#x27;&#x27;",
-    "type": "should_test",
-    "score": 75.0,
-    "price": 32.99,
-    "bsr": 19356,
-    "image_url": "https://m.media-amazon.com/images/I/81u7hbFa03L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFJJJ4J2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2KYGWRS",
     "title": "TURBRO Bluetooth Soft Starter for RV AC &amp; HVAC Units | Reduces Power by 75%, Works with Generators, IP6 Protection, 40A FLA f",
     "type": "should_test",
@@ -6256,6 +6245,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+H9Qj9UeL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6BF292Q",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFJJJ4J2",
+    "title": "Magnetic RV Insulated Door Cover for Winter, Curtain Size 30&#x27;&#x27; x 75&#x27;&#x27;",
+    "type": "should_test",
+    "score": 70.5,
+    "price": 32.99,
+    "bsr": 21351,
+    "image_url": "https://m.media-amazon.com/images/I/81u7hbFa03L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFJJJ4J2",
     "walmart_url": null
   },
   {
@@ -18403,6 +18403,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDYW9JBR",
+    "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover, Black, 35 ft",
+    "type": "candidate",
+    "score": 55.75,
+    "price": 119.0,
+    "bsr": 11659,
+    "image_url": "https://m.media-amazon.com/images/I/714UxibLhEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDYW9JBR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GYD7ZFP5",
     "title": "Motorhome Shower Pipe 1.5M Anti Flexible Tubing Ergonomic Showerhead Multiple Sprayed Modes Bath Necessary ABS Shower Hose",
     "type": "candidate",
@@ -18939,17 +18950,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+hF8qsFOL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGL9746C",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDYW9JBR",
-    "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover, Black, 35 ft | Adjustable Straps, UV Rain Snow Protection, Foldable Stora",
-    "type": "candidate",
-    "score": 55.0,
-    "price": 119.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/714UxibLhEL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDYW9JBR",
     "walmart_url": null
   },
   {
@@ -34837,6 +34837,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H6FJXGWF",
+    "title": "12PCS Tarp Clips, Heavy Duty Lock Grip Tarp Clamps, Plastic Grip Clips",
+    "type": "candidate",
+    "score": 37.65,
+    "price": 6.49,
+    "bsr": 21425,
+    "image_url": "https://m.media-amazon.com/images/I/71fX1kvOLkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6FJXGWF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJ848LHX",
     "title": "1 Inch RV Trim Molding Insert, 100ft Weather Stripping Exterior, Black",
     "type": "candidate",
@@ -35131,17 +35142,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/5152N7n1Z9L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7QVK1TR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H6FJXGWF",
-    "title": "12PCS Tarp Clips, Heavy Duty Lock Grip Tarp Clamps, Plastic Grip Clips",
-    "type": "candidate",
-    "score": 37.15,
-    "price": 6.49,
-    "bsr": 22323,
-    "image_url": "https://m.media-amazon.com/images/I/71fX1kvOLkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H6FJXGWF",
     "walmart_url": null
   },
   {
@@ -35527,6 +35527,17 @@
     "bsr": 395320,
     "image_url": "https://m.media-amazon.com/images/I/51yMDeVz7kL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF76WBHN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNX3H851",
+    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
+    "type": "candidate",
+    "score": 36.5,
+    "price": 64.99,
+    "bsr": 1648280,
+    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
     "walmart_url": null
   },
   {
@@ -37070,17 +37081,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNX3H851",
-    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
-    "type": "candidate",
-    "score": 33.5,
-    "price": 64.99,
-    "bsr": 1543665,
-    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7RHPG6S",
     "title": "POL to QCC1 Propane Tank Adapter, Solid Brass Old to New Propane Adapter Fitting, 5-100 lb Propane Tank Adapter Converts POL LP Tank Service to QCC1/Type1 Hose or Regulator",
     "type": "candidate",
@@ -38134,6 +38134,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61RBxhirMbL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZV9W3P7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9NZNYXZ",
+    "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
+    "type": "candidate",
+    "score": 31.7,
+    "price": 14.24,
+    "bsr": 9711,
+    "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
     "walmart_url": null
   },
   {
@@ -39864,17 +39875,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9NZNYXZ",
-    "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
-    "type": "candidate",
-    "score": 27.2,
-    "price": 14.24,
-    "bsr": 10285,
-    "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCJX7M83",
     "title": "G358 Universal RV Replacement Key Set Compatible with Global Link Trailer Camper Locks, Include G301-G390 Series G391 CH751 R001 Pre Cut Keys",
     "type": "candidate",
@@ -41173,17 +41173,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ7K7RLH",
-    "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
-    "type": "candidate",
-    "score": 17.45,
-    "price": 26.88,
-    "bsr": 175994,
-    "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H99C8FPN",
     "title": "Front Fender Step -Driver Side Fits Peterbilt 389/388 Repl L856036",
     "type": "candidate",
@@ -41291,6 +41280,17 @@
     "bsr": 125484,
     "image_url": "https://m.media-amazon.com/images/I/81DJY7Mn5xL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGLN5G3S",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ7K7RLH",
+    "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
+    "type": "candidate",
+    "score": 16.2,
+    "price": 26.88,
+    "bsr": 269114,
+    "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
     "walmart_url": null
   },
   {
