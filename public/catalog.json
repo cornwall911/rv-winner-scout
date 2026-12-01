@@ -649,17 +649,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJP6P2C",
-    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
-    "type": "winner",
-    "score": 89.1,
-    "price": 208.99,
-    "bsr": 25628,
-    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCT3PC3K",
     "title": "5KW Diesel Heater, 12V/24V, Dual Brushless Motor, 10L (2.64 Gal) Fuel Tank, Remote Control for RV, Truck, Van",
     "type": "winner",
@@ -759,6 +748,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJP6P2C",
+    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
+    "type": "winner",
+    "score": 88.85,
+    "price": 269.99,
+    "bsr": 28500,
+    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H73N41ZG",
     "title": "TP B3 8KW Diesel Heater Camouflage All-in-One with Bluetooth &amp; 3-in-1 Smart Remote (CO Monitor), 12V/24V &amp; 110-240V, 5L Tank, Silent Oil Pump, 18045ft Adaptive Altitude for RV Truck Camping",
     "type": "winner",
@@ -822,17 +822,6 @@
     "bsr": 16343,
     "image_url": "https://m.media-amazon.com/images/I/711LpS7xzVL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5QBNVRR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HL8GM6WY",
-    "title": "8KW Diesel Heater, 12V/24V Parking Heater with LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
-    "type": "winner",
-    "score": 88.7,
-    "price": 97.99,
-    "bsr": 89204,
-    "image_url": "https://m.media-amazon.com/images/I/71YRfntBKZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL8GM6WY",
     "walmart_url": null
   },
   {
@@ -998,6 +987,17 @@
     "bsr": 21350,
     "image_url": "https://m.media-amazon.com/images/I/71HzGNDVcRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJNCF1J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HL8GM6WY",
+    "title": "8KW Diesel Heater, 12V/24V Parking Heater with LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
+    "type": "winner",
+    "score": 87.25,
+    "price": 97.99,
+    "bsr": 121390,
+    "image_url": "https://m.media-amazon.com/images/I/71YRfntBKZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL8GM6WY",
     "walmart_url": null
   },
   {
@@ -3080,17 +3080,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRV3R6SK",
-    "title": "Magnetic Diesel Heater Wall Pass Through, 75mm Duct Port for Camper",
-    "type": "should_test",
-    "score": 79.35,
-    "price": 29.99,
-    "bsr": 281462,
-    "image_url": "https://m.media-amazon.com/images/I/71L-MFiJ2rL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRV3R6SK",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GWPF46YB",
     "title": "Car Rear View Camera Cover, Waterproof ABS Wider Reversing Camera Shield, Anti-rain Anti-Glare Backup Lens Guard, Self-Adhesive Modification Accessory for Most Cars (Black)",
     "type": "should_test",
@@ -3242,6 +3231,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61V-vOLMppL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4Q7YY4T",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRV3R6SK",
+    "title": "Magnetic Diesel Heater Wall Pass Through, 75mm Duct Port for Camper",
+    "type": "should_test",
+    "score": 78.9,
+    "price": 29.99,
+    "bsr": 111475,
+    "image_url": "https://m.media-amazon.com/images/I/71L-MFiJ2rL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRV3R6SK",
     "walmart_url": null
   },
   {
@@ -5208,7 +5208,7 @@
     "type": "should_test",
     "score": 74.25,
     "price": 100.0,
-    "bsr": 66209,
+    "bsr": 81249,
     "image_url": "https://m.media-amazon.com/images/I/71l7Lz8aQgL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHY3BLNN",
     "walmart_url": null
@@ -6204,17 +6204,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNJVKNS3",
-    "title": "RV Furnace Vent Screen 2 Pack, Fits 2-7/8″ Round Vent, C-Hook Lock",
-    "type": "should_test",
-    "score": 70.75,
-    "price": 14.99,
-    "bsr": 256821,
-    "image_url": "https://m.media-amazon.com/images/I/71WH5dBvieL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNJVKNS3",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GWH4H4XM",
     "title": "Volnamal Collapsible Wash Basin with Drying Rack &amp; Drain Plug (Pink)",
     "type": "should_test",
@@ -6795,6 +6784,17 @@
     "bsr": 15221,
     "image_url": "https://m.media-amazon.com/images/I/71mV6Gly21L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHZ3CTWX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNJVKNS3",
+    "title": "RV Furnace Vent Screen 2 Pack, Fits 2-7/8″ Round Vent, C-Hook Lock",
+    "type": "should_test",
+    "score": 69.0,
+    "price": 14.99,
+    "bsr": 108056,
+    "image_url": "https://m.media-amazon.com/images/I/71WH5dBvieL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNJVKNS3",
     "walmart_url": null
   },
   {
@@ -8580,17 +8580,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGGJTHWH",
-    "title": "RV Vent Fan 10-Speed Roof Vent Fan Manual Control 14inch (No Remote)",
-    "type": "should_test",
-    "score": 65.25,
-    "price": 104.5,
-    "bsr": 91106,
-    "image_url": "https://m.media-amazon.com/images/I/61BEYVUNELL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGGJTHWH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5C8CTKL",
     "title": "Caravan Awning Draught Skirt 4m | For Camper Motorhome, Deep With Wheel Arch Covers, Includes Suckers, Motorhome Draft Camper",
     "type": "should_test",
@@ -8973,6 +8962,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71O0+9ThBzL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ5NLZJJ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGGJTHWH",
+    "title": "RV Vent Fan 10-Speed Roof Vent Fan Manual Control 14inch (No Remote)",
+    "type": "should_test",
+    "score": 64.5,
+    "price": 104.5,
+    "bsr": 117789,
+    "image_url": "https://m.media-amazon.com/images/I/61BEYVUNELL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGGJTHWH",
     "walmart_url": null
   },
   {
@@ -9581,17 +9581,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8728XS4",
-    "title": "120V RV Tank Heater Pad 12&quot; x 18&quot;, with Lighted Plug (2 Pads)",
-    "type": "should_test",
-    "score": 63.7,
-    "price": 59.99,
-    "bsr": 136967,
-    "image_url": "https://m.media-amazon.com/images/I/61bpAwRiHZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8728XS4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB4NGJ54",
     "title": "Hitch Step 2 Inch Receiver 4-Position Adjustable Height, Adjustable Heavy Duty 2 Step Folded Dog Stairs Bumper Step for Pickup Truck, RV, Trailer, SUV",
     "type": "should_test",
@@ -9897,6 +9886,17 @@
     "bsr": 334723,
     "image_url": "https://m.media-amazon.com/images/I/51Syg3gLEoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCLLN2LL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8728XS4",
+    "title": "120V RV Tank Heater Pad 12&quot; x 18&quot;, with Lighted Plug (2 Pads)",
+    "type": "should_test",
+    "score": 63.15,
+    "price": 59.99,
+    "bsr": 102322,
+    "image_url": "https://m.media-amazon.com/images/I/61bpAwRiHZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8728XS4",
     "walmart_url": null
   },
   {
@@ -12779,17 +12779,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/817loRTxGpL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRDJ3YP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMC3CZM5",
-    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Grey",
-    "type": "should_test",
-    "score": 59.35,
-    "price": 127.99,
-    "bsr": 57820,
-    "image_url": "https://m.media-amazon.com/images/I/61uQex7KnrL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMC3CZM5",
     "walmart_url": null
   },
   {
@@ -24827,17 +24816,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHHHXQFF",
-    "title": "Diesel Heater Fuel Tank Riser Kit, 24mm Exhaust Elbow Pipes",
-    "type": "candidate",
-    "score": 49.0,
-    "price": 31.99,
-    "bsr": 143106,
-    "image_url": "https://m.media-amazon.com/images/I/71Bp0IjhABL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHHHXQFF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7JJCSLT",
     "title": "RV Door Holder Latch, Upgraded Noiseless, 4-Inch T-Style, 2 Pack",
     "type": "candidate",
@@ -24879,6 +24857,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61pTkg1HFyL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H36GT6T6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHHHXQFF",
+    "title": "Diesel Heater Fuel Tank Riser Kit, 24mm Exhaust Elbow Pipes",
+    "type": "candidate",
+    "score": 48.75,
+    "price": 31.99,
+    "bsr": 69697,
+    "image_url": "https://m.media-amazon.com/images/I/71Bp0IjhABL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHHHXQFF",
     "walmart_url": null
   },
   {
@@ -25220,6 +25209,17 @@
     "bsr": 851392,
     "image_url": "https://m.media-amazon.com/images/I/51LPqMgy3pL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNS3V36V",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHM2VFVC",
+    "title": "Diesel Heater Exhaust &amp; Fuel Pipe Kit 24mm Thru Hull 650mm Standpipe",
+    "type": "candidate",
+    "score": 48.75,
+    "price": 32.99,
+    "bsr": 112803,
+    "image_url": "https://m.media-amazon.com/images/I/71VtvxbeNoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHM2VFVC",
     "walmart_url": null
   },
   {
@@ -27090,17 +27090,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vR0u5I2gL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJNFQHV",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHM2VFVC",
-    "title": "Diesel Heater Exhaust &amp; Fuel Pipe Kit 24mm Thru Hull 650mm Standpipe",
-    "type": "candidate",
-    "score": 47.25,
-    "price": 32.99,
-    "bsr": 115548,
-    "image_url": "https://m.media-amazon.com/images/I/71VtvxbeNoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHM2VFVC",
     "walmart_url": null
   },
   {
@@ -31768,6 +31757,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMC3CZM5",
+    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Grey",
+    "type": "candidate",
+    "score": 42.75,
+    "price": 159.99,
+    "bsr": 71871,
+    "image_url": "https://m.media-amazon.com/images/I/61uQex7KnrL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMC3CZM5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFMCRP16",
     "title": "Fuel Jug Holder Rack for Trailer, 2 x 5 Gallon Fuel Can Holder, Three-Sided",
     "type": "candidate",
@@ -34342,17 +34342,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKRFTZ85",
-    "title": "Car Heater Plug in Cigarette Lighter 12V 200W Windshield Defroster Defogger",
-    "type": "candidate",
-    "score": 39.5,
-    "price": 25.99,
-    "bsr": 101847,
-    "image_url": "https://m.media-amazon.com/images/I/71n2MTk69YL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKRFTZ85",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H729N822",
     "title": "Black Solid Color Spare Tire Covers for RV Trailer SUV Truck,15IN | Black Tire Covers Universal Fit for Jeep Vehicles,Waterpr",
     "type": "candidate",
@@ -34969,17 +34958,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFSTLPYM",
-    "title": "1 Pcs 2 Inch ×50 ft Rv Flex Aluminum Foil Air Ducting Hose Silver",
-    "type": "candidate",
-    "score": 38.5,
-    "price": 42.99,
-    "bsr": 107376,
-    "image_url": "https://m.media-amazon.com/images/I/81q2rivOwvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFSTLPYM",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDSWR4Q5",
     "title": "232258 2-Prong Electrode Igniter Compatible with Suburban RV Water Heater",
     "type": "candidate",
@@ -35549,6 +35527,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61s5aE47WcL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCJLXLBX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPG6ZTZ5",
+    "title": "Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Duct Vent - High Temp",
+    "type": "candidate",
+    "score": 37.5,
+    "price": 34.99,
+    "bsr": 88729,
+    "image_url": "https://m.media-amazon.com/images/I/71MIb1lEUhL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
     "walmart_url": null
   },
   {
@@ -36803,6 +36792,17 @@
     "bsr": 422904,
     "image_url": "https://m.media-amazon.com/images/I/71mDPW2gvvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCYDD33Z",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKRFTZ85",
+    "title": "Car Heater Plug in Cigarette Lighter 12V 200W Windshield Defroster Defogger",
+    "type": "candidate",
+    "score": 35.0,
+    "price": 25.99,
+    "bsr": 109053,
+    "image_url": "https://m.media-amazon.com/images/I/71n2MTk69YL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKRFTZ85",
     "walmart_url": null
   },
   {
@@ -38500,17 +38500,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8RD33C6",
-    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Parts,13.5×13.5in,Birch White",
-    "type": "candidate",
-    "score": 32.0,
-    "price": 26.88,
-    "bsr": 120443,
-    "image_url": "https://m.media-amazon.com/images/I/71oK1YKTyKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8RD33C6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKTNW7KQ",
     "title": "Trim-Gard 1 1/2&quot; x 50&#x27; CHROME  Body Side Molding CMV01-50 (Chrome, 20 Feet)",
     "type": "candidate",
@@ -38786,6 +38775,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFSTLPYM",
+    "title": "1 Pcs 2 Inch ×50 ft Rv Flex Aluminum Foil Air Ducting Hose Silver",
+    "type": "candidate",
+    "score": 31.5,
+    "price": 42.99,
+    "bsr": 111108,
+    "image_url": "https://m.media-amazon.com/images/I/81q2rivOwvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFSTLPYM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHJLMN71",
     "title": "Double Sided Butyl Sealant Tape 1/4 in x 1/2 in x 20 FT",
     "type": "candidate",
@@ -38915,17 +38915,6 @@
     "bsr": 51107,
     "image_url": "https://m.media-amazon.com/images/I/51DH-YrxY+L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HR39Z3WC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPG6ZTZ5",
-    "title": "Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Duct Vent - High Temp",
-    "type": "candidate",
-    "score": 31.5,
-    "price": 34.99,
-    "bsr": 135284,
-    "image_url": "https://m.media-amazon.com/images/I/71MIb1lEUhL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
     "walmart_url": null
   },
   {
@@ -40656,6 +40645,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8RD33C6",
+    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Parts,13.5×13.5in,Birch White",
+    "type": "candidate",
+    "score": 26.8,
+    "price": 26.88,
+    "bsr": 71812,
+    "image_url": "https://m.media-amazon.com/images/I/71oK1YKTyKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8RD33C6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HPDNKLS5",
     "title": "KYX Snowmobile Dolly with 1750 LBS Capacity,Heavy Duty Snowmobile Dolly Set",
     "type": "candidate",
@@ -41657,6 +41657,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG24Z6WF",
+    "title": "2-Pack Rear Cab Vent Louvers Compatible with Ram 1500 2500 3500, Replacement for 683236494AB",
+    "type": "candidate",
+    "score": 20.0,
+    "price": 22.99,
+    "bsr": 98346,
+    "image_url": "https://m.media-amazon.com/images/I/61hQ-jhAayL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG24Z6WF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFMXLXKY",
     "title": "0L4836A Stainless Steel Flex Gas Line Compatible with Generac, 3/4 Flexible Fuel Hose Assembly, Replacement for 0D3031 Generator Gas Supply System",
     "type": "candidate",
@@ -41709,17 +41720,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71tALiyj+gL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ84QVRN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG24Z6WF",
-    "title": "2-Pack Rear Cab Vent Louvers Compatible with Ram 1500 2500 3500, Replacement for 683236494AB",
-    "type": "candidate",
-    "score": 19.5,
-    "price": 22.99,
-    "bsr": 117566,
-    "image_url": "https://m.media-amazon.com/images/I/61hQ-jhAayL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG24Z6WF",
     "walmart_url": null
   },
   {
