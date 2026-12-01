@@ -1364,17 +1364,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHH8GLM4",
-    "title": "Wireless RV Leveling System, App RV Level for Motorhome Travel Trailer",
-    "type": "winner",
-    "score": 83.85,
-    "price": 48.78,
-    "bsr": 23767,
-    "image_url": "https://m.media-amazon.com/images/I/81-wadEeTCL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHH8GLM4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8JG1LBY",
     "title": "RV Airflow Compatible with Dometic FreshJet III Fast Cooling RV AC Silencer",
     "type": "winner",
@@ -2120,6 +2109,17 @@
     "bsr": 169387,
     "image_url": "https://m.media-amazon.com/images/I/71lkJsEGj1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBWYN8WZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHH8GLM4",
+    "title": "Wireless RV Leveling System, App RV Level for Motorhome Travel Trailer",
+    "type": "winner",
+    "score": 82.2,
+    "price": 69.99,
+    "bsr": 24658,
+    "image_url": "https://m.media-amazon.com/images/I/81-wadEeTCL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHH8GLM4",
     "walmart_url": null
   },
   {
@@ -13868,6 +13868,17 @@
     "bsr": 6405629,
     "image_url": "https://m.media-amazon.com/images/I/71WN3qd-agL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0D384F2GJ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8Y8VP54",
+    "title": "Universal Trailer Lock for 2-5/16&quot;, 2&quot; &amp; Bulldog Couplers",
+    "type": "should_test",
+    "score": 57.25,
+    "price": 79.99,
+    "bsr": 23344,
+    "image_url": "https://m.media-amazon.com/images/I/81hncnrns9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8Y8VP54",
     "walmart_url": null
   },
   {
