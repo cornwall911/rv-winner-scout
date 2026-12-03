@@ -770,17 +770,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJP6P2C",
-    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
-    "type": "winner",
-    "score": 88.85,
-    "price": 269.99,
-    "bsr": 28500,
-    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H73N41ZG",
     "title": "TP B3 8KW Diesel Heater Camouflage All-in-One with Bluetooth &amp; 3-in-1 Smart Remote (CO Monitor), 12V/24V &amp; 110-240V, 5L Tank, Silent Oil Pump, 18045ft Adaptive Altitude for RV Truck Camping",
     "type": "winner",
@@ -998,6 +987,17 @@
     "bsr": 30016,
     "image_url": "https://m.media-amazon.com/images/I/71bMPsJfn5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ5GTZLY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKJP6P2C",
+    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater | Smart LCD, Remote &amp; Bluetooth APP Control, For RVs, Campe",
+    "type": "winner",
+    "score": 87.35,
+    "price": 269.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/710bvaXZaoL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
     "walmart_url": null
   },
   {
@@ -1460,17 +1460,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71DohF6iOrL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJ6P3WR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGGSV85B",
-    "title": "RV Vent Fan 10-Speed Roof Vent Fan with Remote Control &amp; Rain Sensor 14 inch",
-    "type": "winner",
-    "score": 83.7,
-    "price": 134.5,
-    "bsr": 67220,
-    "image_url": "https://m.media-amazon.com/images/I/71VkXvTivKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGGSV85B",
     "walmart_url": null
   },
   {
@@ -3814,6 +3803,17 @@
     "bsr": 5460,
     "image_url": "https://m.media-amazon.com/images/I/61rMd6vtYzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNSNM6DP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGGSV85B",
+    "title": "RV Vent Fan 10-Speed Roof Vent Fan with Remote Control &amp; Rain Sensor 14 inch",
+    "type": "should_test",
+    "score": 77.85,
+    "price": 134.5,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71VkXvTivKL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGGSV85B",
     "walmart_url": null
   },
   {
