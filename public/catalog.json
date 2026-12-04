@@ -1,16 +1,5 @@
 [
   {
-    "asin": "B0HNXQVFDC",
-    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
-    "type": "winner",
-    "score": 90.6,
-    "price": 299.95,
-    "bsr": 521306,
-    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMK1NCPW",
     "title": "AUTO-VOX 7.2&quot; Solar Wireless Backup Camera, 1-Min Easy Magnetic Install | Intelligent Blind Spot Obstacle Alarm, 1080P HD IR",
     "type": "winner",
@@ -514,6 +503,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81uvHnbnJ2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H45FXY1V",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNXQVFDC",
+    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
+    "type": "winner",
+    "score": 89.25,
+    "price": 299.95,
+    "bsr": 709030,
+    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
   },
   {
@@ -2112,6 +2112,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLSGNQJG",
+    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
+    "type": "winner",
+    "score": 82.1,
+    "price": 199.99,
+    "bsr": 154328,
+    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GZLLJ9PF",
     "title": "RV Shower Head with Hose, High Pressure Handheld RV Shower Head Replacement with On Off Switch,5 Modes,Power Jet, Camper Shower Head for RV,Travel Trailer,Motorhome,Boat RV Essentials,Gray",
     "type": "winner",
@@ -2153,17 +2164,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/716F1UA5s5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZ2RS58N",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLSGNQJG",
-    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
-    "type": "winner",
-    "score": 81.95,
-    "price": 199.99,
-    "bsr": 129760,
-    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
     "walmart_url": null
   },
   {
@@ -16984,17 +16984,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 63.0,
-    "price": 269.0,
-    "bsr": 180429,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHDXR7Z1",
     "title": "4PCS Backup Camera Rain Shield &amp; Lens Guard, Rear View Car Protector | Rearview Curved Black PVC Canopy Adhesive Sun Shade Pr",
     "type": "candidate",
@@ -18499,6 +18488,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+6Hy6vJ7L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMDDT7DG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 57.0,
+    "price": 269.0,
+    "bsr": 174891,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
@@ -23001,6 +23001,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HS52BQR4",
+    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
+    "type": "candidate",
+    "score": 51.0,
+    "price": 287.47,
+    "bsr": 318901,
+    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGFSS464",
     "title": "12 Inch Gas Stove 2 Burner Propane Cooktop",
     "type": "candidate",
@@ -25264,6 +25275,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81t9HcCUSLL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFVR69FN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPSWLB37",
+    "title": "RV Antenna Amplified Roof Mount 4K 1080P for All TVs, 10m Cable",
+    "type": "candidate",
+    "score": 49.0,
+    "price": 59.49,
+    "bsr": 690958,
+    "image_url": "https://m.media-amazon.com/images/I/71-c-RcYpgL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPSWLB37",
     "walmart_url": null
   },
   {
@@ -27786,17 +27808,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HS52BQR4",
-    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
-    "type": "candidate",
-    "score": 47.0,
-    "price": 287.42,
-    "bsr": 179996,
-    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKGP31J4",
     "title": "Thetford 325191GAL Awning Cleaner",
     "type": "candidate",
@@ -28820,17 +28831,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPSWLB37",
-    "title": "RV Antenna Amplified Roof Mount 4K 1080P for All TVs, 10m Cable",
-    "type": "candidate",
-    "score": 46.25,
-    "price": 59.49,
-    "bsr": 532901,
-    "image_url": "https://m.media-amazon.com/images/I/71-c-RcYpgL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPSWLB37",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFSJGVY1",
     "title": "R001832 12V RV Awning Drive Motor",
     "type": "candidate",
@@ -29081,17 +29081,6 @@
     "bsr": 62898,
     "image_url": "https://m.media-amazon.com/images/I/71oLepJOXvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HM756X6N",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H73WKJVX",
-    "title": "Antenna Replacement for Furrion Back Up RV Camera",
-    "type": "candidate",
-    "score": 46.25,
-    "price": 6.99,
-    "bsr": 1358543,
-    "image_url": "https://m.media-amazon.com/images/I/61vIl1CBcUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H73WKJVX",
     "walmart_url": null
   },
   {
@@ -31182,6 +31171,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61grrY2APDL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9L1K3CP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H73WKJVX",
+    "title": "Antenna Replacement for Furrion Back Up RV Camera",
+    "type": "candidate",
+    "score": 44.0,
+    "price": 6.99,
+    "bsr": 397201,
+    "image_url": "https://m.media-amazon.com/images/I/61vIl1CBcUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H73WKJVX",
     "walmart_url": null
   },
   {
