@@ -451,17 +451,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF8FMS5G",
-    "title": "Diesel Heater 12KW, 8L All in One Diesel Air Heater 110/12/24V Parking Heater with App Control, Wireless Temperature Sensing and Altitude Mode for RV Garage Camper",
-    "type": "winner",
-    "score": 89.4,
-    "price": 239.99,
-    "bsr": 18705,
-    "image_url": "https://m.media-amazon.com/images/I/716N7nKiHyL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF8FMS5G",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBQG8J4Z",
     "title": "Magnetic Solar Wireless Backup Camera for Car, 7&quot; 1080P Monitor",
     "type": "winner",
@@ -668,6 +657,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Fl1DvaXbL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKYXJH9L",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF8FMS5G",
+    "title": "Diesel Heater 12KW, 8L All in One Diesel Air Heater 110/12/24V Parking Heater with App Control, Wireless Temperature Sensing and Altitude Mode for RV Garage Camper",
+    "type": "winner",
+    "score": 89.0,
+    "price": 239.99,
+    "bsr": 19914,
+    "image_url": "https://m.media-amazon.com/images/I/716N7nKiHyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF8FMS5G",
     "walmart_url": null
   },
   {
@@ -1892,17 +1892,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRYFFJ2R",
-    "title": "BLUETTI Elite 200 mini Portable Power Station 2009.6Wh Solar Generator | 4 1500W AC Ports, 3000W Surge, Fast Charge, 12V 30A",
-    "type": "winner",
-    "score": 82.55,
-    "price": 849.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/7123yvSMGzL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRYFFJ2R",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GZLGTZWJ",
     "title": "for Starlink Mini Power Supply Cable 12V 24V to 30V 3.5A DC Step Up Converter,10FT/3M 9V–28V Input IP68 Waterproof Adapter Cable for RV Camping Battery Pack Boat (DC Power Cord for Starlink Mini)",
     "type": "winner",
@@ -2629,17 +2618,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC6K52WC",
-    "title": "CTOLITY AP1000 1800W Portable Power Station, 1024Wh LiFePO4 Battery | (Peak 3600W) Solar Generator for Camping, UPS, Home Bac",
-    "type": "winner",
-    "score": 80.45,
-    "price": 399.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/41w6c1Xl83L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC6K52WC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5BJQJW3",
     "title": "RV Stabilizer Jack, Heavy Duty I-Beam Camper Anti-Sway, Fits Most Trailers",
     "type": "winner",
@@ -2923,6 +2901,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61FNlZ9xg2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H36WBTV5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC6K52WC",
+    "title": "AP1000 1800W Portable Power Station, 1024Wh LiFePO4 Battery",
+    "type": "should_test",
+    "score": 79.75,
+    "price": 399.99,
+    "bsr": 17648,
+    "image_url": "https://m.media-amazon.com/images/I/41w6c1Xl83L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC6K52WC",
     "walmart_url": null
   },
   {
@@ -3286,6 +3275,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71w4BZ-LmpL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GHF8F2PR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRYFFJ2R",
+    "title": "BLUETTI Elite 200 mini Portable Power Station 2009.6Wh Solar Generator",
+    "type": "should_test",
+    "score": 78.75,
+    "price": 849.0,
+    "bsr": 18897,
+    "image_url": "https://m.media-amazon.com/images/I/7123yvSMGzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRYFFJ2R",
     "walmart_url": null
   },
   {
@@ -5544,6 +5544,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFJJJ4J2",
+    "title": "Magnetic RV Insulated Door Cover for Winter, Curtain Size 30&#x27;&#x27; x 75&#x27;&#x27;",
+    "type": "should_test",
+    "score": 73.25,
+    "price": 32.99,
+    "bsr": 19348,
+    "image_url": "https://m.media-amazon.com/images/I/81u7hbFa03L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFJJJ4J2",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HLCYKGVW",
     "title": "Power Station with 15V 400A Automobile Charging Cable, 1800W",
     "type": "should_test",
@@ -5750,6 +5761,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hvyklMlbL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2RM82NK",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFVGLPHW",
+    "title": "AP400 Portable Power Station 345Wh 500W, with 100W Solar Panel",
+    "type": "should_test",
+    "score": 72.4,
+    "price": 279.99,
+    "bsr": 19241,
+    "image_url": "https://m.media-amazon.com/images/I/71kXb6PqPhL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFVGLPHW",
     "walmart_url": null
   },
   {
@@ -7051,17 +7073,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFVGLPHW",
-    "title": "AP400 Portable Power Station 345Wh 500W, with 100W Solar Panel",
-    "type": "should_test",
-    "score": 68.5,
-    "price": 279.99,
-    "bsr": 16051,
-    "image_url": "https://m.media-amazon.com/images/I/71kXb6PqPhL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFVGLPHW",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYQQZQD6",
     "title": "Adjustable Trailer Hitch - Drop Hitch Fit 2&quot; Receiver -8&quot; Drop/Rise",
     "type": "should_test",
@@ -7378,6 +7389,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61qBHYmuHdL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7WXQTMT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8SP7SNL",
+    "title": "Heated Water Hose for RV 25FT, -40°F Freeze Resistant Heated Hose with Thermostat, for Winter Camping, Travel Trailer Motorhome",
+    "type": "should_test",
+    "score": 68.0,
+    "price": 69.99,
+    "bsr": 15223,
+    "image_url": "https://m.media-amazon.com/images/I/71lWMprlVlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8SP7SNL",
     "walmart_url": null
   },
   {
@@ -7840,17 +7862,6 @@
     "bsr": 8516,
     "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJW4L1N1",
-    "title": "8Pcs Waterproof Rear View Camera Rain Shield Cover",
-    "type": "should_test",
-    "score": 66.8,
-    "price": 12.99,
-    "bsr": 15497,
-    "image_url": "https://m.media-amazon.com/images/I/71YFOB-urkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJW4L1N1",
     "walmart_url": null
   },
   {
@@ -8368,17 +8379,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/817pZjBR82L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGKKRT94",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFJJJ4J2",
-    "title": "Magnetic RV Insulated Door Cover for Winter, Curtain Size 30&#x27;&#x27; x 75&#x27;&#x27;",
-    "type": "should_test",
-    "score": 65.7,
-    "price": 32.99,
-    "bsr": 18165,
-    "image_url": "https://m.media-amazon.com/images/I/81u7hbFa03L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFJJJ4J2",
     "walmart_url": null
   },
   {
@@ -10337,17 +10337,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/618uHgEfKuL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDNNMNB4",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8SP7SNL",
-    "title": "Heated Water Hose for RV 25FT, -40°F Freeze Resistant Heated Hose with Thermostat, for Winter Camping, Travel Trailer Motorho",
-    "type": "should_test",
-    "score": 62.75,
-    "price": 63.16,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71lWMprlVlL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8SP7SNL",
     "walmart_url": null
   },
   {
@@ -16797,17 +16786,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGF44YWX",
-    "title": "LUHLEE 218 LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
-    "type": "candidate",
-    "score": 65.1,
-    "price": 45.99,
-    "bsr": 13386,
-    "image_url": "https://m.media-amazon.com/images/I/911x20YVNEL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF44YWX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H41M799K",
     "title": "RV Propane Tank Cover,Mountain Camper Gas Cylinder Cover Fits 30LB Dual Propane Tanks for RV/Trailer/Camper Accessories Waterproof&amp; Weather Resistant",
     "type": "candidate",
@@ -16860,6 +16838,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71e1ym66u0L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGK6GDV9",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJW4L1N1",
+    "title": "8Pcs Waterproof Rear View Camera Rain Shield Cover",
+    "type": "candidate",
+    "score": 64.1,
+    "price": 14.99,
+    "bsr": 12378,
+    "image_url": "https://m.media-amazon.com/images/I/71YFOB-urkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJW4L1N1",
     "walmart_url": null
   },
   {
@@ -17116,6 +17105,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGF44YWX",
+    "title": "LUHLEE 218 LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
+    "type": "candidate",
+    "score": 62.5,
+    "price": 45.99,
+    "bsr": 16421,
+    "image_url": "https://m.media-amazon.com/images/I/911x20YVNEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF44YWX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKR91MZQ",
     "title": "4PCS Car Backup Camera Rain Shield &amp; Cover,4 Lens Protectors,Waterproof",
     "type": "candidate",
@@ -17263,8 +17263,8 @@
     "title": "368 LED Magnetic Solar Lights Outdoor Waterproof with Motion Sensor",
     "type": "candidate",
     "score": 61.7,
-    "price": 30.99,
-    "bsr": 19515,
+    "price": 25.64,
+    "bsr": 15922,
     "image_url": "https://m.media-amazon.com/images/I/71v2MkvC6BL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7C349DW",
     "walmart_url": null
@@ -22187,17 +22187,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8JZSWNX",
-    "title": "RV Extension Cord 25 FT 50 Amp NEMA 14-50P to 14-50R Heavy Duty Black",
-    "type": "candidate",
-    "score": 51.75,
-    "price": 89.99,
-    "bsr": 15634,
-    "image_url": "https://m.media-amazon.com/images/I/71EsYva7ylL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8JZSWNX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNVBF1WS",
     "title": "RV Roof Cover 210D Oxford, Waterproof UV Protection Camper Top Cover | With 22 Securing Straps &amp; Storage Bag, Snowproof Dustp",
     "type": "candidate",
@@ -24200,17 +24189,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0GF27BWJ6",
-    "title": "AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black",
-    "type": "candidate",
-    "score": 50.0,
-    "price": 31.99,
-    "bsr": 13407,
-    "image_url": "https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GF27BWJ6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH8S5BHC",
     "title": "Wayona 100lb Propane Tank Cover Black Insulated Water-Resistant RV Blanket | 3 Layer Heavy Duty Oxford, 2mm Pearl, Fleece, Re",
     "type": "candidate",
@@ -26078,6 +26056,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Z2fNZC-zL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9GZL8R7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8JZSWNX",
+    "title": "RV Extension Cord 25 FT 50 Amp NEMA 14-50P to 14-50R Heavy Duty Black",
+    "type": "candidate",
+    "score": 48.25,
+    "price": 89.99,
+    "bsr": 15033,
+    "image_url": "https://m.media-amazon.com/images/I/71EsYva7ylL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8JZSWNX",
     "walmart_url": null
   },
   {
@@ -29403,6 +29392,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0GVY5VPY6",
+    "title": "30 Amp to 110V 20 Amp RV Power Adapter, NEMA TT-30P to 3x5-15R/20R with LED",
+    "type": "candidate",
+    "score": 46.0,
+    "price": 16.99,
+    "bsr": 19533,
+    "image_url": "https://m.media-amazon.com/images/I/71fLsYeU-jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GVY5VPY6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8F5ZV3Y",
     "title": "Magnetic RV Floor Vent Cover 2 Pack, RV Vent Register 2&quot;x10&quot; Aluminum Removable Camper Trailer Floor Vent with Magnetic Pull",
     "type": "candidate",
@@ -29422,6 +29422,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71J0rLbCGmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMBSWLNL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0GF27BWJ6",
+    "title": "AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black",
+    "type": "candidate",
+    "score": 45.75,
+    "price": 31.99,
+    "bsr": 11779,
+    "image_url": "https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GF27BWJ6",
     "walmart_url": null
   },
   {
@@ -29884,17 +29895,6 @@
     "bsr": 2427,
     "image_url": "https://m.media-amazon.com/images/I/71HLihd04iL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HP1FDCP1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0GVY5VPY6",
-    "title": "30 Amp to 110V 20 Amp RV Power Adapter, NEMA TT-30P to 3x5-15R/20R with LED",
-    "type": "candidate",
-    "score": 45.25,
-    "price": 13.99,
-    "bsr": 45330,
-    "image_url": "https://m.media-amazon.com/images/I/71fLsYeU-jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GVY5VPY6",
     "walmart_url": null
   },
   {
@@ -32593,6 +32593,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG23N7YF",
+    "title": "Butyl Sealant Tape, 13Ft 5/16 Inch Waterproof Headlight Rope",
+    "type": "candidate",
+    "score": 43.0,
+    "price": 6.99,
+    "bsr": 18855,
+    "image_url": "https://m.media-amazon.com/images/I/61NQK16ByKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG23N7YF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFHVTH48",
     "title": "4&quot; Extension Clear RV Sewer HoseAdapter - Odor-Proof &amp; Leak-Proof | Anti-Aging Resin, Leak-Proof &amp; Odor-Proof Waste Valve Con",
     "type": "candidate",
@@ -34507,17 +34518,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQHV6T4J",
-    "title": "Hand Crank Charger for Cell Phone,Mobile Phone Usb Hand Crank Charger,Blue",
-    "type": "candidate",
-    "score": 40.45,
-    "price": 5.55,
-    "bsr": 17246,
-    "image_url": "https://m.media-amazon.com/images/I/71NS04ZAN9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQHV6T4J",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDPF7N4W",
     "title": "50Pcs Pan Head Metal RV Screws Black #8 x 1-1/2&quot; Self Tapping Screw | RV Interior and Exterior Square/Phillips Drive Twin Fas",
     "type": "candidate",
@@ -35120,6 +35120,17 @@
     "bsr": 43888,
     "image_url": "https://m.media-amazon.com/images/I/61eI+Z-LghL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBVDV7K1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQHV6T4J",
+    "title": "Hand Crank Charger for Cell Phone,Mobile Phone Usb Hand Crank Charger,Blue",
+    "type": "candidate",
+    "score": 39.5,
+    "price": 5.55,
+    "bsr": 16956,
+    "image_url": "https://m.media-amazon.com/images/I/71NS04ZAN9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQHV6T4J",
     "walmart_url": null
   },
   {
@@ -36352,17 +36363,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61s5aE47WcL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCJVKQG9",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG23N7YF",
-    "title": "Butyl Sealant Tape, 13Ft 5/16 Inch Waterproof Headlight Rope",
-    "type": "candidate",
-    "score": 37.75,
-    "price": 6.99,
-    "bsr": 27001,
-    "image_url": "https://m.media-amazon.com/images/I/61NQK16ByKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG23N7YF",
     "walmart_url": null
   },
   {
