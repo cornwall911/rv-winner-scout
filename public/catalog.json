@@ -748,17 +748,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKZ19QB3",
-    "title": "8KW Diesel Parking Heater 12V/24V with App Control and LCD Display | Automatic Start and Stop, for RV Garage Camper Fishing S",
-    "type": "winner",
-    "score": 88.85,
-    "price": 104.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61aG5bLRxyL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKZ19QB3",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GWQ8BS75",
     "title": "AUTO-VOX 2 Solar Wireless Backup Camera: Dual Antenna for Stable Live View | 1Min Quick Install, 6&quot; Dual-Split Screen with 10",
     "type": "winner",
@@ -968,17 +957,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJP6P2C",
-    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater | Smart LCD, Remote &amp; Bluetooth APP Control, For RVs, Campe",
-    "type": "winner",
-    "score": 87.35,
-    "price": 269.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/710bvaXZaoL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2VY8LB2",
     "title": "9L Large Diesel Heater, 8KW 110V/240V/12V/24V All-in-One Diesel Air Heater with LCD Display, Wireless Remote, Perfect for Truck, RV, Household, Car, Camper, Boat, White",
     "type": "winner",
@@ -1064,6 +1042,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71VsFZ4sSvL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H25V471H",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKZ19QB3",
+    "title": "8KW Diesel Parking Heater 12V/24V with App Control and LCD Display",
+    "type": "winner",
+    "score": 85.7,
+    "price": 103.99,
+    "bsr": 84346,
+    "image_url": "https://m.media-amazon.com/images/I/61aG5bLRxyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKZ19QB3",
     "walmart_url": null
   },
   {
@@ -2560,6 +2549,17 @@
     "bsr": 28204,
     "image_url": "https://m.media-amazon.com/images/I/61cdOdn1OAL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6JV8ZG9",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKJP6P2C",
+    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
+    "type": "winner",
+    "score": 80.75,
+    "price": 269.99,
+    "bsr": 50998,
+    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
     "walmart_url": null
   },
   {
@@ -8624,17 +8624,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPG6ZTZ5",
-    "title": "Leafgreen Solutions LLC Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Du",
-    "type": "should_test",
-    "score": 65.25,
-    "price": 34.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MIb1lEUhL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH9BYJBB",
     "title": "RV Skirting for Winter - Heavy Duty Insulated Camper Skirt for Travel Trailer,5th Wheel,Motorhome &amp; Class A/B/C,Windproof Waterproof Snowproof Bottom Cover with Lock Cable (2.6ft High, 20ft Length)",
     "type": "should_test",
@@ -11943,6 +11932,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71dxs2iqEiL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJH7WXKG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H418JLC8",
+    "title": "Hon&amp;Guan Metal RV Exhaust Vent Cover with Mesh and Noise Reduction Pad",
+    "type": "should_test",
+    "score": 61.15,
+    "price": 35.99,
+    "bsr": 65452,
+    "image_url": "https://m.media-amazon.com/images/I/61FrlgtTz-L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H418JLC8",
     "walmart_url": null
   },
   {
@@ -23122,6 +23122,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMCBFX4Z",
+    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Yellow",
+    "type": "candidate",
+    "score": 50.8,
+    "price": 159.99,
+    "bsr": 83693,
+    "image_url": "https://m.media-amazon.com/images/I/61VJCN7-vlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCBFX4Z",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHXD3J2R",
     "title": "Aluminum Retractable Ladder, Foldable with Hook, 10.5 ft, 330 lb Load Capacity, for RV, Attic, and Home",
     "type": "candidate",
@@ -29953,17 +29964,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H418JLC8",
-    "title": "Hon&amp;Guan Metal RV Exhaust Vent Cover with Mesh and Noise Reduction Pad | Magnetic Seal, External Locking Clip, Adjustable Dep",
-    "type": "candidate",
-    "score": 45.3,
-    "price": 35.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61FrlgtTz-L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H418JLC8",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGKPYXLZ",
     "title": "2 in. Receiver Hitch Riser/Drop, 7 and 9 Inches Extender (6 1/4&quot; Rise)",
     "type": "candidate",
@@ -34507,6 +34507,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPG6ZTZ5",
+    "title": "Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Duct Vent - High Temp",
+    "type": "candidate",
+    "score": 40.5,
+    "price": 34.99,
+    "bsr": 72262,
+    "image_url": "https://m.media-amazon.com/images/I/71MIb1lEUhL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H6YCB91Z",
     "title": "Cot Sheet Set, 30&quot; x 75&quot; - Cot Size Mattress Sheets - Cream",
     "type": "candidate",
@@ -35934,6 +35945,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61rsiGRQp-L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGB5V6VL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFSTLPYM",
+    "title": "1 Pcs 2 Inch ×50 ft Rv Flex Aluminum Foil Air Ducting Hose Silver",
+    "type": "candidate",
+    "score": 38.7,
+    "price": 41.99,
+    "bsr": 79273,
+    "image_url": "https://m.media-amazon.com/images/I/81q2rivOwvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFSTLPYM",
     "walmart_url": null
   },
   {
@@ -40007,17 +40029,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFSTLPYM",
-    "title": "1 Pcs 2 Inch ×50 ft Rv Flex Aluminum Foil Air Ducting Hose Silver",
-    "type": "candidate",
-    "score": 31.5,
-    "price": 42.99,
-    "bsr": 111108,
-    "image_url": "https://m.media-amazon.com/images/I/81q2rivOwvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFSTLPYM",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHJLMN71",
     "title": "Double Sided Butyl Sealant Tape 1/4 in x 1/2 in x 20 FT",
     "type": "candidate",
@@ -41690,6 +41701,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8RD33C6",
+    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Parts,13.5×13.5in,Birch White",
+    "type": "candidate",
+    "score": 27.7,
+    "price": 26.88,
+    "bsr": 62814,
+    "image_url": "https://m.media-amazon.com/images/I/71oK1YKTyKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8RD33C6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFTPRYST",
     "title": "2 Inch Trailer Hitch Cover Tube Cover Plug Cap for Ford Pickup, SUV, Jeep, Cars, Trucks, RV &amp; More Exterior Accessories(s‘t)",
     "type": "candidate",
@@ -41907,17 +41929,6 @@
     "bsr": 645641,
     "image_url": "https://m.media-amazon.com/images/I/91uOqNgjLrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFKWS461",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8RD33C6",
-    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Parts,13.5×13.5in,Birch White",
-    "type": "candidate",
-    "score": 26.8,
-    "price": 26.88,
-    "bsr": 71812,
-    "image_url": "https://m.media-amazon.com/images/I/71oK1YKTyKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8RD33C6",
     "walmart_url": null
   },
   {
