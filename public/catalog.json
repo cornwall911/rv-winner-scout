@@ -165,17 +165,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRK9WDMD",
-    "title": "Solar Wireless Backup Camera, 5&quot; 1080P DVR Monitor, 2-Min No-Wiring Installation Back Up Camera, 4800mAh Battery, Stable Sign",
-    "type": "winner",
-    "score": 90.05,
-    "price": 89.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71PUp0zmnaL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRK9WDMD",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7RNQ74N",
     "title": "WiFi Solar Magnetic Backup Camera, 1080P Night Vision RV Trailer",
     "type": "winner",
@@ -833,6 +822,17 @@
     "bsr": 45015,
     "image_url": "https://m.media-amazon.com/images/I/61eBApXyDeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCNZ34D1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRK9WDMD",
+    "title": "Solar Wireless Backup Camera, 5&quot; 1080P DVR Monitor, 2-Min No-Wiring Installation Back Up Camera, 4800mAh Battery, Stable Signal, IP69K Waterproof Reverse Camera for Car, SUV, Pickup, Truck, Trailer",
+    "type": "winner",
+    "score": 88.5,
+    "price": 89.99,
+    "bsr": 14327,
+    "image_url": "https://m.media-amazon.com/images/I/71PUp0zmnaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRK9WDMD",
     "walmart_url": null
   },
   {
@@ -5588,17 +5588,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBQ26RYC",
-    "title": "Portable Power Station 300W, 296Wh Battery Generator for Emergency Backup",
-    "type": "should_test",
-    "score": 73.05,
-    "price": 129.99,
-    "bsr": 17644,
-    "image_url": "https://m.media-amazon.com/images/I/71UP0idnBjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBQ26RYC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6HK6QQT",
     "title": "50 Amp RV Surge Protector with Circuit Analyzer: 20000J Surge Protection, Auto Power Disconnect, Real-Time Voltage Display &amp; Overheat Protection for RV Campers and Campgrounds",
     "type": "should_test",
@@ -5706,6 +5695,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81PRQRJUEAL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GY8WY7LL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBQ26RYC",
+    "title": "Portable Power Station 300W, 296Wh Battery Generator for Emergency Backup",
+    "type": "should_test",
+    "score": 72.75,
+    "price": 119.99,
+    "bsr": 20917,
+    "image_url": "https://m.media-amazon.com/images/I/71UP0idnBjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBQ26RYC",
     "walmart_url": null
   },
   {
