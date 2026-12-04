@@ -363,17 +363,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNG5T722",
-    "title": "Ductless Wall Mounted Air Conditioner for RV, 2000W White,55cm",
-    "type": "winner",
-    "score": 89.55,
-    "price": 105.99,
-    "bsr": 236338,
-    "image_url": "https://m.media-amazon.com/images/I/61Hb6r+P1xL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNG5T722",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC5V3KLK",
     "title": "AUTO-VOX 2 Solar Wireless Backup Camera, 7.2&quot; Split Screen for Dual Views | 3 Min Install, 1080P Dual View, Dual Antenna Sign",
     "type": "winner",
@@ -1086,6 +1075,17 @@
     "bsr": 47730,
     "image_url": "https://m.media-amazon.com/images/I/71VkXvTivKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGGSV85B",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNG5T722",
+    "title": "Ductless Wall Mounted Air Conditioner for RV, 2000W White,55cm | 2-in-1 Portable AC Heater Combo, Aire Acondicionado de Pared",
+    "type": "winner",
+    "score": 85.0,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Hb6r+P1xL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNG5T722",
     "walmart_url": null
   },
   {
@@ -10824,17 +10824,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H7H16JBF",
-    "title": "14 Inch RV Roof Vent Cover, No Drilling Aerodynamic Weatherproof Replacement for Camper Trailer Motorhome, Fits Ventline Elixir Heng&#x27;s Jensen 14x14 Vents",
-    "type": "should_test",
-    "score": 62.4,
-    "price": 31.99,
-    "bsr": 122022,
-    "image_url": "https://m.media-amazon.com/images/I/61KtLOf7PSL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H7H16JBF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H3PBWG6Q",
     "title": "Roof Rack Awning Mount Brackets, Heavy Duty Quick Release &amp; Detachable",
     "type": "should_test",
@@ -17416,9 +17405,9 @@
     "asin": "B0H8XZYCK4",
     "title": "Clip‑on/Hang/Stand Car Fan with LED Display,USB Quiet Vehicle Fan",
     "type": "candidate",
-    "score": 60.9,
+    "score": 60.8,
     "price": 19.99,
-    "bsr": 394732,
+    "bsr": 279993,
     "image_url": "https://m.media-amazon.com/images/I/71qwCiouCGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8XZYCK4",
     "walmart_url": null
@@ -17740,6 +17729,17 @@
     "bsr": 22324,
     "image_url": "https://m.media-amazon.com/images/I/81bcF+nKbTL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGF9NF61",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H7H16JBF",
+    "title": "14 Inch RV Roof Vent Cover, No Drilling Aerodynamic Weatherproof Replacement for Camper Trailer Motorhome, Fits Ventline Elixir Heng&#x27;s Jensen 14x14 Vents",
+    "type": "candidate",
+    "score": 59.5,
+    "price": 39.99,
+    "bsr": 310327,
+    "image_url": "https://m.media-amazon.com/images/I/61KtLOf7PSL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H7H16JBF",
     "walmart_url": null
   },
   {
@@ -24849,6 +24849,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8F5ZV3Y",
+    "title": "Magnetic RV Floor Vent Cover 2 Pack, RV Vent Register 2&quot;x10&quot; Aluminum Removable Camper Trailer Floor Vent with Magnetic Pull Handle, Double Layer Pet Friendly, Smooth Rounded Edge for Motorhome",
+    "type": "candidate",
+    "score": 49.5,
+    "price": 28.99,
+    "bsr": 317162,
+    "image_url": "https://m.media-amazon.com/images/I/710CE0T5KTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8F5ZV3Y",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HN4NXVBV",
     "title": "400W Boat Engine Compartment Heater, Marine Bilge Heater for Boats",
     "type": "candidate",
@@ -29491,17 +29502,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8F5ZV3Y",
-    "title": "Magnetic RV Floor Vent Cover 2 Pack, RV Vent Register 2&quot;x10&quot; Aluminum Removable Camper Trailer Floor Vent with Magnetic Pull",
-    "type": "candidate",
-    "score": 45.9,
-    "price": 29.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/710CE0T5KTL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8F5ZV3Y",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMBSWLNL",
     "title": "6 Step RV Steps with 2 Handrails, Heavy-Duty Non-Slip RV Stairs | Wide Platform for Hot Tub Spa Camper 5th Wheel Mobile Home",
     "type": "candidate",
@@ -32513,6 +32513,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/412WF9qaQAL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJXZSBP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF76WBHN",
+    "title": "RV Furnace Lgniter Electrode 231933 Fit for Suburban NT Series",
+    "type": "candidate",
+    "score": 43.25,
+    "price": 18.99,
+    "bsr": 314456,
+    "image_url": "https://m.media-amazon.com/images/I/51yMDeVz7kL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF76WBHN",
     "walmart_url": null
   },
   {
@@ -37221,17 +37232,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71uP5fd2noL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6VQ7WDM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF76WBHN",
-    "title": "RV Furnace Lgniter Electrode 231933 Fit for Suburban NT Series",
-    "type": "candidate",
-    "score": 36.5,
-    "price": 18.99,
-    "bsr": 395320,
-    "image_url": "https://m.media-amazon.com/images/I/51yMDeVz7kL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF76WBHN",
     "walmart_url": null
   },
   {
