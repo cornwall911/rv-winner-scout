@@ -2464,6 +2464,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNNTX37S",
+    "title": "VANNCAMP Bug Screen for 2014-2027 Ram ProMaster High Roof Sliding Door",
+    "type": "winner",
+    "score": 81.25,
+    "price": 119.0,
+    "bsr": 208471,
+    "image_url": "https://m.media-amazon.com/images/I/71Ky8hEQZ-L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNNTX37S",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HC3J97LL",
     "title": "AUTOXBERT Solar RV Vent Fan - White | No-Wire Solar Powered Roof Vent for Camper, Quiet Odor Moisture Removal, 7&quot; Heavy-Duty Low-Profile Design",
     "type": "winner",
@@ -3927,17 +3938,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQMJQWDP",
-    "title": "RV Door Window Shade Cover - Magnetic RV Blackout Window Cover with UV Protection and Privacy Features (25 * 16 in) Foldable Magnet Design, Waterproof (Grey, 1 Pack (25&quot; L x 16&quot; W))",
-    "type": "should_test",
-    "score": 77.75,
-    "price": 21.84,
-    "bsr": 5929,
-    "image_url": "https://m.media-amazon.com/images/I/81AXeCXDxvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQMJQWDP",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7HHC377",
     "title": "200W Power Inverter Compatible with Milwaukee 18V Batteries",
     "type": "should_test",
@@ -4086,7 +4086,7 @@
     "type": "should_test",
     "score": 77.45,
     "price": 89.95,
-    "bsr": 78526,
+    "bsr": 76350,
     "image_url": "https://m.media-amazon.com/images/I/61PrEBppErL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HL58WNDF",
     "walmart_url": null
@@ -4188,6 +4188,17 @@
     "bsr": 8765,
     "image_url": "https://m.media-amazon.com/images/I/812BxqytrML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0G8HQRTVS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H88MX35S",
+    "title": "MoonMount Oval Heavy Duty Vacuum Anchor for Awnings, Camping Accessories",
+    "type": "should_test",
+    "score": 77.15,
+    "price": 46.75,
+    "bsr": 199786,
+    "image_url": "https://m.media-amazon.com/images/I/51T7PXRJshL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H88MX35S",
     "walmart_url": null
   },
   {
@@ -6105,17 +6116,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNNTX37S",
-    "title": "VANNCAMP Bug Screen for 2014-2026 Ram ProMaster High Roof Sliding Door",
-    "type": "should_test",
-    "score": 71.5,
-    "price": 84.0,
-    "bsr": 94742,
-    "image_url": "https://m.media-amazon.com/images/I/71Ky8hEQZ-L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNNTX37S",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5BTXSVN",
     "title": "FOGATTI Camper Heater 35,000 BTU - for Camper, Motorhome, RV Owners | 40dB Whisper-Quiet ，Easy Installation for Camper, Motor",
     "type": "should_test",
@@ -6806,17 +6806,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71OFMpH7Y2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2XHVKWH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H88MX35S",
-    "title": "MoonMount Oval Heavy Duty Vacuum Anchor for Awnings, Camping Accessories | Drill-free Quick Installation on Any Smooth Surfac",
-    "type": "should_test",
-    "score": 69.25,
-    "price": 55.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51T7PXRJshL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H88MX35S",
     "walmart_url": null
   },
   {
@@ -7565,6 +7554,17 @@
     "bsr": 116718,
     "image_url": "https://m.media-amazon.com/images/I/71mcyev47RL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKHKLYTF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQMJQWDP",
+    "title": "RV Door Window Shade Cover - Magnetic RV Blackout Window Cover with UV Protection and Privacy Features (25 * 16 in) Foldable Magnet Design, Waterproof (Grey, 1 Pack (25&quot; L x 16&quot; W))",
+    "type": "should_test",
+    "score": 67.85,
+    "price": 21.84,
+    "bsr": 5945,
+    "image_url": "https://m.media-amazon.com/images/I/81AXeCXDxvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQMJQWDP",
     "walmart_url": null
   },
   {
@@ -8390,6 +8390,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81cGWNYsRBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJZHDWNH",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK48HY9F",
+    "title": "2 Pcs 79&quot; x 71&quot; Van Privacy Curtains, Self-adhesive Rv Cab Divider Curtains",
+    "type": "should_test",
+    "score": 66.15,
+    "price": 21.99,
+    "bsr": 111463,
+    "image_url": "https://m.media-amazon.com/images/I/71rXeFbvm5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK48HY9F",
     "walmart_url": null
   },
   {
@@ -9504,17 +9515,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBVDYXZT",
-    "title": "2-Panel RV Screen Door Protector, Adjustable 16.5-31.1 Inch",
-    "type": "should_test",
-    "score": 64.15,
-    "price": 37.48,
-    "bsr": 81699,
-    "image_url": "https://m.media-amazon.com/images/I/81pXkPfqjkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBVDYXZT",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNMVCWKW",
     "title": "Briidea\nBluetooth\n2-in-1\nRV\nUniversal\nDetector",
     "type": "should_test",
@@ -9941,6 +9941,17 @@
     "bsr": 41801,
     "image_url": "https://m.media-amazon.com/images/I/71Qd+CzJ7tL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDLSRCFT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBVDYXZT",
+    "title": "2-Panel RV Screen Door Protector, Adjustable 16.5-31.1 Inch",
+    "type": "should_test",
+    "score": 63.5,
+    "price": 37.48,
+    "bsr": 84549,
+    "image_url": "https://m.media-amazon.com/images/I/81pXkPfqjkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBVDYXZT",
     "walmart_url": null
   },
   {
@@ -12383,6 +12394,17 @@
     "bsr": 1730227,
     "image_url": "https://m.media-amazon.com/images/I/61HAPc2wcdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCR5GFYG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9MCZWJK",
+    "title": "RV Windshield Curtain for Class A Motorhomes, 120&quot;x40&quot;, Grey, 2 Pcs",
+    "type": "should_test",
+    "score": 60.9,
+    "price": 122.98,
+    "bsr": 200124,
+    "image_url": "https://m.media-amazon.com/images/I/91a5cSJoTNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9MCZWJK",
     "walmart_url": null
   },
   {
@@ -18689,17 +18711,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HK48HY9F",
-    "title": "2 Pcs 79&quot; x 71&quot; Van Privacy Curtains, Self-adhesive Rv Cab Divider Curtains | Blackout Car Curtains, Light Blocking Camper Cu",
-    "type": "candidate",
-    "score": 57.75,
-    "price": 21.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rXeFbvm5L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK48HY9F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5P5FYKZ",
     "title": "Mmtowus Adjustable Trailer Hitch -Drop Hitch Fit 2.5&quot; Receiver-8&quot; Drop/Rise | Tri Ball Mount with Hook (1-7/8&#x27;&#x27;, 2&#x27;&#x27; &amp; 2-5/16",
     "type": "candidate",
@@ -24230,17 +24241,6 @@
     "bsr": 186587,
     "image_url": "https://m.media-amazon.com/images/I/41odpT5VXrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF7XBDY2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9MCZWJK",
-    "title": "RV Windshield Curtain for Class A Motorhomes, 120&quot;x40&quot;, Grey, 2 Pcs | 99% Blackout Privacy Cover, 1000GSM Cotton Blend, Rustp",
-    "type": "candidate",
-    "score": 50.25,
-    "price": 122.98,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/91a5cSJoTNL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9MCZWJK",
     "walmart_url": null
   },
   {
