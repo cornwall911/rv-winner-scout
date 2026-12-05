@@ -1903,6 +1903,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9D4PRLN",
+    "title": "Banrterd 65,000 BTU RV Tankless Water Heater, 12V DC, 18x15 inches Black | with Dual Water Outlet, On Demand Instant Hot Wate",
+    "type": "winner",
+    "score": 82.5,
+    "price": 349.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61GYLdtZr6L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9D4PRLN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H1Q4CX8C",
     "title": "12V 12000 BTU Split Truck Air Conditioner, Super Quiet Fast Cooling DC Parking AC for Semi Truck, RV, Camper, Construction Ve",
     "type": "winner",
@@ -2065,17 +2076,6 @@
     "bsr": 346307,
     "image_url": "https://m.media-amazon.com/images/I/51phnDG11gL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ67BVFB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF7Z18Y3",
-    "title": "12V RV Macerator Pump, 20.5 Ft Extended Cables, 12 GPM, Storage Box",
-    "type": "winner",
-    "score": 82.2,
-    "price": 124.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/71qb2VXlbmL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7Z18Y3",
     "walmart_url": null
   },
   {
@@ -2648,17 +2648,6 @@
     "bsr": 46979,
     "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9D4PRLN",
-    "title": "Banrterd 65,000 BTU RV Tankless Water Heater, 12V DC, 18x15 inches Black | with Dual Water Outlet, On Demand Instant Hot Wate",
-    "type": "winner",
-    "score": 80.5,
-    "price": 329.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61GYLdtZr6L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9D4PRLN",
     "walmart_url": null
   },
   {
@@ -6886,17 +6875,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFFM29XR",
-    "title": "87 Gallon/330L Water Bladder Tank - Portable Collapsible Water Storage Bag with Heavy-Duty PVC Material for Camping,RV,Emergency Water Storage,Garden Irrigation,Farm&amp;Outdoor Use,Blue",
-    "type": "should_test",
-    "score": 69.25,
-    "price": 49.99,
-    "bsr": 22789,
-    "image_url": "https://m.media-amazon.com/images/I/71AB0q-J0gL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFFM29XR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8PBXKSD",
     "title": "RV Water Inlet Funnel Wide Mouth 3D Printed Funnel for 1¼&#x27;&#x27; Inlet, Blue",
     "type": "should_test",
@@ -7645,17 +7623,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGFV771V",
-    "title": "12&quot; x 18&quot; RV Tank Heater Pad 2PCS, RV Holding Tank Heater Pad up to 50Gals | RV Holding Tank Heating Pad with Automatic Therm",
-    "type": "should_test",
-    "score": 67.55,
-    "price": 38.89,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qFrt3vAiL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGFV771V",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHSC7N3R",
     "title": "Backup Camera Rain Hood Cover，Waterproof Rear View Camera Rain Shield Cover",
     "type": "should_test",
@@ -7664,6 +7631,17 @@
     "bsr": 44630,
     "image_url": "https://m.media-amazon.com/images/I/71B5jFQNwcL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHSC7N3R",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7Z18Y3",
+    "title": "12V RV Macerator Pump, 20.5 Ft Extended Cables, 12 GPM, Storage Box",
+    "type": "should_test",
+    "score": 67.5,
+    "price": 104.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/71qb2VXlbmL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7Z18Y3",
     "walmart_url": null
   },
   {
@@ -10065,6 +10043,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGFV771V",
+    "title": "12&quot; x 18&quot; RV Tank Heater Pad 2PCS, RV Holding Tank Heater Pad up to 50Gals",
+    "type": "should_test",
+    "score": 63.25,
+    "price": 38.89,
+    "bsr": 29725,
+    "image_url": "https://m.media-amazon.com/images/I/71qFrt3vAiL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGFV771V",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2TXXY2N",
     "title": "RV Magnetic Screen Door, 33.5&quot; x 80.7&quot;, PET Mesh, Buckle Tie-Backs",
     "type": "should_test",
@@ -10568,6 +10557,17 @@
     "bsr": 121932,
     "image_url": "https://m.media-amazon.com/images/I/81teSkhC7VL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HS7GYPWB",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFFM29XR",
+    "title": "YYLXTEX 264 Gallon/1000L Water Bladder Tank - Portable Collapsible Water Storage Bag with Heavy-Duty PVC Material for Camping",
+    "type": "should_test",
+    "score": 62.75,
+    "price": 89.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71HsCy+LeOL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFFM29XR",
     "walmart_url": null
   },
   {
@@ -11613,6 +11613,17 @@
     "bsr": 29347,
     "image_url": "https://m.media-amazon.com/images/I/81dk2ls65CL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN1J9W6J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDBBQCMN",
+    "title": "RV Outdoor Shower Hose, 16.4FT Retractable RV Water Hose Quick Connect",
+    "type": "should_test",
+    "score": 61.8,
+    "price": 24.19,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/71J9bR9B+cL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDBBQCMN",
     "walmart_url": null
   },
   {
@@ -13406,17 +13417,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61sWz7UxcDL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPYSLSFJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HD9XD731",
-    "title": "Gute 59 Inch RV Winterizing Kit with Pressure Gauge, Sprinkler Blowout | 60psi Metal Gauge,3/4&quot; GHT Brass Adapter,Rubber Hose",
-    "type": "should_test",
-    "score": 59.25,
-    "price": 26.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KAj7L7HOL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD9XD731",
     "walmart_url": null
   },
   {
@@ -16082,6 +16082,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HD9XD731",
+    "title": "Gute 59 Inch RV Winterizing Kit with Pressure Gauge, Sprinkler Blowout",
+    "type": "should_test",
+    "score": 54.65,
+    "price": 26.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/61KAj7L7HOL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD9XD731",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4G12QKS",
     "title": "Ustinian 97521 28 FT RV Macerator Hose Kit(9FT Collapsed), 1-1/2 Inch Retractable RV Sewer Hose for Thetford Sani-Con Turbo 4",
     "type": "should_test",
@@ -18224,17 +18235,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71q4V1gjxVL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZZRLSB4",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDBBQCMN",
-    "title": "RV Outdoor Shower Hose, 16.4FT Retractable RV Water Hose Quick Connect | RV outdoor shower hose with multi‑mode nozzle, ideal",
-    "type": "candidate",
-    "score": 59.0,
-    "price": 24.19,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71J9bR9B+cL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDBBQCMN",
     "walmart_url": null
   },
   {
@@ -24134,6 +24134,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKDQPCNH",
+    "title": "9-in-1 RV Sewer Cleanout Plug Wrench Fits 3&quot; &amp; 4&quot; Male or Female Sewer Plug",
+    "type": "candidate",
+    "score": 50.5,
+    "price": 15.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/61jeVeyGfvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKDQPCNH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H3TBK9JX",
     "title": "23×44 Inch RV Trailer Entry Door, Left &amp; Right Driver Passenger Side Teardrop Camper Doors, Aluminum Alloy Tempered Glass Waterproof Insulated Doors with 8 Keys (Right)",
     "type": "candidate",
@@ -25297,17 +25308,6 @@
     "bsr": 51026,
     "image_url": "https://m.media-amazon.com/images/I/71u1YLuBDVL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDW21X5",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFMCM4HL",
-    "title": "RV Wye Sewer Hose Fittings &amp; 4-in-1 Adapter -Built-In Gaskets for Odor | UV-resistant,Odor-Proof and Leak-Proof,90° Removable",
-    "type": "candidate",
-    "score": 49.5,
-    "price": 22.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61b2jfLekpL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFMCM4HL",
     "walmart_url": null
   },
   {
@@ -32483,6 +32483,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFMCM4HL",
+    "title": "RV Wye Sewer Hose Fittings &amp; 4-in-1 Adapter -Built-In Gaskets for Odor",
+    "type": "candidate",
+    "score": 43.5,
+    "price": 22.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/61b2jfLekpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFMCM4HL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HS3DNPPW",
     "title": "5 Gallon Bucket Toilet Seat with Lid, Portable Emergency Bucket Toilet,1",
     "type": "candidate",
@@ -32722,17 +32733,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51gNfOAlX2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0F7HZ2HBX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H2H36JPH",
-    "title": "KES All Metal RV City Water Inlet with Lead-Free 90 Degree Elbow Hose | 18/8 Stainless Steel RV Water Inlet Replacement with",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 38.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810prOOO1pL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H2H36JPH",
     "walmart_url": null
   },
   {
@@ -35365,6 +35365,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H2H36JPH",
+    "title": "KES All Metal RV City Water Inlet with Lead-Free 90 Degree Elbow Hose | 18/8 Stainless Steel RV Water Inlet Replacement with",
+    "type": "candidate",
+    "score": 40.0,
+    "price": 38.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810prOOO1pL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H2H36JPH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJPWKSHR",
     "title": "2 Inch x 50 FT Double Sided Butyl Sealant Tape",
     "type": "candidate",
@@ -36891,6 +36902,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81vccR40KIL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ26PQ47",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJZS6GST",
+    "title": "RV Sewer Hose P-Trap Holder for 3-Inch Sewer Hoses, Detachable Drain Hose Support with Storage Bag, Compact RV Sewer Hose Accessory for Gray Water Drainage, Campers and Travel Trailers",
+    "type": "candidate",
+    "score": 38.25,
+    "price": 39.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/61tuSrN7B4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJZS6GST",
     "walmart_url": null
   },
   {
@@ -39498,17 +39520,6 @@
     "bsr": 57725,
     "image_url": "https://m.media-amazon.com/images/I/61KfEBxuECL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMBJJW3N",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJZS6GST",
-    "title": "RV Sewer Hose P-Trap Holder for 3-Inch Sewer Hoses, Detachable Drain Hose Support with Storage Bag, Compact RV Sewer Hose Accessory for Gray Water Drainage, Campers and Travel Trailers",
-    "type": "candidate",
-    "score": 33.25,
-    "price": 39.99,
-    "bsr": 178799,
-    "image_url": "https://m.media-amazon.com/images/I/61tuSrN7B4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJZS6GST",
     "walmart_url": null
   },
   {
@@ -43021,6 +43032,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDSMHHC2",
+    "title": "1-1/2&#x27;&#x27; Fill Hose for RV Concession Fresh Water Tank - With Two Clamps 3 FT | RV Water Tank Fill Hose fit for Marine, Boats,",
+    "type": "candidate",
+    "score": 25.45,
+    "price": 16.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71LPcRF0p6L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSMHHC2",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H58Z7838",
     "title": "Trailer Hitch Tube Cover Plug 2Inch Rubber Receiver Tube Hitch Car Exterior Accessories (Hitch Middle)",
     "type": "candidate",
@@ -43161,17 +43183,6 @@
     "bsr": 44872,
     "image_url": "https://m.media-amazon.com/images/I/81YTMOYfSgL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HML84MHS",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDSMHHC2",
-    "title": "1-1/2&#x27;&#x27; Fill Hose for RV Concession Fresh Water Tank - With Two Clamps 3 FT | RV Water Tank Fill Hose fit for Marine, Boats,",
-    "type": "candidate",
-    "score": 24.95,
-    "price": 16.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71LPcRF0p6L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSMHHC2",
     "walmart_url": null
   },
   {
