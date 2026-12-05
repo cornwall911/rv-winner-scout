@@ -1738,17 +1738,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HD6GN86Q",
-    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
-    "type": "winner",
-    "score": 82.75,
-    "price": 429.99,
-    "bsr": 346,
-    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBB6PS4G",
     "title": "Magnetic RV Insulated Door Cover for Winter 33 x 77 in Gray | Thermal Insulation RV Door Curtain Keep Heat In and Cold Out Ma",
     "type": "winner",
@@ -2673,17 +2662,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "winner",
-    "score": 80.6,
-    "price": 229.0,
-    "bsr": 1259,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H9D4PRLN",
     "title": "Banrterd 65,000 BTU RV Tankless Water Heater, 12V DC, 18x15 inches Black | with Dual Water Outlet, On Demand Instant Hot Wate",
     "type": "winner",
@@ -2725,6 +2703,17 @@
     "bsr": 267757,
     "image_url": "https://m.media-amazon.com/images/I/71-RRP9oOiL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRWVVJ98",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "winner",
+    "score": 80.45,
+    "price": 229.0,
+    "bsr": 1938,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
   },
   {
@@ -3616,6 +3605,17 @@
     "bsr": 19561,
     "image_url": "https://m.media-amazon.com/images/I/712f5e8rOSL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8YK61ZQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HD6GN86Q",
+    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
+    "type": "should_test",
+    "score": 78.45,
+    "price": 429.99,
+    "bsr": 542,
+    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
     "walmart_url": null
   },
   {
@@ -5016,17 +5016,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9RWG765",
-    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
-    "type": "should_test",
-    "score": 75.05,
-    "price": 227.99,
-    "bsr": 1025,
-    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H948ZS12",
     "title": "RV Rooftop Airflow Vent Deflector Compatible with Coleman Mach AC",
     "type": "should_test",
@@ -5225,6 +5214,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9RWG765",
+    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
+    "type": "should_test",
+    "score": 74.5,
+    "price": 227.99,
+    "bsr": 1310,
+    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4W8F84N",
     "title": "FOSSiBOT F1800 Portable Power Station 1800W (3600W Surge), 1024Wh Solar Generator with LiFePO4 Battery, 10ms Seamless UPS, Pu",
     "type": "should_test",
@@ -5244,17 +5244,6 @@
     "bsr": 32176,
     "image_url": "https://m.media-amazon.com/images/I/71QQPfqMODL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5W87QDM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0GV1VFMJH",
-    "title": "300W Portable Power Station, 192Wh Small Generator Surge 600W",
-    "type": "should_test",
-    "score": 74.35,
-    "price": 109.99,
-    "bsr": 1696,
-    "image_url": "https://m.media-amazon.com/images/I/61Ua3cehDBL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GV1VFMJH",
     "walmart_url": null
   },
   {
@@ -6058,6 +6047,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rmJGwyPHL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8D17HTQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0GV1VFMJH",
+    "title": "300W Portable Power Station, 192Wh Small Generator Surge 600W",
+    "type": "should_test",
+    "score": 71.55,
+    "price": 109.99,
+    "bsr": 1628,
+    "image_url": "https://m.media-amazon.com/images/I/61Ua3cehDBL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GV1VFMJH",
     "walmart_url": null
   },
   {
