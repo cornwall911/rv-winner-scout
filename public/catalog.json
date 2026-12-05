@@ -522,7 +522,7 @@
     "type": "winner",
     "score": 89.25,
     "price": 299.95,
-    "bsr": 709030,
+    "bsr": 355040,
     "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
@@ -2112,17 +2112,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLSGNQJG",
-    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
-    "type": "winner",
-    "score": 82.1,
-    "price": 199.99,
-    "bsr": 154328,
-    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GZLLJ9PF",
     "title": "RV Shower Head with Hose, High Pressure Handheld RV Shower Head Replacement with On Off Switch,5 Modes,Power Jet, Camper Shower Head for RV,Travel Trailer,Motorhome,Boat RV Essentials,Gray",
     "type": "winner",
@@ -2230,6 +2219,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71sm9kWaTvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H1HKQBCX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLSGNQJG",
+    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
+    "type": "winner",
+    "score": 81.75,
+    "price": 199.99,
+    "bsr": 170489,
+    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
     "walmart_url": null
   },
   {
@@ -17963,6 +17963,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 59.55,
+    "price": 269.0,
+    "bsr": 177282,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7H16JBF",
     "title": "14 Inch RV Roof Vent Cover, No Drilling Aerodynamic Weatherproof Replacement for Camper Trailer Motorhome, Fits Ventline Elixir Heng&#x27;s Jensen 14x14 Vents",
     "type": "candidate",
@@ -18796,17 +18807,6 @@
     "bsr": 151606,
     "image_url": "https://m.media-amazon.com/images/I/71yiWJLVGaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGLDH2MX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 57.0,
-    "price": 269.0,
-    "bsr": 174891,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
@@ -23405,17 +23405,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71v1YCBOFhL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRNWKY4X",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HS52BQR4",
-    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
-    "type": "candidate",
-    "score": 51.0,
-    "price": 287.47,
-    "bsr": 318901,
-    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
     "walmart_url": null
   },
   {
@@ -35967,6 +35956,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71p9wpY16gL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H25RGTWG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HS52BQR4",
+    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
+    "type": "candidate",
+    "score": 39.0,
+    "price": 287.36,
+    "bsr": 262235,
+    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
     "walmart_url": null
   },
   {
