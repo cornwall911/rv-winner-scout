@@ -561,17 +561,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMBW6T75",
-    "title": "8KW Diesel Heater, 12V/24V Parking Heater with LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Tr",
-    "type": "winner",
-    "score": 89.2,
-    "price": 99.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71O8vF4ktTL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMBW6T75",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ2N5H11",
     "title": "8KW Diesel Heater, 12V/24V Parking Heater | App Control, LCD Display, Automatic Start and Stop, For RV Garage Camper Fishing",
     "type": "winner",
@@ -657,6 +646,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61m+8KPTgmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9KBN91X",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMBW6T75",
+    "title": "8KW Diesel Heater, 12V/24V Parking Heater with LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat Split type",
+    "type": "winner",
+    "score": 88.95,
+    "price": 99.99,
+    "bsr": 337761,
+    "image_url": "https://m.media-amazon.com/images/I/71O8vF4ktTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMBW6T75",
     "walmart_url": null
   },
   {
@@ -1163,17 +1163,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51FhXyxFjxL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQMPND1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HQ6GF9P3",
-    "title": "Kohree 14&quot; RV Vent Fan, 12V for Camper Vent Trailer, Green",
-    "type": "winner",
-    "score": 84.75,
-    "price": 111.99,
-    "bsr": 99263,
-    "image_url": "https://m.media-amazon.com/images/I/71IrmPZLvPL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ6GF9P3",
     "walmart_url": null
   },
   {
@@ -1735,6 +1724,17 @@
     "bsr": 24692,
     "image_url": "https://m.media-amazon.com/images/I/61ujbHElNuL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5J3C961",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQ6GF9P3",
+    "title": "Kohree 14&quot; RV Vent Fan, 12V for Camper Vent Trailer, Green",
+    "type": "winner",
+    "score": 82.75,
+    "price": 130.99,
+    "bsr": 311358,
+    "image_url": "https://m.media-amazon.com/images/I/71IrmPZLvPL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ6GF9P3",
     "walmart_url": null
   },
   {
@@ -11297,6 +11297,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCLLN2LL",
+    "title": "12V RV Side Vent Fan,Dual Motor Quiet Exhaust (White)",
+    "type": "should_test",
+    "score": 62.15,
+    "price": 21.99,
+    "bsr": 330596,
+    "image_url": "https://m.media-amazon.com/images/I/51Syg3gLEoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCLLN2LL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF7W3KCJ",
     "title": "Heavy‑Weight Rollable Felt RV Skirting 22m/72ft | 90cm Height RV Skirting,Supplied with 10M Hook‑and‑Loop Tape for Winter Out",
     "type": "should_test",
@@ -12119,17 +12130,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Rz6jLzpQL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKW6NMV2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCLLN2LL",
-    "title": "Yojinovas 12V RV Side Vent Fan,Dual Motor Quiet Exhaust (White) | ABS Plastic, Cutout 4.8x2.4 Inches, White, Dual Motor Quiet",
-    "type": "should_test",
-    "score": 61.15,
-    "price": 21.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Syg3gLEoL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCLLN2LL",
     "walmart_url": null
   },
   {
@@ -24395,6 +24395,17 @@
     "bsr": 389436,
     "image_url": "https://m.media-amazon.com/images/I/81Du7LeA1zL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCP6QXZL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMVVNYCX",
+    "title": "6&quot; RV Vent Fan Blade &amp; 12V D-Shaft Motor Replacement, White Blades",
+    "type": "candidate",
+    "score": 50.25,
+    "price": 12.99,
+    "bsr": 336093,
+    "image_url": "https://m.media-amazon.com/images/I/71XTxeCEK0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVVNYCX",
     "walmart_url": null
   },
   {
@@ -37477,6 +37488,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQ48G3HF",
+    "title": "Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home, 2 Pack",
+    "type": "candidate",
+    "score": 37.0,
+    "price": 31.99,
+    "bsr": 287619,
+    "image_url": "https://m.media-amazon.com/images/I/61nv6krYqYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKNZLZ9S",
     "title": "15&quot; Propane Regulator Copper Pigtail Tubing Hose POL x POL 7/8&quot; HEX",
     "type": "candidate",
@@ -37694,17 +37716,6 @@
     "bsr": 145770,
     "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HQ48G3HF",
-    "title": "RPOMU Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home,",
-    "type": "candidate",
-    "score": 36.25,
-    "price": 31.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61nv6krYqYL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
     "walmart_url": null
   },
   {
