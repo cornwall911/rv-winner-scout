@@ -1166,17 +1166,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJNCF1J",
-    "title": "1296P HD Easy Install Truck Wireless Backup Camera - No Wiring &amp; Drilling",
-    "type": "winner",
-    "score": 84.65,
-    "price": 129.99,
-    "bsr": 13455,
-    "image_url": "https://m.media-amazon.com/images/I/71HzGNDVcRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJNCF1J",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H45F7CZY",
     "title": "ZEROXCLUB 4 CAM 7&quot; Touchscreen Magentic Solar Wireless Backup Camera | 2 Rear View Camera 2 Side View Cameras Wireless Solar",
     "type": "winner",
@@ -1364,6 +1353,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJNCF1J",
+    "title": "1296P HD Easy Install Truck Wireless Backup Camera - No Wiring &amp; Drilling",
+    "type": "winner",
+    "score": 83.85,
+    "price": 129.99,
+    "bsr": 12556,
+    "image_url": "https://m.media-amazon.com/images/I/71HzGNDVcRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJNCF1J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8JG1LBY",
     "title": "RV Airflow Compatible with Dometic FreshJet III Fast Cooling RV AC Silencer",
     "type": "winner",
@@ -1460,6 +1460,17 @@
     "bsr": 56278,
     "image_url": "https://m.media-amazon.com/images/I/81-wadEeTCL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHH8GLM4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC6K52WC",
+    "title": "AP1000 1800W Portable Power Station, 1024Wh LiFePO4 Battery",
+    "type": "winner",
+    "score": 83.4,
+    "price": 399.99,
+    "bsr": 19297,
+    "image_url": "https://m.media-amazon.com/images/I/41w6c1Xl83L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC6K52WC",
     "walmart_url": null
   },
   {
@@ -2824,17 +2835,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61IKhum3RrL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQP96D6",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC6K52WC",
-    "title": "AP1000 1800W Portable Power Station, 1024Wh LiFePO4 Battery",
-    "type": "winner",
-    "score": 80.25,
-    "price": 399.99,
-    "bsr": 17831,
-    "image_url": "https://m.media-amazon.com/images/I/41w6c1Xl83L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC6K52WC",
     "walmart_url": null
   },
   {
@@ -5852,17 +5852,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDZ6J42W",
-    "title": "SinKeu 300W Portable Power Station with 40W Foldable Solar Panel",
-    "type": "should_test",
-    "score": 72.4,
-    "price": 239.98,
-    "bsr": 13129,
-    "image_url": "https://m.media-amazon.com/images/I/71Ic2bOHeRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDZ6J42W",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5B29WJ9",
     "title": "MUTAOMAY 5000 Watt Inverter Generator, 4000W Running, Home Backup &amp; RV | 4000W Running, TT-30R Outlet，57.2 lb Lightweight, 30",
     "type": "should_test",
@@ -7370,6 +7359,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDZ6J42W",
+    "title": "SinKeu 300W Portable Power Station with 40W Foldable Solar Panel",
+    "type": "should_test",
+    "score": 68.2,
+    "price": 239.98,
+    "bsr": 10496,
+    "image_url": "https://m.media-amazon.com/images/I/71Ic2bOHeRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDZ6J42W",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GZ4BLFMS",
     "title": "EFURDEN 4300 Watts Portable Inverter Generator, Gas Generator for Outdoor Camping, Home Use, 30A RV Ready, 45 Lbs, EPA Compli",
     "type": "should_test",
@@ -8525,6 +8525,28 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJW4L1N1",
+    "title": "8Pcs Waterproof Rear View Camera Rain Shield Cover",
+    "type": "should_test",
+    "score": 65.85,
+    "price": 14.99,
+    "bsr": 12496,
+    "image_url": "https://m.media-amazon.com/images/I/71YFOB-urkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJW4L1N1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HL83JDPP",
+    "title": "2-Pack Backup Camera Rain Shield for Cars, Rear Camera Rain Cover Hood",
+    "type": "should_test",
+    "score": 65.85,
+    "price": 40.41,
+    "bsr": 13083,
+    "image_url": "https://m.media-amazon.com/images/I/61ElnssphUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL83JDPP",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBB9MTHS",
     "title": "1 PC Car Rear View Camera Cover, Rain &amp; Snow Proof Anti-glare Shield for Backup Camera, Self-adhesive Carbon Fiber Guard, Universal for Most Cars, Trucks, SUVs (Carbon Fiber Black)",
     "type": "should_test",
@@ -8833,17 +8855,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH9BYJBB",
-    "title": "RV Skirting for Winter - Heavy Duty Insulated Camper Skirt for Travel Trailer,5th Wheel,Motorhome &amp; Class A/B/C,Windproof Waterproof Snowproof Bottom Cover with Lock Cable (2.6ft High, 20ft Length)",
-    "type": "should_test",
-    "score": 65.25,
-    "price": 64.99,
-    "bsr": 9982,
-    "image_url": "https://m.media-amazon.com/images/I/61P7O0fp4jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH9BYJBB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5C8CTKL",
     "title": "Caravan Awning Draught Skirt 4m | For Camper Motorhome, Deep With Wheel Arch Covers, Includes Suckers, Motorhome Draft Camper",
     "type": "should_test",
@@ -9083,6 +9094,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51-OS4uRIML._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H87S4XDK",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH9BYJBB",
+    "title": "RV Skirting for Winter - Heavy Duty Insulated Camper Skirt for Travel Trailer,5th Wheel,Motorhome &amp; Class A/B/C,Windproof Waterproof Snowproof Bottom Cover with Lock Cable (2.6ft High, 20ft Length)",
+    "type": "should_test",
+    "score": 64.75,
+    "price": 64.99,
+    "bsr": 11663,
+    "image_url": "https://m.media-amazon.com/images/I/61P7O0fp4jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH9BYJBB",
     "walmart_url": null
   },
   {
@@ -9823,6 +9845,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ6D435J",
+    "title": "100W Power Inverter for Vehicle: Orange Direct Cigarette Lighter Car Charger Adapter - Fanless Ultra Compact Silent Plug-in Outlet for Laptop CPAP Camping Road Trip &amp; Emergency",
+    "type": "should_test",
+    "score": 63.8,
+    "price": 19.99,
+    "bsr": 16564,
+    "image_url": "https://m.media-amazon.com/images/I/61mUICnW1AL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ6D435J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJGCLYXG",
     "title": "300W 25A 110V/120V to 12V Power Supply Converter for Webasto Eberspacher Chinese 2KW 5KW 8KW Heaters AC to DC Transformer for Air Parking Heater Accessories",
     "type": "should_test",
@@ -10260,17 +10293,6 @@
     "bsr": 357842,
     "image_url": "https://m.media-amazon.com/images/I/61N1ZMNJfdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMKTX1W2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ6D435J",
-    "title": "100W Power Inverter for Vehicle: Orange Direct Cigarette Lighter Car Charger Adapter - Fanless Ultra Compact Silent Plug-in Outlet for Laptop CPAP Camping Road Trip &amp; Emergency",
-    "type": "should_test",
-    "score": 63.05,
-    "price": 19.99,
-    "bsr": 14737,
-    "image_url": "https://m.media-amazon.com/images/I/61mUICnW1AL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ6D435J",
     "walmart_url": null
   },
   {
@@ -17336,14 +17358,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HL83JDPP",
-    "title": "2-Pack Backup Camera Rain Shield for Cars, Rear Camera Rain Cover Hood",
+    "asin": "B0HMVMNCFV",
+    "title": "4 Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Lens Hood Car Reversing Cover",
     "type": "candidate",
-    "score": 65.1,
-    "price": 14.99,
-    "bsr": 10889,
-    "image_url": "https://m.media-amazon.com/images/I/61ElnssphUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL83JDPP",
+    "score": 65.15,
+    "price": 13.99,
+    "bsr": 12026,
+    "image_url": "https://m.media-amazon.com/images/I/71So726tFrL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVMNCFV",
     "walmart_url": null
   },
   {
@@ -17377,6 +17399,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71XRNthoaaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H41M799K",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HP1CGNV6",
+    "title": "8PCS Carbon Fiber Car Backup Camera Rain Shield &amp; Car Camera Lens Protector | Full Rain &amp; Dust Protection,Clear Rearview Imag",
+    "type": "candidate",
+    "score": 64.5,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vJkxMxo8L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
     "walmart_url": null
   },
   {
@@ -17424,17 +17457,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMVMNCFV",
-    "title": "4 Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Lens Hood Car Reversing Cover",
-    "type": "candidate",
-    "score": 64.1,
-    "price": 13.99,
-    "bsr": 11412,
-    "image_url": "https://m.media-amazon.com/images/I/71So726tFrL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMVMNCFV",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCB4277M",
     "title": "Van Tailgate Awning Cover, Oxford Fabric Thickened Rear Barn Cover with Tie Rope, 71&quot; x 45&quot; Waterproof Canopy Sun Shade, Universal for RVs Trucks Vans Campers MPVs (Black)",
     "type": "candidate",
@@ -17457,14 +17479,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJW4L1N1",
-    "title": "8Pcs Waterproof Rear View Camera Rain Shield Cover",
+    "asin": "B0HJ2F8TC1",
+    "title": "Backup Camera Rain Shield Car Rear View Camera Anti-rain Cover，2-PC",
     "type": "candidate",
-    "score": 63.85,
-    "price": 14.99,
-    "bsr": 11857,
-    "image_url": "https://m.media-amazon.com/images/I/71YFOB-urkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJW4L1N1",
+    "score": 63.95,
+    "price": 5.99,
+    "bsr": 8092,
+    "image_url": "https://m.media-amazon.com/images/I/61xcIUtw5CL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ2F8TC1",
     "walmart_url": null
   },
   {
@@ -17575,6 +17597,17 @@
     "bsr": 1640,
     "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHHWGJSC",
+    "title": "4Pcs Backup Camera Rain Shield Curved Black PVC Canopy,Reversing Camera Rain Cover,Adhesive-Backed Rear Guard,Waterproof Rear-View Camera Rain Cover,Suitable for Reversing Cameras,Reversing Lens Hood",
+    "type": "candidate",
+    "score": 63.2,
+    "price": 7.99,
+    "bsr": 8728,
+    "image_url": "https://m.media-amazon.com/images/I/71G3NTTOswL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHHWGJSC",
     "walmart_url": null
   },
   {
@@ -17839,17 +17872,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CHiuBEOGL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCPPYGTT",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHHWGJSC",
-    "title": "4Pcs Backup Camera Rain Shield Curved Black PVC Canopy,Reversing Camera Rain Cover,Adhesive-Backed Rear Guard,Waterproof Rear-View Camera Rain Cover,Suitable for Reversing Cameras,Reversing Lens Hood",
-    "type": "candidate",
-    "score": 61.5,
-    "price": 5.99,
-    "bsr": 39970,
-    "image_url": "https://m.media-amazon.com/images/I/71G3NTTOswL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHHWGJSC",
     "walmart_url": null
   },
   {
@@ -18246,6 +18268,17 @@
     "bsr": 42028,
     "image_url": "https://m.media-amazon.com/images/I/710PKWDYOqL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8J84XDG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJLXKRBT",
+    "title": "8Pcs Car Camera Cover, Backup Camera Rain Shield, Rear View Lens Protector",
+    "type": "candidate",
+    "score": 59.65,
+    "price": 8.99,
+    "bsr": 13057,
+    "image_url": "https://m.media-amazon.com/images/I/7148yYD2lmL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJLXKRBT",
     "walmart_url": null
   },
   {
@@ -20262,17 +20295,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDYNF72V",
-    "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover, Black, 31.5 ft | Adjustable Straps, UV Rain Snow Protection, Foldable Sto",
-    "type": "candidate",
-    "score": 55.0,
-    "price": 104.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/714UxibLhEL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDYNF72V",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGL9746C",
     "title": "VINGLI Portable Toilet for Camping, 5.8 Gallon Capacity with Carry Bag, Camping Toilet with Detachable Waste Tank for Adult,",
     "type": "candidate",
@@ -21183,17 +21205,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71cWdU6nzBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMWLQVRW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJLXKRBT",
-    "title": "8Pcs Car Camera Cover, Backup Camera Rain Shield, Rear View Lens Protector | 8Pcs Curved Black PVC Rain Hood with Adhesive Ba",
-    "type": "candidate",
-    "score": 53.85,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/7148yYD2lmL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJLXKRBT",
     "walmart_url": null
   },
   {
@@ -22231,6 +22242,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDYNF72V",
+    "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover, Black, 31.5 ft",
+    "type": "candidate",
+    "score": 52.25,
+    "price": 104.0,
+    "bsr": 16607,
+    "image_url": "https://m.media-amazon.com/images/I/714UxibLhEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDYNF72V",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCNMLDD9",
     "title": "10x20 FT RV Outdoor Mat, Lightweight Foldable Blue-Gray RV Patio Rug",
     "type": "candidate",
@@ -22239,17 +22261,6 @@
     "bsr": 31230,
     "image_url": "https://m.media-amazon.com/images/I/71MVBF+KHkL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCNMLDD9",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HP1CGNV6",
-    "title": "8PCS Carbon Fiber Car Backup Camera Rain Shield &amp; Car Camera Lens Protector | Full Rain &amp; Dust Protection,Clear Rearview Imag",
-    "type": "candidate",
-    "score": 52.25,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vJkxMxo8L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
     "walmart_url": null
   },
   {
@@ -33165,17 +33176,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJR84BR5",
-    "title": "Portable High Power Hand Crank Generator, Aluminum Survival Gear | Aviation Aluminum Build, Plasma Arc Igniter, FM/SW Radio &amp;",
-    "type": "candidate",
-    "score": 43.25,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61h5Wf1fQHL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJR84BR5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0FFGJS936",
     "title": "Rv Exterior Trim Molding Insert 50ft Roll, Black PVC Screw Cover Strip",
     "type": "candidate",
@@ -35054,6 +35054,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/715sQ3R6tlL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCCLPWKV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJR84BR5",
+    "title": "Portable High Power Hand Crank Generator, Aluminum Survival Gear | Aviation Aluminum Build, Plasma Arc Igniter, FM/SW Radio &amp;",
+    "type": "candidate",
+    "score": 40.75,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61h5Wf1fQHL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJR84BR5",
     "walmart_url": null
   },
   {
@@ -37312,6 +37323,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H6YMJ22L",
+    "title": "Olympic Queen Sheet Set 66&quot; x 80&quot; - RV Queen Sheets - Cream",
+    "type": "candidate",
+    "score": 37.75,
+    "price": 39.99,
+    "bsr": 10466,
+    "image_url": "https://m.media-amazon.com/images/I/51BL2ln-lBL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6YMJ22L",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFX6SGZD",
     "title": "Utility Trailer Cover for Carry-On 5X8 Single Axle Utility Trailer 2021-Present, Water Resistant Outdoor Trailer Cover, Fits",
     "type": "candidate",
@@ -37320,17 +37342,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61ZT408L3+L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFX6SGZD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGRW675H",
-    "title": "100 lb Propane Tank Cover for Outside Waterproof 600D Heavy Duty Black",
-    "type": "candidate",
-    "score": 37.55,
-    "price": 24.99,
-    "bsr": 16069,
-    "image_url": "https://m.media-amazon.com/images/I/71GY9Nj0-1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGRW675H",
     "walmart_url": null
   },
   {
@@ -38401,6 +38412,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H87C3BJS",
+    "title": "Trailer Pin 8 Pack, 2-3/4&quot; x 1/4&quot; Hitch Pins with Shaft Locking Coupler Pins, Square Lock Pin and PTO Pins for Farm Trailers, Towing, Tractor, Yard and Hunting Equipment",
+    "type": "candidate",
+    "score": 35.7,
+    "price": 5.99,
+    "bsr": 17535,
+    "image_url": "https://m.media-amazon.com/images/I/71ZS61IX7EL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H87C3BJS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFMSYRPW",
     "title": "IAQWE C1614722 11Inch 20Lb Gas Struts for Toolbox Camper Shell | 89N Gas Spring Shock for RV Cabinet Storage Box Lid DIY Proj",
     "type": "candidate",
@@ -38618,17 +38640,6 @@
     "bsr": 422904,
     "image_url": "https://m.media-amazon.com/images/I/71mDPW2gvvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCYDD33Z",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H87C3BJS",
-    "title": "Trailer Pin 8 Pack, 2-3/4&quot; x 1/4&quot; Hitch Pins with Shaft Locking Coupler Pins, Square Lock Pin and PTO Pins for Farm Trailers, Towing, Tractor, Yard and Hunting Equipment",
-    "type": "candidate",
-    "score": 35.15,
-    "price": 5.99,
-    "bsr": 19172,
-    "image_url": "https://m.media-amazon.com/images/I/71ZS61IX7EL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H87C3BJS",
     "walmart_url": null
   },
   {
@@ -38992,17 +39003,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jqsmYi1BL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRD9KM3D",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H6YMJ22L",
-    "title": "Olympic Queen Sheet Set 66&quot; x 80&quot; - RV Queen Sheets - Cream",
-    "type": "candidate",
-    "score": 34.5,
-    "price": 39.99,
-    "bsr": 9435,
-    "image_url": "https://m.media-amazon.com/images/I/51BL2ln-lBL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H6YMJ22L",
     "walmart_url": null
   },
   {
@@ -39817,6 +39817,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51ss6XUKyFL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HD3BY3ZM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGRW675H",
+    "title": "100 lb Propane Tank Cover for Outside Waterproof 600D Heavy Duty Black",
+    "type": "candidate",
+    "score": 33.15,
+    "price": 24.99,
+    "bsr": 17871,
+    "image_url": "https://m.media-amazon.com/images/I/71GY9Nj0-1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGRW675H",
     "walmart_url": null
   },
   {
