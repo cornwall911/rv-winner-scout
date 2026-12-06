@@ -500,7 +500,7 @@
     "type": "winner",
     "score": 89.35,
     "price": 79.9,
-    "bsr": 8718,
+    "bsr": 7642,
     "image_url": "https://m.media-amazon.com/images/I/71RBYn+DAaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ4Y7GZB",
     "walmart_url": null
@@ -1584,17 +1584,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKG7BXY5",
-    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
-    "type": "winner",
-    "score": 83.05,
-    "price": 32.99,
-    "bsr": 7570,
-    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGRDPTB4",
     "title": "BJTDLLX 12V Air Conditioner, Mini Split 12V AC Unit for RV Truck Trailer | 600W Universal Air Conditioner with Internal &amp; Ext",
     "type": "winner",
@@ -2596,6 +2585,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMJ527CS",
+    "title": "BLUETTI Elite 30 Mini Portable Power Station 288Wh 300W LFP Solar Generator",
+    "type": "winner",
+    "score": 80.85,
+    "price": 249.99,
+    "bsr": 4830,
+    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H6JV8ZG9",
     "title": "Waterproof Ethernet RJ45 Pass Through for Starlink Gen3 Gen4",
     "type": "winner",
@@ -2714,17 +2714,6 @@
     "bsr": 267757,
     "image_url": "https://m.media-amazon.com/images/I/71-RRP9oOiL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRWVVJ98",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "winner",
-    "score": 80.45,
-    "price": 229.0,
-    "bsr": 1938,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
   },
   {
@@ -3806,6 +3795,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "should_test",
+    "score": 78.05,
+    "price": 229.0,
+    "bsr": 2116,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF7F1GCC",
     "title": "VEVOR Electric Trailer Dolly, 3600 lbs Max with 2 &amp; 1-7/8 Inch Hitch Balls | Electric Trailer Mover 600lbs Tongue Weight, DC",
     "type": "should_test",
@@ -3836,17 +3836,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81eQs7P8UHL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGDYNBCB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLSH5GWK",
-    "title": "EF ECOFLOW 3072Wh DELTA 3000 Gen4 Portable Power Station, 3600W AC Output",
-    "type": "should_test",
-    "score": 78.0,
-    "price": 1299.0,
-    "bsr": 3142,
-    "image_url": "https://m.media-amazon.com/images/I/617+1969uzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSH5GWK",
     "walmart_url": null
   },
   {
@@ -4144,6 +4133,17 @@
     "bsr": 22062,
     "image_url": "https://m.media-amazon.com/images/I/710ZXi8pelL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6NW8H7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKG7BXY5",
+    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
+    "type": "should_test",
+    "score": 77.25,
+    "price": 32.99,
+    "bsr": 6915,
+    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -4466,17 +4466,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLVRNZDC",
-    "title": "EF ECOFLOW 3763Wh DELTA 3800 Gen4 Portable Power Station, 3600W AC Output | 7200W Surge, LiFePO4 Battery Generator, 4–12kWh E",
-    "type": "should_test",
-    "score": 76.5,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jcQqQsR6L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLVRNZDC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H13VS7RS",
     "title": "83&quot; L x 59&quot; Inch Plastic Ventilated Mattress Underlay Pad for RV Boat Camper Interlocking Modular Design, Breathable Mesh RV",
     "type": "should_test",
@@ -4606,6 +4595,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81udknamjuL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GSVYK7MG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLVRNZDC",
+    "title": "EF ECOFLOW 3763Wh DELTA 3800 Gen4 Portable Power Station, 3600W AC Output | 7200W Surge, LiFePO4 Battery Generator, 4–12kWh E",
+    "type": "should_test",
+    "score": 76.0,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jcQqQsR6L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLVRNZDC",
     "walmart_url": null
   },
   {
@@ -5236,17 +5236,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9RWG765",
-    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
-    "type": "should_test",
-    "score": 74.5,
-    "price": 227.99,
-    "bsr": 1310,
-    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H4W8F84N",
     "title": "FOSSiBOT F1800 Portable Power Station 1800W (3600W Surge), 1024Wh Solar Generator with LiFePO4 Battery, 10ms Seamless UPS, Pu",
     "type": "should_test",
@@ -5266,17 +5255,6 @@
     "bsr": 32176,
     "image_url": "https://m.media-amazon.com/images/I/71QQPfqMODL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5W87QDM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMJ527CS",
-    "title": "BLUETTI Elite 30 Mini Portable Power Station 288Wh 300W LFP Solar Generator",
-    "type": "should_test",
-    "score": 74.3,
-    "price": 249.99,
-    "bsr": 3305,
-    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
     "walmart_url": null
   },
   {
@@ -5453,6 +5431,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71lWMprlVlL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8SPMDMZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0GV1VFMJH",
+    "title": "300W Portable Power Station, 192Wh Small Generator Surge 600W",
+    "type": "should_test",
+    "score": 74.0,
+    "price": 109.99,
+    "bsr": 1713,
+    "image_url": "https://m.media-amazon.com/images/I/61Ua3cehDBL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GV1VFMJH",
     "walmart_url": null
   },
   {
@@ -6072,17 +6061,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0GV1VFMJH",
-    "title": "300W Portable Power Station, 192Wh Small Generator Surge 600W",
-    "type": "should_test",
-    "score": 71.55,
-    "price": 109.99,
-    "bsr": 1628,
-    "image_url": "https://m.media-amazon.com/images/I/61Ua3cehDBL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GV1VFMJH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8D77TGT",
     "title": "Daran 500W Mini Portable Power Station,1.6H 0-80% Fast Charging,288Wh | 1000W Peak LiFePO4 Battery, 100W PD USB-C Solar Gener",
     "type": "should_test",
@@ -6589,6 +6567,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLSH5GWK",
+    "title": "EF ECOFLOW 3072Wh DELTA 3000 Gen4 Portable Power Station, 3600W AC Output",
+    "type": "should_test",
+    "score": 70.05,
+    "price": 1299.0,
+    "bsr": 3740,
+    "image_url": "https://m.media-amazon.com/images/I/617+1969uzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSH5GWK",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJ7K2HS7",
     "title": "Magnetic Solar Lights Outdoor, 470 LED 4000LM Motion Sensor RV Lights",
     "type": "should_test",
@@ -6674,6 +6663,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71i6Rh9AuSL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7BC6SKC",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9RWG765",
+    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
+    "type": "should_test",
+    "score": 69.85,
+    "price": 227.99,
+    "bsr": 1661,
+    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
     "walmart_url": null
   },
   {
@@ -7213,17 +7213,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Ag9ym29ZL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPL5KBJZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H98TT1MN",
-    "title": "PowerSmart 4000 Watt Portable Inverter Generator for Home Use, Gas Powered",
-    "type": "should_test",
-    "score": 68.5,
-    "price": 409.99,
-    "bsr": 7443,
-    "image_url": "https://m.media-amazon.com/images/I/71Q6qq79UpL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H98TT1MN",
     "walmart_url": null
   },
   {
@@ -7840,6 +7829,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61q+PbhJW5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN2X8TRN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H98TT1MN",
+    "title": "PowerSmart 4000 Watt Portable Inverter Generator for Home Use, Gas Powered",
+    "type": "should_test",
+    "score": 67.25,
+    "price": 409.99,
+    "bsr": 8208,
+    "image_url": "https://m.media-amazon.com/images/I/71Q6qq79UpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H98TT1MN",
     "walmart_url": null
   },
   {
@@ -14861,6 +14861,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHLX4QB1",
+    "title": "1000W Power Inverter 12V to 110V/120V，Power Inverters for Vehicles",
+    "type": "should_test",
+    "score": 56.75,
+    "price": 64.99,
+    "bsr": 4262,
+    "image_url": "https://m.media-amazon.com/images/I/81oO-mSlP6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHLX4QB1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H6WRY7L1",
     "title": "FormiPow 42&quot; × 80&quot; Semi Truck &amp; RV Mattress, Memory Foam Mattress Topper, Dual-Layer Design, Heavy Duty, Pressure Relief Supp",
     "type": "should_test",
@@ -17297,7 +17308,7 @@
     "type": "candidate",
     "score": 65.45,
     "price": 6.99,
-    "bsr": 7739,
+    "bsr": 6553,
     "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
     "walmart_url": null
@@ -17553,6 +17564,17 @@
     "bsr": 453600,
     "image_url": "https://m.media-amazon.com/images/I/71RwEMriPeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HG1MV1M2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HL8CD5KF",
+    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
+    "type": "candidate",
+    "score": 63.2,
+    "price": 7.99,
+    "bsr": 1640,
+    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
     "walmart_url": null
   },
   {
@@ -18125,6 +18147,17 @@
     "bsr": 501111,
     "image_url": "https://m.media-amazon.com/images/I/71whB6Bn6bL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H74YBZPQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ488NQ3",
+    "title": "4pcs Backup Camera Rain Cover Rear View Camera Rain Hood Waterproof for Car | Curved Black PVC Canopy, Adhesive Universal Car",
+    "type": "candidate",
+    "score": 59.95,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KzZmDmMBL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ488NQ3",
     "walmart_url": null
   },
   {
@@ -19159,17 +19192,6 @@
     "bsr": 64294,
     "image_url": "https://m.media-amazon.com/images/I/81VN6TyBirL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNPBVLS2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHLX4QB1",
-    "title": "1000W Power Inverter 12V to 110V/120V，Power Inverters for Vehicles",
-    "type": "candidate",
-    "score": 56.8,
-    "price": 64.99,
-    "bsr": 3964,
-    "image_url": "https://m.media-amazon.com/images/I/81oO-mSlP6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHLX4QB1",
     "walmart_url": null
   },
   {
@@ -26422,6 +26444,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8CX296Q",
+    "title": "NEMA L14-30P to 14-50R RV Generator Adapter, Twist Lock 30 to 50 Amp",
+    "type": "candidate",
+    "score": 48.75,
+    "price": 19.99,
+    "bsr": 6064,
+    "image_url": "https://m.media-amazon.com/images/I/714vS9vZ-HL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8CX296Q",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF84ZPHX",
     "title": "ElaraBerry 2 Pcs 20 lb Propane Tank Mount Brackets with Strap Holders | Heavy Duty Propane Tank Holder for Car Rv Trailers Tr",
     "type": "candidate",
@@ -27904,17 +27937,6 @@
     "bsr": 107377,
     "image_url": "https://m.media-amazon.com/images/I/71VtvxbeNoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHM2VFVC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8CX296Q",
-    "title": "NEMA L14-30P to 14-50R RV Generator Adapter, Twist Lock 30 to 50 Amp",
-    "type": "candidate",
-    "score": 47.5,
-    "price": 19.99,
-    "bsr": 6420,
-    "image_url": "https://m.media-amazon.com/images/I/714vS9vZ-HL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8CX296Q",
     "walmart_url": null
   },
   {
@@ -35563,17 +35585,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9NZNYXZ",
-    "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
-    "type": "candidate",
-    "score": 40.0,
-    "price": 14.99,
-    "bsr": 8070,
-    "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HRYVNVGT",
     "title": "2-Pack Hand Crank USB Phone Charger Hand Crank Emergency Power Charger",
     "type": "candidate",
@@ -36660,6 +36671,17 @@
     "bsr": 369510,
     "image_url": "https://m.media-amazon.com/images/I/71Y0OIW-v-L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHDX6ZTY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9NZNYXZ",
+    "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
+    "type": "candidate",
+    "score": 38.7,
+    "price": 14.99,
+    "bsr": 7546,
+    "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
     "walmart_url": null
   },
   {
