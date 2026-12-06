@@ -1980,17 +1980,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLSSYDPB",
-    "title": "Starlink Mini Magnetic Roof Car Mount with Built-In Booster &amp; 3m Cable",
-    "type": "winner",
-    "score": 82.35,
-    "price": 159.99,
-    "bsr": 75169,
-    "image_url": "https://m.media-amazon.com/images/I/71xnsW93bVL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSSYDPB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCYHG4LJ",
     "title": "Magnetic RV Solar Lights Outdoor with Motion Sensor, IP65 Waterproof , 2PCS",
     "type": "winner",
@@ -2010,6 +1999,17 @@
     "bsr": 36803,
     "image_url": "https://m.media-amazon.com/images/I/61oaXpenzvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN748P66",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLSSYDPB",
+    "title": "Starlink Mini Magnetic Roof Car Mount with Built-In Booster &amp; 3m Cable",
+    "type": "winner",
+    "score": 82.3,
+    "price": 159.99,
+    "bsr": 72147,
+    "image_url": "https://m.media-amazon.com/images/I/71xnsW93bVL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSSYDPB",
     "walmart_url": null
   },
   {
@@ -3344,17 +3344,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHRY9LZ6",
-    "title": "LIVOWALNY 350W Portable Power Inverter Compatible with Ryobi 18V Battery (Tool Only), Compact Station: 2x70W USB-C PD, AC, USB-A, 12V DC, 800lm LED &amp; Display – Camping, Jobsite, Road Trip, Emergency",
-    "type": "should_test",
-    "score": 79.0,
-    "price": 56.99,
-    "bsr": 20401,
-    "image_url": "https://m.media-amazon.com/images/I/71wAsuo0NSL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHRY9LZ6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H14QPVWB",
     "title": "Silvbott RV Awning Sun Shade Screen with Zipper, 9&#x27; x 15&#x27;3&quot;, 95% UV Block | 1200D Oxford Fabric + 8.2 oz Vinyl Mesh, Heavy-Du",
     "type": "should_test",
@@ -3561,6 +3550,17 @@
     "bsr": 56236,
     "image_url": "https://m.media-amazon.com/images/I/81uk6s3UXXL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKSPKX1X",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHRY9LZ6",
+    "title": "LIVOWALNY 350W Portable Power Inverter Compatible with Ryobi 18V Battery (Tool Only), Compact Station: 2x70W USB-C PD, AC, USB-A, 12V DC, 800lm LED &amp; Display – Camping, Jobsite, Road Trip, Emergency",
+    "type": "should_test",
+    "score": 78.5,
+    "price": 56.99,
+    "bsr": 23716,
+    "image_url": "https://m.media-amazon.com/images/I/71wAsuo0NSL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHRY9LZ6",
     "walmart_url": null
   },
   {
@@ -6154,7 +6154,7 @@
     "type": "should_test",
     "score": 71.25,
     "price": 71.99,
-    "bsr": 17798,
+    "bsr": 15551,
     "image_url": "https://m.media-amazon.com/images/I/81utrVy7v7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8YJBFTT",
     "walmart_url": null
@@ -9944,6 +9944,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HN6BTNNM",
+    "title": "Swivel Black Tank Rinse Wand for RV Toilet, RV Holding Tank Stik Rinser",
+    "type": "should_test",
+    "score": 63.75,
+    "price": 22.99,
+    "bsr": 183894,
+    "image_url": "https://m.media-amazon.com/images/I/51dtA33VdaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN6BTNNM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJQD5DDJ",
     "title": "RV Tote Tank Gauge Stops Overfilling &amp; Spills",
     "type": "should_test",
@@ -12078,28 +12089,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HN6BTNNM",
-    "title": "Swivel Black Tank Rinse Wand for RV Toilet, RV Holding Tank Stik Rinser",
-    "type": "should_test",
-    "score": 61.5,
-    "price": 22.99,
-    "bsr": 172588,
-    "image_url": "https://m.media-amazon.com/images/I/51dtA33VdaL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN6BTNNM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCTZPY4Q",
-    "title": "Kooprimit RV Black Tank Rinser with Gate Valve and Backflow Preventer | Gate Valve Controls Fill-And-Release Rinsing; Clear 4",
-    "type": "should_test",
-    "score": 61.5,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61LxaxXO0qL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCTZPY4Q",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HK4VBV2B",
     "title": "DFMDH35111 RV Propane Furnace 35000 BTU 12V Camper Trailer Motorhome | Doorless Design, Quiet Operation with Soft Start Techn",
     "type": "should_test",
@@ -12815,17 +12804,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJZLTJ2T",
-    "title": "Self-Adhesive PVC RV Roof Repair Tape, 60 Mil, 4 in X 33 ft",
-    "type": "should_test",
-    "score": 60.25,
-    "price": 29.99,
-    "bsr": 211063,
-    "image_url": "https://m.media-amazon.com/images/I/61DnhWerMaL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJZLTJ2T",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCT439DT",
     "title": "QJSZMEI RV Winter Skirting with Waste Disposal Window (85.3ft×2.6ft) | Camper Insulated Skirting Travel Trailers, Rv Skirting",
     "type": "should_test",
@@ -12911,6 +12889,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61pTzco+k+L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNSVKC4Y",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJZLTJ2T",
+    "title": "Self-Adhesive PVC RV Roof Repair Tape, 60 Mil, 4 in X 33 ft",
+    "type": "should_test",
+    "score": 60.0,
+    "price": 29.99,
+    "bsr": 120914,
+    "image_url": "https://m.media-amazon.com/images/I/61DnhWerMaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJZLTJ2T",
     "walmart_url": null
   },
   {
@@ -13194,7 +13183,7 @@
     "type": "should_test",
     "score": 59.75,
     "price": 16.99,
-    "bsr": 172044,
+    "bsr": 164972,
     "image_url": "https://m.media-amazon.com/images/I/71Yy93Y8HHL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ4TSV19",
     "walmart_url": null
@@ -14176,17 +14165,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81o6w1EgJKL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQBHQWKQ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC6NS2HR",
-    "title": "RV Tank Rinser with Check Valve, 45° Clear Sewer Adapter",
-    "type": "should_test",
-    "score": 58.0,
-    "price": 24.68,
-    "bsr": 208743,
-    "image_url": "https://m.media-amazon.com/images/I/71sHRVzqfiL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC6NS2HR",
     "walmart_url": null
   },
   {
@@ -15647,7 +15625,7 @@
     "type": "should_test",
     "score": 55.5,
     "price": 39.99,
-    "bsr": 113810,
+    "bsr": 175827,
     "image_url": "https://m.media-amazon.com/images/I/61jLkdr25WL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDLZXVDR",
     "walmart_url": null
@@ -16775,17 +16753,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPBHQN1R",
-    "title": "RV Waterproof Membrane 39 inch width White - 39 in x 16 ft (52 sq ft)",
-    "type": "should_test",
-    "score": 52.5,
-    "price": 89.99,
-    "bsr": 902709,
-    "image_url": "https://m.media-amazon.com/images/I/814XK55jz7L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPBHQN1R",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H9R7HBV8",
     "title": "briidea\n2-in-1\nRV\nAccessories\nGas\nDetector",
     "type": "should_test",
@@ -16962,6 +16929,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFYS2H62",
+    "title": "Gardner RV Elastomeric Roof Coating",
+    "type": "should_test",
+    "score": 51.5,
+    "price": 79.99,
+    "bsr": 872080,
+    "image_url": "https://m.media-amazon.com/images/I/819riJEuE9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFYS2H62",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H6KJZMZF",
     "title": "RV Roof Tape White 4&quot; x 33&#x27; Butyl Sealant Tape, UV Resistant Waterproof Leak Repair for Camper Trailer Boat, Window Sealant for Automotive RV Roofs, Campervans, Trailers",
     "type": "should_test",
@@ -16995,14 +16973,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFYS2H62",
-    "title": "Gardner RV Elastomeric Roof Coating",
+    "asin": "B0HPBHQN1R",
+    "title": "RV Waterproof Membrane 39 inch width White - 39 in x 16 ft (52 sq ft)",
     "type": "should_test",
     "score": 50.75,
-    "price": 79.99,
-    "bsr": 762849,
-    "image_url": "https://m.media-amazon.com/images/I/819riJEuE9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFYS2H62",
+    "price": 89.99,
+    "bsr": 969720,
+    "image_url": "https://m.media-amazon.com/images/I/814XK55jz7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPBHQN1R",
     "walmart_url": null
   },
   {
@@ -17721,6 +17699,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHSJNGW7",
+    "title": "Rv Fiberglass Gloss Oil Shine Restorer, 100ml Motorhome Gel Coat (3PCS)",
+    "type": "candidate",
+    "score": 62.5,
+    "price": 29.59,
+    "bsr": 1793300,
+    "image_url": "https://m.media-amazon.com/images/I/71o+sPK4BDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHSJNGW7",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDSJ3DD2",
     "title": "2 Pack Stainless Steel RV Shower Corner Storage Bars - Adjustable No-Drill | Adhesive &amp; Screw Mounting, RV Shower Caddy Retai",
     "type": "candidate",
@@ -17831,6 +17820,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGN3429Y",
+    "title": "Foam Cannon + Salt Snapper Bundle – Garden Hose Foam Sprayer &amp; Marine Salt Remover Wash for RV, Boat, Truck &amp; Trailer – No Pressure Washer Needed",
+    "type": "candidate",
+    "score": 61.75,
+    "price": 65.5,
+    "bsr": 2703375,
+    "image_url": "https://m.media-amazon.com/images/I/61ujYp5aycL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGN3429Y",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H6V2T6GW",
     "title": "Magnetic Solar Lights Outdoor, 600LM 92 LED Solar Motion Light for RV Shed | 360° Rotatable Head, Solar+USB Charging, Strong",
     "type": "candidate",
@@ -17864,17 +17864,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHRTWPXN",
-    "title": "RV Fiberglass Gloss Oil Shine Restorer, 100ML RV Oxidation Remover (1)",
-    "type": "candidate",
-    "score": 61.5,
-    "price": 8.88,
-    "bsr": 2611669,
-    "image_url": "https://m.media-amazon.com/images/I/61JXR4GqJML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHRTWPXN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ7NL6J7",
     "title": "2 PCS Car Camera Lens Protector, 360° Protection for High-definition Acrylic Rear View Camera Rain Shield, Self-adhesive Waterproof Protection, External Accessories for Cars (Transparent)",
     "type": "candidate",
@@ -17894,17 +17883,6 @@
     "bsr": 113155,
     "image_url": "https://m.media-amazon.com/images/I/710dIW6BpyL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLL7H96N",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHSJNGW7",
-    "title": "Rv Fiberglass Gloss Oil Shine Restorer, 100ml Motorhome Gel Coat (3PCS)",
-    "type": "candidate",
-    "score": 61.25,
-    "price": 29.59,
-    "bsr": 1757900,
-    "image_url": "https://m.media-amazon.com/images/I/71o+sPK4BDL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHSJNGW7",
     "walmart_url": null
   },
   {
@@ -17993,6 +17971,17 @@
     "bsr": 394966,
     "image_url": "https://m.media-amazon.com/images/I/71qwCiouCGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8XZYCK4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHRTWPXN",
+    "title": "RV Fiberglass Gloss Oil Shine Restorer, 100ML RV Oxidation Remover (1)",
+    "type": "candidate",
+    "score": 60.75,
+    "price": 8.88,
+    "bsr": 2616612,
+    "image_url": "https://m.media-amazon.com/images/I/61JXR4GqJML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHRTWPXN",
     "walmart_url": null
   },
   {
@@ -18125,17 +18114,6 @@
     "bsr": 339918,
     "image_url": "https://m.media-amazon.com/images/I/515692gEiEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGR1ZX1G",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGN3429Y",
-    "title": "Foam Cannon + Salt Snapper Bundle – Garden Hose Foam Sprayer &amp; Marine Salt Remover Wash for RV, Boat, Truck &amp; Trailer – No Pressure Washer Needed",
-    "type": "candidate",
-    "score": 60.0,
-    "price": 68.03,
-    "bsr": 2655749,
-    "image_url": "https://m.media-amazon.com/images/I/61ujYp5aycL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGN3429Y",
     "walmart_url": null
   },
   {
@@ -20064,6 +20042,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC6NS2HR",
+    "title": "RV Tank Rinser with Check Valve, 45° Clear Sewer Adapter",
+    "type": "candidate",
+    "score": 55.0,
+    "price": 24.68,
+    "bsr": 202754,
+    "image_url": "https://m.media-amazon.com/images/I/71sHRVzqfiL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC6NS2HR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBWML2BM",
     "title": "Heavy-Duty Universal RV Stabilizer,17&#x27;&#x27;-35&#x27;&#x27; Adjustable Anti-Wobble Jack | for Travel Trailers, 5th Wheels &amp; Motorhomes – Enh",
     "type": "candidate",
@@ -20900,17 +20889,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLKTW3G7",
-    "title": "2pcs Rv Fiberglass Gloss Oil Shine Restorer,Rv Fiberglass Restorer 100ml 3.38oz",
-    "type": "candidate",
-    "score": 54.4,
-    "price": 12.99,
-    "bsr": 2469241,
-    "image_url": "https://m.media-amazon.com/images/I/7178x4-KdHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLKTW3G7",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8WVB9S9",
     "title": "CHINEGER 3-Step Aluminum Scissor Stair 17&quot; Wide Truck Camper Stair Ladder Folding RV Step Ladder with Textured Steps for RV,",
     "type": "candidate",
@@ -21395,6 +21373,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCTZPY4Q",
+    "title": "Kooprimit RV Black Tank Rinser with Gate Valve and Backflow Preventer | Gate Valve Controls Fill-And-Release Rinsing; Clear 4",
+    "type": "candidate",
+    "score": 53.5,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61LxaxXO0qL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCTZPY4Q",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDYXKFW8",
     "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover, Gray, 25 ft",
     "type": "candidate",
@@ -21758,6 +21747,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHB3SV4L",
+    "title": "CMI RV Water Heater Flush Wand, RV Tank Rinser for Camper Water Heater Cleaning, Tank Flushing Tool for Sediment, Scale &amp; Debris, Garden Hose Compatible - Silver",
+    "type": "candidate",
+    "score": 53.25,
+    "price": 15.99,
+    "bsr": 402121,
+    "image_url": "https://m.media-amazon.com/images/I/41tNpFjTzCL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHB3SV4L",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCNRVZFB",
     "title": "6 FT Round Outdoor Mat, Lightweight Foldable Blue-Gray RV Patio Rug",
     "type": "candidate",
@@ -22077,17 +22077,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQC1XY6K",
-    "title": "Butyl Aluminum Foil Repair Tape, Waterproof Marine Boat Deck Leak Seals",
-    "type": "candidate",
-    "score": 52.75,
-    "price": 8.19,
-    "bsr": 770643,
-    "image_url": "https://m.media-amazon.com/images/I/71ZPzsgg-WL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQC1XY6K",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HM7T1DXG",
     "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover，White：35 ft | Waterproof, Oxford Cloth, RV Protection, 35 ft Size, Black",
     "type": "candidate",
@@ -22118,6 +22107,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VQEec4hFL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8P57R36",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQC1XY6K",
+    "title": "Butyl Aluminum Foil Repair Tape, Waterproof Marine Boat Deck Leak Seals",
+    "type": "candidate",
+    "score": 52.5,
+    "price": 8.19,
+    "bsr": 788728,
+    "image_url": "https://m.media-amazon.com/images/I/71ZPzsgg-WL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQC1XY6K",
     "walmart_url": null
   },
   {
@@ -22891,17 +22891,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHB3SV4L",
-    "title": "CMI RV Water Heater Flush Wand, RV Tank Rinser for Camper Water Heater Cleaning, Tank Flushing Tool for Sediment, Scale &amp; Debris, Garden Hose Compatible - Silver",
-    "type": "candidate",
-    "score": 51.5,
-    "price": 15.99,
-    "bsr": 1164142,
-    "image_url": "https://m.media-amazon.com/images/I/41tNpFjTzCL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHB3SV4L",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGDGLW93",
     "title": "Caravan Awning Storm Tie‑Down Kit for Roll‑Out Awnings | Complete storm tie‑down set secures caravan awning against heavy win",
     "type": "candidate",
@@ -23196,17 +23185,6 @@
     "bsr": 13900,
     "image_url": "https://m.media-amazon.com/images/I/81ov2cym3TL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4GVQQZF",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHF9GVMY",
-    "title": "RV Repair Tape (White, 6&#x27;&#x27; x 20&#x27; ) Waterproof Tear Repair Patch",
-    "type": "candidate",
-    "score": 51.25,
-    "price": 14.99,
-    "bsr": 55195,
-    "image_url": "https://m.media-amazon.com/images/I/710r6+ba06L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHF9GVMY",
     "walmart_url": null
   },
   {
@@ -25476,17 +25454,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HK3JQ8W1",
-    "title": "Meguiar&#x27;s Marine and RV Hybrid Ceramic All Surface Sealant, 6 Pack 32 oz",
-    "type": "candidate",
-    "score": 49.25,
-    "price": 79.99,
-    "bsr": 1418475,
-    "image_url": "https://m.media-amazon.com/images/I/81VycWHvXdL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK3JQ8W1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7WFX6DD",
     "title": "RV Steps Cover, rv step scrubber for Camper Steps",
     "type": "candidate",
@@ -26444,17 +26411,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLDT21YD",
-    "title": "Extra Wide RV Roof Cover Fit 21ft-23ft RVs Camper Travel Trailer Motorhomes",
-    "type": "candidate",
-    "score": 48.75,
-    "price": 68.77,
-    "bsr": 41142,
-    "image_url": "https://m.media-amazon.com/images/I/71u1YLuBDVL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLDT21YD",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8CX296Q",
     "title": "NEMA L14-30P to 14-50R RV Generator Adapter, Twist Lock 30 to 50 Amp",
     "type": "candidate",
@@ -26488,14 +26444,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ1Y98L1",
-    "title": "Butyl Waterproof Tape 2&quot; x 16ft, Aluminum Foil Tape",
+    "asin": "B0HLKTW3G7",
+    "title": "2pcs Rv Fiberglass Gloss Oil Shine Restorer,Rv Fiberglass Restorer 100ml 3.38oz",
     "type": "candidate",
     "score": 48.5,
-    "price": 11.99,
-    "bsr": 53607,
-    "image_url": "https://m.media-amazon.com/images/I/81YNJvrakWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ1Y98L1",
+    "price": 12.99,
+    "bsr": 2534305,
+    "image_url": "https://m.media-amazon.com/images/I/7178x4-KdHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLKTW3G7",
     "walmart_url": null
   },
   {
@@ -26829,17 +26785,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFPP7677",
-    "title": "MiracleMist RV &amp; Mobile Home Exterior Cleaner, Outdoor Surface, 128 oz",
-    "type": "candidate",
-    "score": 48.5,
-    "price": 24.99,
-    "bsr": 2094563,
-    "image_url": "https://m.media-amazon.com/images/I/61wS4KDRCCL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFPP7677",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNW8Q1RH",
     "title": "Nilight 2 RV Steps w/ Dual Handrail Portable Stairs Camper Hot Tub Steps",
     "type": "candidate",
@@ -26892,6 +26837,17 @@
     "bsr": 57286,
     "image_url": "https://m.media-amazon.com/images/I/61B-Cyb36-L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HH7CD869",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ1Y98L1",
+    "title": "Butyl Waterproof Tape 2&quot; x 16ft, Aluminum Foil Tape",
+    "type": "candidate",
+    "score": 48.25,
+    "price": 11.99,
+    "bsr": 54465,
+    "image_url": "https://m.media-amazon.com/images/I/81YNJvrakWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ1Y98L1",
     "walmart_url": null
   },
   {
@@ -27233,17 +27189,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51xgVQ22MQL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7S71XQK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBQC24NG",
-    "title": "2 Set AC Gasket, 14x14 Inch Roof Gasket and Seal Kit, Repair Replacement, Trailer Replacement Seal",
-    "type": "candidate",
-    "score": 48.25,
-    "price": 25.19,
-    "bsr": 1742374,
-    "image_url": "https://m.media-amazon.com/images/I/51KZXlZ7c8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBQC24NG",
     "walmart_url": null
   },
   {
@@ -27607,6 +27552,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/51g+D61H+YL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGFQVJM5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLDT21YD",
+    "title": "Extra Wide RV Roof Cover Fit 21ft-23ft RVs Camper Travel Trailer Motorhomes",
+    "type": "candidate",
+    "score": 47.75,
+    "price": 68.77,
+    "bsr": 48110,
+    "image_url": "https://m.media-amazon.com/images/I/71u1YLuBDVL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLDT21YD",
     "walmart_url": null
   },
   {
@@ -28168,6 +28124,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61AAexpfb8L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7BDRTW8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK3JQ8W1",
+    "title": "Meguiar&#x27;s Marine and RV Hybrid Ceramic All Surface Sealant, 6 Pack 32 oz",
+    "type": "candidate",
+    "score": 47.25,
+    "price": 79.99,
+    "bsr": 1459373,
+    "image_url": "https://m.media-amazon.com/images/I/81VycWHvXdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK3JQ8W1",
     "walmart_url": null
   },
   {
@@ -29161,17 +29128,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH971XGF",
-    "title": "Rv Awning Cleaner, Powerful Rv Awning Cleaner for Fabric Cleaner, 3PCS",
-    "type": "candidate",
-    "score": 46.75,
-    "price": 21.99,
-    "bsr": 1200688,
-    "image_url": "https://m.media-amazon.com/images/I/71v3uaZQQ0L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH971XGF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8CH3MH9",
     "title": "RV Toilet Parts Compatible with Thetford Aqua-Magic, 42048 and 42049",
     "type": "candidate",
@@ -29202,6 +29158,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71p9+PUPXwL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9XSR655",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFPP7677",
+    "title": "MiracleMist RV &amp; Mobile Home Exterior Cleaner, Outdoor Surface, 128 oz",
+    "type": "candidate",
+    "score": 46.5,
+    "price": 24.99,
+    "bsr": 2140451,
+    "image_url": "https://m.media-amazon.com/images/I/61wS4KDRCCL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFPP7677",
     "walmart_url": null
   },
   {
@@ -29865,6 +29832,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHF9GVMY",
+    "title": "RV Repair Tape (White, 6&#x27;&#x27; x 20&#x27; ) Waterproof Tear Repair Patch",
+    "type": "candidate",
+    "score": 46.0,
+    "price": 14.99,
+    "bsr": 50399,
+    "image_url": "https://m.media-amazon.com/images/I/710r6+ba06L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHF9GVMY",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJCG2Q7Q",
     "title": "22.83In Wall-Mounted 2-Tier Ladders | 2-Step Ladder for Attic, Bunk Bed, RV, Deck, Dorm",
     "type": "candidate",
@@ -30151,6 +30129,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HH971XGF",
+    "title": "Rv Awning Cleaner, Powerful Rv Awning Cleaner for Fabric Cleaner, 3PCS",
+    "type": "candidate",
+    "score": 45.75,
+    "price": 21.99,
+    "bsr": 1227754,
+    "image_url": "https://m.media-amazon.com/images/I/71v3uaZQQ0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH971XGF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFGNQ3JX",
     "title": "Gas Can Spout Replacement Kit, Gas Can Nozzle Replacement 6 Kits",
     "type": "candidate",
@@ -30368,17 +30357,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61cBVoLI7wL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMK22KPB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHP3DGWK",
-    "title": "2 Sets 14&quot; x 14&quot; 25071 RV Roof AC Gasket Kit with Adhesive Strip, Black",
-    "type": "candidate",
-    "score": 45.75,
-    "price": 39.99,
-    "bsr": 274481,
-    "image_url": "https://m.media-amazon.com/images/I/61Hq66vtv3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHP3DGWK",
     "walmart_url": null
   },
   {
@@ -30888,17 +30866,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8384SSG",
-    "title": "Butyl Sealant Tape 13Ft for Auto, RV, Marine &amp; Windshield （2 piece）",
-    "type": "candidate",
-    "score": 45.0,
-    "price": 7.99,
-    "bsr": 1205146,
-    "image_url": "https://m.media-amazon.com/images/I/81mV++317mL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8384SSG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8S1N7G3",
     "title": "4-Step Foldable Aluminum Scissor Ladder, 242.5 lbs, for RV Camper | Anti-slip textured steps. Pre-drilled bracket for easy mo",
     "type": "candidate",
@@ -31204,6 +31171,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qyIeTN0qL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGD94DPJ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHP3DGWK",
+    "title": "2 Sets 14&quot; x 14&quot; 25071 RV Roof AC Gasket Kit with Adhesive Strip, Black",
+    "type": "candidate",
+    "score": 44.75,
+    "price": 39.99,
+    "bsr": 469156,
+    "image_url": "https://m.media-amazon.com/images/I/61Hq66vtv3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHP3DGWK",
     "walmart_url": null
   },
   {
@@ -33385,6 +33363,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBQC24NG",
+    "title": "2 Set AC Gasket, 14x14 Inch Roof Gasket and Seal Kit, Repair Replacement, Trailer Replacement Seal",
+    "type": "candidate",
+    "score": 42.9,
+    "price": 25.19,
+    "bsr": 1819108,
+    "image_url": "https://m.media-amazon.com/images/I/51KZXlZ7c8L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBQC24NG",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCYLCYSH",
     "title": "LXIUJSFXA 2Pak RV Dump Valve T-Handle, Aluminum Black Replacement | For Camco 1/2inch 2inch 3inch Gate Valves.Upgraded Replac",
     "type": "candidate",
@@ -33492,6 +33481,28 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/6166xTki5vL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMKCGNNN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCY4VBZF",
+    "title": "0.6&quot; 55FT RV White Vinyl Insert Trim Molding Screw Cover",
+    "type": "candidate",
+    "score": 42.75,
+    "price": 29.59,
+    "bsr": 273197,
+    "image_url": "https://m.media-amazon.com/images/I/71y1UaFiSVL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCY4VBZF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8384SSG",
+    "title": "Butyl Sealant Tape 13Ft for Auto, RV, Marine &amp; Windshield （2 piece）",
+    "type": "candidate",
+    "score": 42.7,
+    "price": 7.99,
+    "bsr": 1234272,
+    "image_url": "https://m.media-amazon.com/images/I/81mV++317mL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8384SSG",
     "walmart_url": null
   },
   {
@@ -34342,6 +34353,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H95GB72V",
+    "title": "RecPro RV Extendable Adhesive Pressure Roller with Handle",
+    "type": "candidate",
+    "score": 42.0,
+    "price": 39.95,
+    "bsr": 2293891,
+    "image_url": "https://m.media-amazon.com/images/I/51-dOxvJJZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H95GB72V",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDN7Z2CP",
     "title": "3Pcs Upgrade Double Sided Butyl Tape, 2&quot; X 90&#x27; Butyl Sealant Tape for Crawl",
     "type": "candidate",
@@ -34705,17 +34727,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ848LHX",
-    "title": "1 Inch RV Trim Molding Insert, 100ft Weather Stripping Exterior, Black",
-    "type": "candidate",
-    "score": 41.25,
-    "price": 19.99,
-    "bsr": 181627,
-    "image_url": "https://m.media-amazon.com/images/I/81TRTeU1VKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ848LHX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF41T8TK",
     "title": "RV Entry Door Aluminum Alloy Teardrop Trailer Door Trailer Entry Door | 4-Key Lock System, Tempered Glass for RVs Campers Tra",
     "type": "candidate",
@@ -34856,6 +34867,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71SVklu6dLL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HH96NMFH",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ848LHX",
+    "title": "1 Inch RV Trim Molding Insert, 100ft Weather Stripping Exterior, Black",
+    "type": "candidate",
+    "score": 41.0,
+    "price": 19.99,
+    "bsr": 277747,
+    "image_url": "https://m.media-amazon.com/images/I/81TRTeU1VKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ848LHX",
     "walmart_url": null
   },
   {
@@ -35321,17 +35343,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8LHRGBN",
-    "title": "100 Pcs Metal Roof Screw Caps with 1 Pair Gloves,Weather-Resistant Fastener Covers for Leak Repair,Seal Over Existing Screws on Barns,Sheds,Garages and RV Roofs",
-    "type": "candidate",
-    "score": 40.5,
-    "price": 25.98,
-    "bsr": 2211284,
-    "image_url": "https://m.media-amazon.com/images/I/71fGFP9F50L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8LHRGBN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDPF7N4W",
     "title": "50Pcs Pan Head Metal RV Screws Black #8 x 1-1/2&quot; Self Tapping Screw | RV Interior and Exterior Square/Phillips Drive Twin Fas",
     "type": "candidate",
@@ -35557,7 +35568,7 @@
     "type": "candidate",
     "score": 40.25,
     "price": 11.69,
-    "bsr": 161687,
+    "bsr": 264377,
     "image_url": "https://m.media-amazon.com/images/I/61befVlXCzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ7P8CXP",
     "walmart_url": null
@@ -36025,6 +36036,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8LHRGBN",
+    "title": "100 Pcs Metal Roof Screw Caps with 1 Pair Gloves,Weather-Resistant Fastener Covers for Leak Repair,Seal Over Existing Screws on Barns,Sheds,Garages and RV Roofs",
+    "type": "candidate",
+    "score": 39.5,
+    "price": 25.98,
+    "bsr": 2272999,
+    "image_url": "https://m.media-amazon.com/images/I/71fGFP9F50L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8LHRGBN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HH9G5ZMS",
     "title": "RV Awning Pull Straps, 93&quot; RV Window Awning Replacement Pull Strap 901011",
     "type": "candidate",
@@ -36220,17 +36242,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/716dMqvXNJL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4YPKV92",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCY4VBZF",
-    "title": "0.6&quot; 55FT RV White Vinyl Insert Trim Molding Screw Cover",
-    "type": "candidate",
-    "score": 39.25,
-    "price": 29.59,
-    "bsr": 181913,
-    "image_url": "https://m.media-amazon.com/images/I/71y1UaFiSVL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCY4VBZF",
     "walmart_url": null
   },
   {
@@ -37191,17 +37202,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBP99KBB",
-    "title": "2 Sets RV Roof AC Gasket 14 x 14 Inch, Self-Adhesive Seal Kit",
-    "type": "candidate",
-    "score": 38.0,
-    "price": 12.99,
-    "bsr": 1619970,
-    "image_url": "https://m.media-amazon.com/images/I/61IZNmeu11L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBP99KBB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ67F59P",
     "title": "2 PCS RV Roof Vent Operator Assembly Compatible with Ventline Ventadome",
     "type": "candidate",
@@ -37210,6 +37210,17 @@
     "bsr": 359797,
     "image_url": "https://m.media-amazon.com/images/I/61dXlGw5O4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ67F59P",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBP99KBB",
+    "title": "2 Sets RV Roof AC Gasket 14 x 14 Inch, Self-Adhesive Seal Kit",
+    "type": "candidate",
+    "score": 37.75,
+    "price": 12.99,
+    "bsr": 1647848,
+    "image_url": "https://m.media-amazon.com/images/I/61IZNmeu11L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBP99KBB",
     "walmart_url": null
   },
   {
@@ -37342,17 +37353,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61ZT408L3+L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFX6SGZD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDNBVFZ8",
-    "title": "Upgrade Double Sided Butyl Tape 2&quot; X 90&#x27; Butyl Sealant Tape For Crawl Space",
-    "type": "candidate",
-    "score": 37.5,
-    "price": 89.99,
-    "bsr": 115716,
-    "image_url": "https://m.media-amazon.com/images/I/71MFTHfmi4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDNBVFZ8",
     "walmart_url": null
   },
   {
@@ -37760,17 +37760,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51eUpM5UA5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQCJ4FH5",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJQ35B25",
-    "title": "2 Inch x 90 FT Double Sided Butyl Sealant Tape",
-    "type": "candidate",
-    "score": 37.0,
-    "price": 34.99,
-    "bsr": 63724,
-    "image_url": "https://m.media-amazon.com/images/I/71eE8-KYAoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJQ35B25",
     "walmart_url": null
   },
   {
@@ -38533,17 +38522,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H95GB72V",
-    "title": "RecPro RV Extendable Adhesive Pressure Roller with Handle",
-    "type": "candidate",
-    "score": 35.25,
-    "price": 39.95,
-    "bsr": 2267840,
-    "image_url": "https://m.media-amazon.com/images/I/51-dOxvJJZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H95GB72V",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGZLK45D",
     "title": "T1028 Rotating Rigid Pipe Adapter, RV Sewer Adapter 3&quot; Hub x Bayonet Hooks | Rotating Bayonet to Hub Adapter for Rigid Sewer",
     "type": "candidate",
@@ -38885,6 +38863,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLRBFYC6",
+    "title": "RecPro XTRM PLY RV Roof Seam Tape 3&quot; x 90&#x27;",
+    "type": "candidate",
+    "score": 34.75,
+    "price": 59.95,
+    "bsr": 809515,
+    "image_url": "https://m.media-amazon.com/images/I/71ANBtUaxcL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLRBFYC6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5LF18Z3",
     "title": "G361 RV Keys, 3 Pack Precut Replacement Keys | G301-G390 Series RV Keys Compatible with Global Link RV Trailer Camper Locks,",
     "type": "candidate",
@@ -39113,6 +39102,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/610bJJkH1kL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFXC4RMF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDNBVFZ8",
+    "title": "Upgrade Double Sided Butyl Tape 2&quot; X 90&#x27; Butyl Sealant Tape For Crawl Space",
+    "type": "candidate",
+    "score": 34.0,
+    "price": 89.99,
+    "bsr": 163756,
+    "image_url": "https://m.media-amazon.com/images/I/71MFTHfmi4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDNBVFZ8",
     "walmart_url": null
   },
   {
@@ -40249,17 +40249,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLRBFYC6",
-    "title": "RecPro XTRM PLY RV Roof Seam Tape 3&quot; x 90&#x27;",
-    "type": "candidate",
-    "score": 32.25,
-    "price": 59.95,
-    "bsr": 792567,
-    "image_url": "https://m.media-amazon.com/images/I/71ANBtUaxcL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLRBFYC6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJXZNNPP",
     "title": "GLOGLOW RV Power Cord Hatch, 6.5x7.28in Outside, 5.91x4.72in Cutout Locking | Recessed Flush Mount, 180 Degree Full-Flat Swin",
     "type": "candidate",
@@ -40477,6 +40466,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51NDYja9BjL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJR111QZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQJYQD1T",
+    "title": "Non-Insert Flat RV Trim, Black Aluminum, 93&quot;, 2 Pack",
+    "type": "candidate",
+    "score": 32.0,
+    "price": 116.95,
+    "bsr": 1012775,
+    "image_url": "https://m.media-amazon.com/images/I/41TyfXVwAsL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQJYQD1T",
     "walmart_url": null
   },
   {
@@ -42199,9 +42199,9 @@
     "asin": "B0H6JGVLF6",
     "title": "Automobile Interior Trim Strip, 9.84FT Flexible Leather Decorative Line, DIY Gap Moulding Trim Sticker for Door &amp; Dashboard, Universal for SUV Truck RV (Black)",
     "type": "candidate",
-    "score": 28.5,
+    "score": 28.4,
     "price": 5.99,
-    "bsr": 206217,
+    "bsr": 319079,
     "image_url": "https://m.media-amazon.com/images/I/61ggYo9aOmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6JGVLF6",
     "walmart_url": null
@@ -42776,6 +42776,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/717I5KffL6L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5L7ZWPQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJQ35B25",
+    "title": "2 Inch x 90 FT Double Sided Butyl Sealant Tape",
+    "type": "candidate",
+    "score": 26.5,
+    "price": 34.99,
+    "bsr": 75952,
+    "image_url": "https://m.media-amazon.com/images/I/71eE8-KYAoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJQ35B25",
     "walmart_url": null
   },
   {
@@ -43403,17 +43414,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61iaY98OH-L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHX3JVV3",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HQJYQD1T",
-    "title": "Non-Insert Flat RV Trim, Black Aluminum, 93&quot;, 2 Pack",
-    "type": "candidate",
-    "score": 24.5,
-    "price": 116.95,
-    "bsr": 887513,
-    "image_url": "https://m.media-amazon.com/images/I/41TyfXVwAsL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQJYQD1T",
     "walmart_url": null
   },
   {
@@ -44385,6 +44385,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HS5XFV9L",
+    "title": "Replacement Butyl Adhesive Tape Kit for 2007 Jeep Dodge Chrysler Ram",
+    "type": "candidate",
+    "score": 13.65,
+    "price": 25.46,
+    "bsr": 538245,
+    "image_url": "https://m.media-amazon.com/images/I/31Q99phGKJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS5XFV9L",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGX78X4D",
     "title": "336-6684 Rearview Backup Camera Compatible with Caterpillar CAT 232D 242D 257D 259D3 262D 289D 299D, Reverse Camera Replacement for Skid Steer Compact Track Loader",
     "type": "candidate",
@@ -44462,6 +44473,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHMQM862",
+    "title": "2308000872 Roof Lock Cylinder Seal Kit for Mercedes-Benz SL SLK",
+    "type": "candidate",
+    "score": 12.5,
+    "price": 22.99,
+    "bsr": 442804,
+    "image_url": "https://m.media-amazon.com/images/I/61bJ-EsmGYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHMQM862",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H88CFJNV",
     "title": "zggsWZBWK Front Door Speaker Assembly Compatible with Honda Civic Accord CRV 2008-2025 Replaces 39120-SNA-A01 39120-TA0-A01",
     "type": "candidate",
@@ -44517,17 +44539,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HS5XFV9L",
-    "title": "Replacement Butyl Adhesive Tape Kit for 2007 Jeep Dodge Chrysler Ram",
-    "type": "candidate",
-    "score": 11.5,
-    "price": 25.46,
-    "bsr": 502000,
-    "image_url": "https://m.media-amazon.com/images/I/31Q99phGKJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS5XFV9L",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H74YH28F",
     "title": "MJB63171201 Refrigerator Door Stopper for LG Refrigerators",
     "type": "candidate",
@@ -44558,17 +44569,6 @@
     "bsr": 1279301,
     "image_url": "https://m.media-amazon.com/images/I/41gxxbIRqKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6Q4DQQ4",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHMQM862",
-    "title": "2308000872 Roof Lock Cylinder Seal Kit for Mercedes-Benz SL SLK",
-    "type": "candidate",
-    "score": 7.5,
-    "price": 22.99,
-    "bsr": 2023312,
-    "image_url": "https://m.media-amazon.com/images/I/61bJ-EsmGYL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHMQM862",
     "walmart_url": null
   },
   {
