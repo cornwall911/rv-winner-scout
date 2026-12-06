@@ -2387,6 +2387,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHDW9N5T",
+    "title": "30V Boost Starlink Mini Car Adapter, PD 45W/USB-A 30W, 16.4FT",
+    "type": "winner",
+    "score": 81.5,
+    "price": 35.99,
+    "bsr": 52876,
+    "image_url": "https://m.media-amazon.com/images/I/71ipSslqnfL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHDW9N5T",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HN5GVWSS",
     "title": "Camper Van Window Screens &amp; Sun Shades for Camping, Sprinter Transit RVs",
     "type": "winner",
@@ -2395,17 +2406,6 @@
     "bsr": 59670,
     "image_url": "https://m.media-amazon.com/images/I/71wagEarFiL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN5GVWSS",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHDW9N5T",
-    "title": "30V Boost Starlink Mini Car Adapter, PD 45W/USB-A 30W, 16.4FT",
-    "type": "winner",
-    "score": 81.35,
-    "price": 35.99,
-    "bsr": 59954,
-    "image_url": "https://m.media-amazon.com/images/I/71ipSslqnfL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHDW9N5T",
     "walmart_url": null
   },
   {
@@ -3987,9 +3987,20 @@
     "type": "should_test",
     "score": 77.75,
     "price": 19.99,
-    "bsr": 75900,
+    "bsr": 50275,
     "image_url": "https://m.media-amazon.com/images/I/71z15+GpeoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7HHC377",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF4JKGMC",
+    "title": "Jackery Solar Generator 1000 Plus v2 200W Solar Panel",
+    "type": "should_test",
+    "score": 77.75,
+    "price": 949.0,
+    "bsr": 12709,
+    "image_url": "https://m.media-amazon.com/images/I/61MICgKkURL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF4JKGMC",
     "walmart_url": null
   },
   {
@@ -4092,17 +4103,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF4JKGMC",
-    "title": "Jackery Solar Generator 1000 Plus v2 200W Solar Panel",
-    "type": "should_test",
-    "score": 77.5,
-    "price": 949.0,
-    "bsr": 11744,
-    "image_url": "https://m.media-amazon.com/images/I/61MICgKkURL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF4JKGMC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HL58WNDF",
     "title": "RV Screen Door Cover - Fits ONLY Lippert 26x72&quot; doors - Check Door Size!",
     "type": "should_test",
@@ -4122,6 +4122,17 @@
     "bsr": 25128,
     "image_url": "https://m.media-amazon.com/images/I/71uqIGTVmdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H1GYXTF6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9KCGGLR",
+    "title": "Rocoren Starlink Mini Car Adapter 10FT 60W DC USB-C 45W USB-A 30W 12V-24V",
+    "type": "should_test",
+    "score": 77.4,
+    "price": 37.99,
+    "bsr": 48043,
+    "image_url": "https://m.media-amazon.com/images/I/71dnGdX4N8L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9KCGGLR",
     "walmart_url": null
   },
   {
@@ -4730,17 +4741,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9KCGGLR",
-    "title": "Rocoren Starlink Mini Car Adapter 10FT 60W DC USB-C 45W USB-A 30W 12V-24V",
-    "type": "should_test",
-    "score": 75.95,
-    "price": 29.99,
-    "bsr": 16274,
-    "image_url": "https://m.media-amazon.com/images/I/71dnGdX4N8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9KCGGLR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H1M1RFPZ",
     "title": "YTYLSJ 4-Pack RV Fridge Bars, Adjustable RV Tension Rods, 19.5-36.7&quot; | Non-slip refrigerator bars for camper, kitchen, closet",
     "type": "should_test",
@@ -5247,6 +5247,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBQ26RYC",
+    "title": "Portable Power Station 300W, 296Wh Battery Generator for Emergency Backup",
+    "type": "should_test",
+    "score": 74.85,
+    "price": 119.99,
+    "bsr": 14381,
+    "image_url": "https://m.media-amazon.com/images/I/71UP0idnBjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBQ26RYC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H878NF4W",
     "title": "DARAN R200 Portable Power Station 192Wh, 200W(400W Peak) Compact Power Bank",
     "type": "should_test",
@@ -5750,17 +5761,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61IN-hTcTvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLCYKGVW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8SMM39F",
-    "title": "OUPES Exodus 350 Portable Power Station, 288Wh 350W LiFePO4 Solar Generator",
-    "type": "should_test",
-    "score": 73.15,
-    "price": 199.0,
-    "bsr": 41788,
-    "image_url": "https://m.media-amazon.com/images/I/61lgGxg41VL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8SMM39F",
     "walmart_url": null
   },
   {
@@ -6754,6 +6754,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8SMM39F",
+    "title": "OUPES Exodus 350 Portable Power Station, 288Wh 350W LiFePO4 Solar Generator",
+    "type": "should_test",
+    "score": 69.95,
+    "price": 199.0,
+    "bsr": 44715,
+    "image_url": "https://m.media-amazon.com/images/I/61lgGxg41VL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8SMM39F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7BC6SKC",
     "title": "12,000 lbs Electric Trailer Jack Kit Made for Bulldog Jacks 1824200100 | 12V Electric Conversion Kit Made for Bulldog Single-",
     "type": "should_test",
@@ -7293,6 +7304,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H6PRX7TZ",
+    "title": "30FT Heated Water Hose for RV, -45°F Freeze Protection, 6-Layer Reinforced | 6-Layer Reinforced Design, Extra PVC Protective",
+    "type": "should_test",
+    "score": 68.5,
+    "price": 67.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71wLwPWvTmL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6PRX7TZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGB6Z6RZ",
     "title": "Power Cable for Starlink Mini 12V/24V to 30V 3.5A DC Boost Converter",
     "type": "should_test",
@@ -7345,17 +7367,6 @@
     "bsr": 159671,
     "image_url": "https://m.media-amazon.com/images/I/71wVKrNWCEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFJ2T7GF",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBQ26RYC",
-    "title": "Portable Power Station 300W, 296Wh Battery Generator for Emergency Backup",
-    "type": "should_test",
-    "score": 68.3,
-    "price": 119.99,
-    "bsr": 15679,
-    "image_url": "https://m.media-amazon.com/images/I/71UP0idnBjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBQ26RYC",
     "walmart_url": null
   },
   {
@@ -7510,17 +7521,6 @@
     "bsr": 12387,
     "image_url": "https://m.media-amazon.com/images/I/71lWMprlVlL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8SP7SNL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H6PRX7TZ",
-    "title": "30FT Heated Water Hose for RV, -45°F Freeze Protection, 6-Layer Reinforced",
-    "type": "should_test",
-    "score": 68.0,
-    "price": 67.99,
-    "bsr": 158040,
-    "image_url": "https://m.media-amazon.com/images/I/71wLwPWvTmL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H6PRX7TZ",
     "walmart_url": null
   },
   {
@@ -7964,17 +7964,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCHL8RQJ",
-    "title": "Heated Water Hose for RV 15 FT, Drinking Water Anti-Freezing Hose",
-    "type": "should_test",
-    "score": 67.25,
-    "price": 55.99,
-    "bsr": 74787,
-    "image_url": "https://m.media-amazon.com/images/I/81h7zY3yxdL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCHL8RQJ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7BMRPCL",
     "title": "Wide Aluminum Scissor Stairs, 4 Steps Folding RV Step Ladder | 17&quot; Wide Truck Camper Steps, Anti-Slip Surface, for Mobile Hom",
     "type": "should_test",
@@ -8104,6 +8093,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71UWS3T1r2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H454FKT8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCHL8RQJ",
+    "title": "Heated Water Hose for RV 15 FT, Drinking Water Anti-Freezing Hose",
+    "type": "should_test",
+    "score": 67.0,
+    "price": 65.99,
+    "bsr": 157462,
+    "image_url": "https://m.media-amazon.com/images/I/81h7zY3yxdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCHL8RQJ",
     "walmart_url": null
   },
   {
@@ -9039,6 +9039,17 @@
     "bsr": 9688,
     "image_url": "https://m.media-amazon.com/images/I/71gv-WS8EPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKLT16HR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGFV771V",
+    "title": "12&quot; x 18&quot; RV Tank Heater Pad 2PCS, RV Holding Tank Heater Pad up to 50Gals",
+    "type": "should_test",
+    "score": 65.05,
+    "price": 38.89,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/71qFrt3vAiL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGFV771V",
     "walmart_url": null
   },
   {
@@ -10175,17 +10186,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGFV771V",
-    "title": "12&quot; x 18&quot; RV Tank Heater Pad 2PCS, RV Holding Tank Heater Pad up to 50Gals",
-    "type": "should_test",
-    "score": 63.25,
-    "price": 38.89,
-    "bsr": 29725,
-    "image_url": "https://m.media-amazon.com/images/I/71qFrt3vAiL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGFV771V",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2TXXY2N",
     "title": "RV Magnetic Screen Door, 33.5&quot; x 80.7&quot;, PET Mesh, Buckle Tie-Backs",
     "type": "should_test",
@@ -10872,7 +10872,7 @@
     "title": "CAMPLUX 6 Gallon RV Water Heater, Propane &amp; Electric Hybrid, White | 12000 BTU &amp; 1440W Fast Recovery, Porcelain-Lined Steel T",
     "type": "should_test",
     "score": 62.5,
-    "price": 367.99,
+    "price": 399.99,
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/618ptVbO99L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8N5LH93",
@@ -11484,6 +11484,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDBBQCMN",
+    "title": "RV Outdoor Shower Hose, 16.4FT Retractable RV Water Hose Quick Connect",
+    "type": "should_test",
+    "score": 62.05,
+    "price": 24.19,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/71J9bR9B+cL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDBBQCMN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF7W3KCJ",
     "title": "Heavy‑Weight Rollable Felt RV Skirting 22m/72ft | 90cm Height RV Skirting,Supplied with 10M Hook‑and‑Loop Tape for Winter Out",
     "type": "should_test",
@@ -11745,17 +11756,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61nAVuXqYLL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6WBHX6R",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDBBQCMN",
-    "title": "RV Outdoor Shower Hose, 16.4FT Retractable RV Water Hose Quick Connect",
-    "type": "should_test",
-    "score": 61.8,
-    "price": 24.19,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/71J9bR9B+cL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDBBQCMN",
     "walmart_url": null
   },
   {
@@ -13409,17 +13409,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDHLM5G9",
-    "title": "Dual-Purpose RV Winterizing Blowout Adapter with Pressure Gauge",
-    "type": "should_test",
-    "score": 59.25,
-    "price": 22.99,
-    "bsr": 146292,
-    "image_url": "https://m.media-amazon.com/images/I/71YM4Wt5PYL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDHLM5G9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFVLMRF5",
     "title": "FIRINER Collapsible Portable Toilet for Camping Large Travel Camping Toilet | Lightweight Camping Potty with Paper Holder Sta",
     "type": "should_test",
@@ -14322,6 +14311,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCP2J55R",
+    "title": "Kohree 110V AC Water Pressure Pump, 7.0GPM 70PSI Self-Priming Pressure Pump",
+    "type": "should_test",
+    "score": 57.75,
+    "price": 99.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/71q+UgL8smL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCP2J55R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBQL2QSN",
     "title": "2000W Power Inverter 12V to 110V/120V AC, 4000W Peak for RV Truck Home Use",
     "type": "should_test",
@@ -14443,6 +14443,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFMZPZMS",
+    "title": "RV 90 Degree Elbow Water Hose Pressure Regulator, Lead-Free Brass Valve | Setting 50–55 PSI, 3/4&#x27;&#x27; GHT Hi-Flow Water Pressure",
+    "type": "should_test",
+    "score": 57.5,
+    "price": 26.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Th76gwlOL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFMZPZMS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0D384SKVG",
     "title": "Liquid Rubber RV Roof Coating - Solar Reflective Sealant Bundle - 1qt Sealer, 2inx50ft Seam Tape, 1 Tube of Caulk",
     "type": "should_test",
@@ -14561,17 +14572,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hCkI01YaL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK7PJZRQ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDHM6XDG",
-    "title": "RV Winterizing Kit with 0-60psi Pressure Gauge &amp; Shut-Off Valve",
-    "type": "should_test",
-    "score": 57.0,
-    "price": 24.99,
-    "bsr": 22307,
-    "image_url": "https://m.media-amazon.com/images/I/71xMZH2s0qL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDHM6XDG",
     "walmart_url": null
   },
   {
@@ -14715,6 +14715,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61iX9oms8RL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNKBC94J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDHLM5G9",
+    "title": "Dual-Purpose RV Winterizing Blowout Adapter with Pressure Gauge",
+    "type": "should_test",
+    "score": 56.75,
+    "price": 22.99,
+    "bsr": 156944,
+    "image_url": "https://m.media-amazon.com/images/I/71YM4Wt5PYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDHLM5G9",
     "walmart_url": null
   },
   {
@@ -14894,6 +14905,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HD9XD731",
+    "title": "Gute 59 Inch RV Winterizing Kit with Pressure Gauge, Sprinkler Blowout | 60psi Metal Gauge,3/4&quot; GHT Brass Adapter,Rubber Hose",
+    "type": "should_test",
+    "score": 56.75,
+    "price": 26.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KAj7L7HOL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD9XD731",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H6WRY7L1",
     "title": "FormiPow 42&quot; × 80&quot; Semi Truck &amp; RV Mattress, Memory Foam Mattress Topper, Dual-Layer Design, Heavy Duty, Pressure Relief Supp",
     "type": "should_test",
@@ -14902,6 +14924,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61AVO6o94+L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6WRY7L1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDHM6XDG",
+    "title": "TianPtion RV Winterizing Kit with 0-60psi Pressure Gauge &amp; Shut-Off Valve | 17 Inch RV Winterize Blowout Adapter-Garden Sprin",
+    "type": "should_test",
+    "score": 56.5,
+    "price": 24.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71xMZH2s0qL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDHM6XDG",
     "walmart_url": null
   },
   {
@@ -16236,17 +16269,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HD9XD731",
-    "title": "Gute 59 Inch RV Winterizing Kit with Pressure Gauge, Sprinkler Blowout",
-    "type": "should_test",
-    "score": 54.65,
-    "price": 26.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/61KAj7L7HOL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD9XD731",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H4G12QKS",
     "title": "Ustinian 97521 28 FT RV Macerator Hose Kit(9FT Collapsed), 1-1/2 Inch Retractable RV Sewer Hose for Thetford Sani-Con Turbo 4",
     "type": "should_test",
@@ -16882,17 +16904,6 @@
     "bsr": 516218,
     "image_url": "https://m.media-amazon.com/images/I/71Zcw5vxdJL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF8PXVRJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFR6ZWD1",
-    "title": "Dual Hex Wrench Removal Tool for Water Heater Element and Anode Rod",
-    "type": "should_test",
-    "score": 51.75,
-    "price": 9.99,
-    "bsr": 161541,
-    "image_url": "https://m.media-amazon.com/images/I/51foheSY5lL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFR6ZWD1",
     "walmart_url": null
   },
   {
@@ -17707,17 +17718,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71-NOMU63IL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNHRY87G",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHF8X4GC",
-    "title": "RV Fresh Water Inlet Funnel with Hose &amp; Suction Cup, RV Gadgets",
-    "type": "candidate",
-    "score": 62.7,
-    "price": 19.99,
-    "bsr": 168989,
-    "image_url": "https://m.media-amazon.com/images/I/61402ygPeFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHF8X4GC",
     "walmart_url": null
   },
   {
@@ -18788,6 +18788,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHF8X4GC",
+    "title": "RV Fresh Water Inlet Funnel with Hose &amp; Suction Cup, RV Gadgets",
+    "type": "candidate",
+    "score": 57.9,
+    "price": 19.99,
+    "bsr": 169342,
+    "image_url": "https://m.media-amazon.com/images/I/61402ygPeFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHF8X4GC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HD198QRX",
     "title": "Natural Gas Y Splitter 1/2 Inch, 2 Way Gas Splitter with Shut Off Valve",
     "type": "candidate",
@@ -19327,17 +19338,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRKX9JWH",
-    "title": "Portable Hand Crank Generator and Hand Crank Charger, Emergency Power, USB Phone Charger, 1000mAh Battery, FM/Shortwave Radio, Dual LED Flashlight &amp; Electric Coil Lighter for Camping, Hiking, Outages",
-    "type": "candidate",
-    "score": 56.7,
-    "price": 29.9,
-    "bsr": 20504,
-    "image_url": "https://m.media-amazon.com/images/I/61NZ7XiFoFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRKX9JWH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H92VKGDT",
     "title": "Propane Tank Gauge, 3 Colors Coded Universal for Cylinder, Grill, Heater, RV Camper and More, 5-40 Pound LP Tank Gas Level Indicator, QCC1 / Type 1 Connection (Pack of 3)",
     "type": "candidate",
@@ -19533,6 +19533,17 @@
     "bsr": 56773,
     "image_url": "https://m.media-amazon.com/images/I/71Jafsja1tL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGLHHGRF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRKX9JWH",
+    "title": "Portable Hand Crank Generator and Hand Crank Charger, Emergency Power, USB Phone Charger, 1000mAh Battery, FM/Shortwave Radio, Dual LED Flashlight &amp; Electric Coil Lighter for Camping, Hiking, Outages",
+    "type": "candidate",
+    "score": 56.2,
+    "price": 29.9,
+    "bsr": 13902,
+    "image_url": "https://m.media-amazon.com/images/I/61NZ7XiFoFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRKX9JWH",
     "walmart_url": null
   },
   {
@@ -22110,17 +22121,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC3J7KGT",
-    "title": "RV Tank Rinser, Flush Adapter with Shut-Off Valve, 45-Degree Elbow",
-    "type": "candidate",
-    "score": 52.75,
-    "price": 29.99,
-    "bsr": 168235,
-    "image_url": "https://m.media-amazon.com/images/I/71dHGEjs6ML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC3J7KGT",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HM7T1DXG",
     "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover，White：35 ft | Waterproof, Oxford Cloth, RV Protection, 35 ft Size, Black",
     "type": "candidate",
@@ -22280,7 +22280,7 @@
     "type": "candidate",
     "score": 52.5,
     "price": 95.99,
-    "bsr": 139480,
+    "bsr": 164276,
     "image_url": "https://m.media-amazon.com/images/I/51Yblu4joGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPFR7YRM",
     "walmart_url": null
@@ -22954,6 +22954,28 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61JAa1ba-eL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMJ52324",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC3J7KGT",
+    "title": "RV Tank Rinser, Flush Adapter with Shut-Off Valve, 45-Degree Elbow",
+    "type": "candidate",
+    "score": 51.5,
+    "price": 29.99,
+    "bsr": 188512,
+    "image_url": "https://m.media-amazon.com/images/I/71dHGEjs6ML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC3J7KGT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFR6ZWD1",
+    "title": "Dual Hex Wrench Removal Tool for Water Heater Element and Anode Rod",
+    "type": "candidate",
+    "score": 51.5,
+    "price": 9.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/51foheSY5lL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFR6ZWD1",
     "walmart_url": null
   },
   {
@@ -26059,6 +26081,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG6XR2Q8",
+    "title": "Extra long 98 Inch RV Winterize Hose with Pressure Gauge",
+    "type": "candidate",
+    "score": 49.0,
+    "price": 35.99,
+    "bsr": 163854,
+    "image_url": "https://m.media-amazon.com/images/I/713TO5+ghEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG6XR2Q8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDNRJWGW",
     "title": "Glooglitter 3 ft RV Heated Sewer Hose Cover, Black | RV Sewer Hose Kit, -20°F RVs Heated Waste Discharge Hosepipe Sleeve, Win",
     "type": "candidate",
@@ -26122,17 +26155,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81qC6R6N1WL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHW7TLJD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG6XR2Q8",
-    "title": "Extra long 98 Inch RV Winterize Hose with Pressure Gauge",
-    "type": "candidate",
-    "score": 48.75,
-    "price": 35.99,
-    "bsr": 169884,
-    "image_url": "https://m.media-amazon.com/images/I/713TO5+ghEL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG6XR2Q8",
     "walmart_url": null
   },
   {
@@ -27203,17 +27225,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9XBC213",
-    "title": "RV Sewer Cap Wrench for RV Camper Motorhome, Black",
-    "type": "candidate",
-    "score": 48.25,
-    "price": 17.39,
-    "bsr": 148646,
-    "image_url": "https://m.media-amazon.com/images/I/61MuwV248-L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9XBC213",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HSJ3PLGZ",
     "title": "Bow Hitch Cover for 2 Inch Trailer Receivers, Coquette Bow Hitch Plug with Lock Plug, Screw Mounted Bow, Fits Trucks, SUVs and Cars (Hot Pink)",
     "type": "candidate",
@@ -27255,17 +27266,6 @@
     "bsr": 130117,
     "image_url": "https://m.media-amazon.com/images/I/7193D-i0CCL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMWV4PHK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHG5NDM6",
-    "title": "Gravity 20ft RV Premium RV Sewer Hose Kit - 90° Clear Elbow, Crush &amp; Crack Resistant, Matt&#x27;s RV Reviews",
-    "type": "candidate",
-    "score": 48.0,
-    "price": 89.99,
-    "bsr": 23657,
-    "image_url": "https://m.media-amazon.com/images/I/81Cv4oaIc2L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHG5NDM6",
     "walmart_url": null
   },
   {
@@ -27522,17 +27522,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HG5P2P1Q",
-    "title": "50 Amp Generator Cord 25 FT NEMA 14-50P to SS2-50R RV Extension Cord",
-    "type": "candidate",
-    "score": 48.0,
-    "price": 105.99,
-    "bsr": 39158,
-    "image_url": "https://m.media-amazon.com/images/I/71v3dR3IpKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG5P2P1Q",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H82S3FBZ",
     "title": "10A20281K1 Roof Vent Lid Lift Gear Operator Replacement for MaxxAir",
     "type": "candidate",
@@ -27574,6 +27563,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/51g+D61H+YL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGFQVJM5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9XBC213",
+    "title": "RV Sewer Cap Wrench for RV Camper Motorhome, Black",
+    "type": "candidate",
+    "score": 47.75,
+    "price": 17.39,
+    "bsr": 129101,
+    "image_url": "https://m.media-amazon.com/images/I/61MuwV248-L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9XBC213",
     "walmart_url": null
   },
   {
@@ -27926,6 +27926,17 @@
     "bsr": 299506,
     "image_url": "https://m.media-amazon.com/images/I/61vxwRtAgqL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKFY9QRZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFMCM4HL",
+    "title": "RV Wye Sewer Hose Fittings &amp; 4-in-1 Adapter -Built-In Gaskets for Odor | UV-resistant,Odor-Proof and Leak-Proof,90° Removable",
+    "type": "candidate",
+    "score": 47.75,
+    "price": 22.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61b2jfLekpL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFMCM4HL",
     "walmart_url": null
   },
   {
@@ -28490,6 +28501,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HF7ZBHW5",
+    "title": "232306 232282 Suburban RV Water Heater Thermostat Limit Switch Kit",
+    "type": "candidate",
+    "score": 47.25,
+    "price": 18.99,
+    "bsr": 145995,
+    "image_url": "https://m.media-amazon.com/images/I/71oot8AwvpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7ZBHW5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7WWRSH1",
     "title": "EyGde RV Plumbing Vent Cap Stainless Steel with Filter Screen, 2 Packs | Durable stainless steel RV roof vent cap for campers",
     "type": "candidate",
@@ -28784,6 +28806,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61iN8qDzCjL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4FNTK92",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHG5NDM6",
+    "title": "Prime RV Gravity 20ft RV Premium RV Sewer Hose Kit - 90° Clear Elbow, Crush &amp; Crack Resistant, Matt&#x27;s RV Reviews",
+    "type": "candidate",
+    "score": 46.75,
+    "price": 89.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Cv4oaIc2L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHG5NDM6",
     "walmart_url": null
   },
   {
@@ -29183,6 +29216,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H44WB8QT",
+    "title": "5 in 1 RV Water Heater Replacement Kit for Atwood, Includes 91365 Circuit Board, 93844 Solenoid Gas Valve, 91638 Burner Tube, 91447 ECO Thermostat &amp; Thermal Cut Off, 93868 Spark Igniter",
+    "type": "candidate",
+    "score": 46.75,
+    "price": 89.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/71K6KDBTnLL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H44WB8QT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9XSR655",
     "title": "Neptuiby Car Window Fan Solar Powered Car Vent Fan Dual-mode Blow/suction Ventilator Solar Fans for Vehicles Truck RV Backsea",
     "type": "candidate",
@@ -29477,17 +29521,6 @@
     "bsr": 48898,
     "image_url": "https://m.media-amazon.com/images/I/517STdMP5fL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7S2Y7K7",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFHVTH48",
-    "title": "4&quot; Extension Clear RV Sewer HoseAdapter - Odor-Proof &amp; Leak-Proof",
-    "type": "candidate",
-    "score": 46.5,
-    "price": 10.99,
-    "bsr": 110774,
-    "image_url": "https://m.media-amazon.com/images/I/71Lv48mUt6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFHVTH48",
     "walmart_url": null
   },
   {
@@ -30877,17 +30910,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHF78GPM",
-    "title": "21 Inch White Granite Composite Undermount Kitchen Sink",
-    "type": "candidate",
-    "score": 45.25,
-    "price": 269.0,
-    "bsr": 141791,
-    "image_url": "https://m.media-amazon.com/images/I/61N2MMGalGL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHF78GPM",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFCKWD9J",
     "title": "50FT Black 1 Inch Trim Insert Replacement for Trailer Camper RV",
     "type": "candidate",
@@ -31482,6 +31504,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9BCH9KT",
+    "title": "RV Sewer Hose Extension 5FT, Heavy Duty Leak-Proof Waste Kit",
+    "type": "candidate",
+    "score": 44.65,
+    "price": 26.9,
+    "bsr": 159019,
+    "image_url": "https://m.media-amazon.com/images/I/71-MMAyxwXL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9BCH9KT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDGNK98Q",
     "title": "17.5mm Backup Camera Lens Protector, 2 Pack, Anti-Fog Clear Cover",
     "type": "candidate",
@@ -32029,6 +32062,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61grrY2APDL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9L1K3CP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFHVTH48",
+    "title": "4&quot; Extension Clear RV Sewer HoseAdapter - Odor-Proof &amp; Leak-Proof",
+    "type": "candidate",
+    "score": 44.0,
+    "price": 10.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/71Lv48mUt6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFHVTH48",
     "walmart_url": null
   },
   {
@@ -32681,17 +32725,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFMCM4HL",
-    "title": "RV Wye Sewer Hose Fittings &amp; 4-in-1 Adapter -Built-In Gaskets for Odor",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 22.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/61b2jfLekpL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFMCM4HL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HG1KLMBW",
     "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
     "type": "candidate",
@@ -32766,17 +32799,6 @@
     "bsr": 112558,
     "image_url": "https://m.media-amazon.com/images/I/61imDIJtUBL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCPTLK3",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF7ZBHW5",
-    "title": "Lrichy 232306 232282 Suburban RV Water Heater Thermostat Limit Switch Kit | 12V &amp; 120V T-Stat Compatible with RV Water Heater",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 18.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71oot8AwvpL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7ZBHW5",
     "walmart_url": null
   },
   {
@@ -33946,6 +33968,28 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9XRXDSB",
+    "title": "T1003-6MN RV Sewer Valve Handle Replacement for Waste Water Tank",
+    "type": "candidate",
+    "score": 42.5,
+    "price": 9.99,
+    "bsr": null,
+    "image_url": "https://m.media-amazon.com/images/I/61zR4+0474L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9XRXDSB",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGZHMXJ9",
+    "title": "T1028 Rotating Rigid Pipe Adapter, RV Sewer Adapter 3&quot; Hub x Bayonet Hooks | Rotating Bayonet to Hub Adapter for Rigid Sewer",
+    "type": "candidate",
+    "score": 42.45,
+    "price": 14.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71186OkicmL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGZHMXJ9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFGNQ3JX",
     "title": "Gas Can Spout Replacement Kit, Gas Can Nozzle Replacement 6 Kits",
     "type": "candidate",
@@ -33976,6 +34020,17 @@
     "bsr": 490069,
     "image_url": "https://m.media-amazon.com/images/I/71qP2mPoFHL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNMWNS9Q",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHF78GPM",
+    "title": "21 Inch White Granite Composite Undermount Kitchen Sink",
+    "type": "candidate",
+    "score": 42.25,
+    "price": 269.0,
+    "bsr": 169061,
+    "image_url": "https://m.media-amazon.com/images/I/61N2MMGalGL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHF78GPM",
     "walmart_url": null
   },
   {
@@ -34152,6 +34207,17 @@
     "bsr": 33207,
     "image_url": "https://m.media-amazon.com/images/I/712zQQ44-OL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF52GPDX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJZS6GST",
+    "title": "RV Sewer Hose P-Trap Holder for 3-Inch Sewer Hoses, Detachable Drain Hose Support with Storage Bag, Compact RV Sewer Hose Acc",
+    "type": "candidate",
+    "score": 42.25,
+    "price": 39.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61tuSrN7B4L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJZS6GST",
     "walmart_url": null
   },
   {
@@ -34628,6 +34694,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HR5HMZ6J",
+    "title": "Hand Crank Generator Usb Emergency Charger for Mobile Phones，Black",
+    "type": "candidate",
+    "score": 41.75,
+    "price": 14.99,
+    "bsr": 16181,
+    "image_url": "https://m.media-amazon.com/images/I/61fKsHv1boL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HR5HMZ6J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7JDQB4Y",
     "title": "UNXMRFF BA15D 1142 LED Bulb RV Interior Ceiling Dome Light White, DC/AC 12-24V Bayonet Double Contact Base S8 90 1004 LED Bul",
     "type": "candidate",
@@ -34936,6 +35013,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQHV6T4J",
+    "title": "Hand Crank Charger for Cell Phone,Mobile Phone Usb Hand Crank Charger,Blue",
+    "type": "candidate",
+    "score": 41.25,
+    "price": 5.73,
+    "bsr": 15806,
+    "image_url": "https://m.media-amazon.com/images/I/71NS04ZAN9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQHV6T4J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMCM82T5",
     "title": "LULLYY *12 VOLT RV LED DREAM LIGHTING LED WHITE 4 1/2&quot; ROUND",
     "type": "candidate",
@@ -35120,17 +35208,6 @@
     "bsr": 31639,
     "image_url": "https://m.media-amazon.com/images/I/81YZMCPNuGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLKGHTWY",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HR5HMZ6J",
-    "title": "Hand Crank Generator Usb Emergency Charger for Mobile Phones，Black",
-    "type": "candidate",
-    "score": 41.0,
-    "price": 14.99,
-    "bsr": 15036,
-    "image_url": "https://m.media-amazon.com/images/I/61fKsHv1boL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HR5HMZ6J",
     "walmart_url": null
   },
   {
@@ -36124,17 +36201,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQHV6T4J",
-    "title": "Hand Crank Charger for Cell Phone,Mobile Phone Usb Hand Crank Charger,Blue",
-    "type": "candidate",
-    "score": 39.75,
-    "price": 5.55,
-    "bsr": 16925,
-    "image_url": "https://m.media-amazon.com/images/I/71NS04ZAN9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQHV6T4J",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBVLPKCW",
     "title": "RV Waste Valve Handle T1003-6MN Replacement for Camco RV Sewer Valve Handle",
     "type": "candidate",
@@ -36374,17 +36440,6 @@
     "bsr": 53829,
     "image_url": "https://m.media-amazon.com/images/I/51gKf8nm1xL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8NSN5HH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H44WB8QT",
-    "title": "5 in 1 RV Water Heater Replacement Kit for Atwood, Includes 91365 Circuit Board, 93844 Solenoid Gas Valve, 91638 Burner Tube, 91447 ECO Thermostat &amp; Thermal Cut Off, 93868 Spark Igniter",
-    "type": "candidate",
-    "score": 39.25,
-    "price": 89.99,
-    "bsr": 170368,
-    "image_url": "https://m.media-amazon.com/images/I/71K6KDBTnLL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H44WB8QT",
     "walmart_url": null
   },
   {
@@ -36828,6 +36883,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG5P2P1Q",
+    "title": "50 Amp Generator Cord 25 FT NEMA 14-50P to SS2-50R RV Extension Cord",
+    "type": "candidate",
+    "score": 38.5,
+    "price": 105.99,
+    "bsr": 24925,
+    "image_url": "https://m.media-amazon.com/images/I/71v3dR3IpKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG5P2P1Q",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HC3KFMBB",
     "title": "EZIRVLIFE Heated Outdoor Faucet Cover, Electric Spigot Cover for Winter | Layered insulation to help retain heat, wrap-around",
     "type": "candidate",
@@ -37199,17 +37265,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81vccR40KIL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ26PQ47",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJZS6GST",
-    "title": "RV Sewer Hose P-Trap Holder for 3-Inch Sewer Hoses, Detachable Drain Hose Support with Storage Bag, Compact RV Sewer Hose Accessory for Gray Water Drainage, Campers and Travel Trailers",
-    "type": "candidate",
-    "score": 38.25,
-    "price": 39.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/61tuSrN7B4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJZS6GST",
     "walmart_url": null
   },
   {
@@ -38071,17 +38126,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9XRXDSB",
-    "title": "T1003-6MN RV Sewer Valve Handle Replacement for Waste Water Tank",
-    "type": "candidate",
-    "score": 36.5,
-    "price": 9.99,
-    "bsr": 167433,
-    "image_url": "https://m.media-amazon.com/images/I/61zR4+0474L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9XRXDSB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8ZBBP1D",
     "title": "2.5&quot; Black USA Flag Stainless Steel Hitch Cover",
     "type": "candidate",
@@ -38464,17 +38508,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71SX88ulUzL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFHMZTF1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGZHMXJ9",
-    "title": "T1028 Rotating Rigid Pipe Adapter, RV Sewer Adapter 3&quot; Hub x Bayonet Hooks",
-    "type": "candidate",
-    "score": 35.7,
-    "price": 14.99,
-    "bsr": 112764,
-    "image_url": "https://m.media-amazon.com/images/I/71186OkicmL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGZHMXJ9",
     "walmart_url": null
   },
   {
@@ -39344,6 +39377,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71k6BcCc4AL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLKGYY3Z",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKWF55WH",
+    "title": "1.25&quot; Fresh Water Tank Hose Connection Kit  for RV Camper Travel Trailer",
+    "type": "candidate",
+    "score": 34.0,
+    "price": 37.99,
+    "bsr": 152037,
+    "image_url": "https://m.media-amazon.com/images/I/813r2ZdvfvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKWF55WH",
     "walmart_url": null
   },
   {
@@ -40315,6 +40359,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDBD4SXD",
+    "title": "1-1/4&#x27;&#x27; RV Fresh Water Tank Fill Hose 5 Feet with Two Clamps | RV Fresh Water Tank Fill Hose for Camper, Trailer, Marine, Boa",
+    "type": "candidate",
+    "score": 32.5,
+    "price": 19.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71dr7jFnBjL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDBD4SXD",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4XBLF1V",
     "title": "NOVOPARTS 418203 RV Awning Drive Head Gear Pack Fits 373566 &amp; 266149 | Replacement Gear Pack 418203 for RV Awning Drive Head",
     "type": "candidate",
@@ -40711,17 +40766,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDBD4SXD",
-    "title": "1-1/4&#x27;&#x27; RV Fresh Water Tank Fill Hose 5 Feet with Two Clamps | RV Fresh Water Tank Fill Hose for Camper, Trailer, Marine, Boa",
-    "type": "candidate",
-    "score": 31.75,
-    "price": 19.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71dr7jFnBjL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDBD4SXD",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H3TCTF81",
     "title": "AC/DC Car Refrigerator Power Cord Kit Compatible with Alpicool, Bodega, Euhomy, BougeRV, ARB, ICECO, Setpower &amp; JoyTutus, 12V",
     "type": "candidate",
@@ -40895,17 +40939,6 @@
     "bsr": 187934,
     "image_url": "https://m.media-amazon.com/images/I/712ifLlIPuL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHJLMN71",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKWF55WH",
-    "title": "1.25&quot; Fresh Water Tank Hose Connection Kit  for RV Camper Travel Trailer",
-    "type": "candidate",
-    "score": 31.5,
-    "price": 37.99,
-    "bsr": 195661,
-    "image_url": "https://m.media-amazon.com/images/I/813r2ZdvfvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKWF55WH",
     "walmart_url": null
   },
   {
@@ -41101,7 +41134,7 @@
     "type": "candidate",
     "score": 31.2,
     "price": 7.99,
-    "bsr": 124243,
+    "bsr": 158691,
     "image_url": "https://m.media-amazon.com/images/I/41w5F-8CQjL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJQYW6X8",
     "walmart_url": null
@@ -42149,28 +42182,6 @@
     "bsr": 58778,
     "image_url": "https://m.media-amazon.com/images/I/71yx2pDtS8L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJKSNTW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDSWLVK3",
-    "title": "1.25&quot; Fill Hose for RV Concession Fresh Water Tank - With Two Clamps 5 FT",
-    "type": "candidate",
-    "score": 29.25,
-    "price": 19.99,
-    "bsr": 162108,
-    "image_url": "https://m.media-amazon.com/images/I/71spp1mQu4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSWLVK3",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFHQZDDG",
-    "title": "DF-SA155-BQ Chrome RV Shower Hose Guide Ring",
-    "type": "candidate",
-    "score": 29.0,
-    "price": 6.89,
-    "bsr": 132668,
-    "image_url": "https://m.media-amazon.com/images/I/61z1R1Bty8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFHQZDDG",
     "walmart_url": null
   },
   {
@@ -43384,6 +43395,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDSWLVK3",
+    "title": "1.25&quot; Fill Hose for RV Concession Fresh Water Tank - With Two Clamps 5 FT | RV Water Tank Fill Hose fit for Marine, Boats, Ca",
+    "type": "candidate",
+    "score": 25.25,
+    "price": 19.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71spp1mQu4L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSWLVK3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H58Z7838",
     "title": "Trailer Hitch Tube Cover Plug 2Inch Rubber Receiver Tube Hitch Car Exterior Accessories (Hitch Middle)",
     "type": "candidate",
@@ -43524,6 +43546,17 @@
     "bsr": 391693,
     "image_url": "https://m.media-amazon.com/images/I/61+RumUk0XL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCC647JQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFHQZDDG",
+    "title": "DF-SA155-BQ Chrome RV Shower Hose Guide Ring",
+    "type": "candidate",
+    "score": 24.75,
+    "price": 6.89,
+    "bsr": 171759,
+    "image_url": "https://m.media-amazon.com/images/I/61z1R1Bty8L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFHQZDDG",
     "walmart_url": null
   },
   {
