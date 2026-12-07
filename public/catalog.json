@@ -599,7 +599,7 @@
     "type": "winner",
     "score": 89.2,
     "price": 99.9,
-    "bsr": null,
+    "bsr": 352737,
     "image_url": "https://m.media-amazon.com/images/I/71vIUL18JKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHWZ2CKC",
     "walmart_url": null
@@ -6039,6 +6039,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8BX7X5L",
+    "title": "RV Magnetic Fireplace Fan, 12V DC Camper Stove Fan with Timer",
+    "type": "should_test",
+    "score": 72.4,
+    "price": 103.99,
+    "bsr": 327449,
+    "image_url": "https://m.media-amazon.com/images/I/71WYcSwpVcL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8BX7X5L",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HNTF86D5",
     "title": "Collapsible Camp Kitchen Box with Tabletop, 64 Qt Chuck Box Camping Storage",
     "type": "should_test",
@@ -7051,6 +7062,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8XZYCK4",
+    "title": "Clip‑on/Hang/Stand Car Fan with LED Display,USB Quiet Vehicle Fan",
+    "type": "should_test",
+    "score": 69.1,
+    "price": 22.99,
+    "bsr": 271343,
+    "image_url": "https://m.media-amazon.com/images/I/71qwCiouCGL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8XZYCK4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHZ3CTWX",
     "title": "8 Pack Waterproof Backup Camera Rain Shield Rear View Camera Rain Shield",
     "type": "should_test",
@@ -7169,17 +7191,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71L6vtUwoBL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8D38RTD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8BX7X5L",
-    "title": "RV Magnetic Fireplace Fan, 12V DC Camper Stove Fan with Timer",
-    "type": "should_test",
-    "score": 68.9,
-    "price": 103.99,
-    "bsr": 133252,
-    "image_url": "https://m.media-amazon.com/images/I/71WYcSwpVcL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8BX7X5L",
     "walmart_url": null
   },
   {
@@ -10087,6 +10098,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDNXGCL3",
+    "title": "Window Vent Duct Adapter Compatible with EcoFlow Wave 2 Wave 3",
+    "type": "should_test",
+    "score": 63.75,
+    "price": 54.99,
+    "bsr": 339251,
+    "image_url": "https://m.media-amazon.com/images/I/61AKRx-k5pL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDNXGCL3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HB4NGJ54",
     "title": "Hitch Step 2 Inch Receiver 4-Position Adjustable Height, Adjustable Heavy Duty 2 Step Folded Dog Stairs Bumper Step for Pickup Truck, RV, Trailer, SUV",
     "type": "should_test",
@@ -12889,17 +12911,6 @@
     "bsr": 463366,
     "image_url": "https://m.media-amazon.com/images/I/71RzG01kyNS.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HH95F7SJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDNXGCL3",
-    "title": "Window Vent Duct Adapter Compatible with EcoFlow Wave 2 Wave 3",
-    "type": "should_test",
-    "score": 60.4,
-    "price": 54.99,
-    "bsr": 274401,
-    "image_url": "https://m.media-amazon.com/images/I/61AKRx-k5pL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDNXGCL3",
     "walmart_url": null
   },
   {
@@ -18150,17 +18161,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8XZYCK4",
-    "title": "Clip‑on/Hang/Stand Car Fan with LED Display,USB Quiet Vehicle Fan",
-    "type": "candidate",
-    "score": 60.8,
-    "price": 19.99,
-    "bsr": 394966,
-    "image_url": "https://m.media-amazon.com/images/I/71qwCiouCGL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8XZYCK4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHRTWPXN",
     "title": "RV Fiberglass Gloss Oil Shine Restorer, 100ML RV Oxidation Remover (1)",
     "type": "candidate",
@@ -22429,17 +22429,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H7WG7K3C",
-    "title": "RV Plumbing Vent Cap Stainless Steel with Filter Screen",
-    "type": "candidate",
-    "score": 52.5,
-    "price": 14.99,
-    "bsr": 103871,
-    "image_url": "https://m.media-amazon.com/images/I/71B09ttKRjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H7WG7K3C",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H94GD57D",
     "title": "2 Pack Collapsible Wash Basin Foldable Dish Tub Sink Basins",
     "type": "candidate",
@@ -23867,17 +23856,6 @@
     "bsr": 61193,
     "image_url": "https://m.media-amazon.com/images/I/71mvBibnrSL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HR9TLXCF",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8F5ZV3Y",
-    "title": "Magnetic RV Floor Vent Cover 2 Pack, RV Vent Register 2&quot;x10&quot; Aluminum Removable Camper Trailer Floor Vent with Magnetic Pull Handle, Double Layer Pet Friendly, Smooth Rounded Edge for Motorhome",
-    "type": "candidate",
-    "score": 51.0,
-    "price": 28.99,
-    "bsr": 261036,
-    "image_url": "https://m.media-amazon.com/images/I/710CE0T5KTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8F5ZV3Y",
     "walmart_url": null
   },
   {
@@ -26342,6 +26320,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61pTkg1HFyL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H36GT6T6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H7WG7K3C",
+    "title": "RV Plumbing Vent Cap Stainless Steel with Filter Screen",
+    "type": "candidate",
+    "score": 48.75,
+    "price": 14.99,
+    "bsr": 324518,
+    "image_url": "https://m.media-amazon.com/images/I/71B09ttKRjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H7WG7K3C",
     "walmart_url": null
   },
   {
@@ -29458,6 +29447,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8F5ZV3Y",
+    "title": "Magnetic RV Floor Vent Cover 2 Pack, RV Vent Register 2&quot;x10&quot; Aluminum Removable Camper Trailer Floor Vent with Magnetic Pull Handle, Double Layer Pet Friendly, Smooth Rounded Edge for Motorhome",
+    "type": "candidate",
+    "score": 46.65,
+    "price": 28.99,
+    "bsr": 284469,
+    "image_url": "https://m.media-amazon.com/images/I/710CE0T5KTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8F5ZV3Y",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9NP3TVR",
     "title": "Truck Balls Nuts Decorative Ornaments Trailer Hitch Ball Cover (Beige)",
     "type": "candidate",
@@ -30126,6 +30126,17 @@
     "bsr": 1101812,
     "image_url": "https://m.media-amazon.com/images/I/71VFmRxMiFL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HB4BXHC5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQ48G3HF",
+    "title": "Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home, 2 Pack",
+    "type": "candidate",
+    "score": 46.25,
+    "price": 48.99,
+    "bsr": 274265,
+    "image_url": "https://m.media-amazon.com/images/I/61nv6krYqYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
     "walmart_url": null
   },
   {
@@ -31449,6 +31460,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMVVWLVG",
+    "title": "6&quot; RV Vent Fan Blade Replacement, White Blades",
+    "type": "candidate",
+    "score": 45.0,
+    "price": 7.79,
+    "bsr": 166367,
+    "image_url": "https://m.media-amazon.com/images/I/516LgKEC+9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVVWLVG",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H85HDGKX",
     "title": "Fuel Jug Holder: Mineye Gas Can Holder for Trailer- Fits 5 Gallon Fuel Containers- Storage Organizer Enclosed Race Trailer Garage Shop",
     "type": "candidate",
@@ -32197,28 +32219,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRFVP79L",
-    "title": "Boat Engine Compartment Heater 400W, Bilge Heater for Boats",
-    "type": "candidate",
-    "score": 44.25,
-    "price": 129.99,
-    "bsr": 403497,
-    "image_url": "https://m.media-amazon.com/images/I/710bZ05QtML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRFVP79L",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHQFWYCJ",
-    "title": "Boat Engine Compartment Heater, Bilge Heater for Boats, Black",
-    "type": "candidate",
-    "score": 44.25,
-    "price": 125.99,
-    "bsr": 399462,
-    "image_url": "https://m.media-amazon.com/images/I/71EQqaELDmL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHQFWYCJ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H9Y4C16F",
     "title": "RV Outlet Box 50 Amp 125V/250V with NEMA 14-50R Receptacle",
     "type": "candidate",
@@ -32648,6 +32648,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRFVP79L",
+    "title": "Boat Engine Compartment Heater 400W, Bilge Heater for Boats",
+    "type": "candidate",
+    "score": 43.75,
+    "price": 129.99,
+    "bsr": 323834,
+    "image_url": "https://m.media-amazon.com/images/I/710bZ05QtML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRFVP79L",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBBT1CMZ",
     "title": "WUMZIJ 301702 RV Entry Step Control Module and 300-1406 Motor Kit | Fit for Stromberg Carlson Lippert Kwikee Frigette Entry S",
     "type": "candidate",
@@ -32876,6 +32887,17 @@
     "bsr": 46597,
     "image_url": "https://m.media-amazon.com/images/I/51QVw0oD5LL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQZXRQHQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHQFWYCJ",
+    "title": "Boat Engine Compartment Heater, Bilge Heater for Boats, Black",
+    "type": "candidate",
+    "score": 43.65,
+    "price": 125.99,
+    "bsr": 282411,
+    "image_url": "https://m.media-amazon.com/images/I/71EQqaELDmL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHQFWYCJ",
     "walmart_url": null
   },
   {
@@ -38082,17 +38104,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQ48G3HF",
-    "title": "Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home, 2 Pack",
-    "type": "candidate",
-    "score": 37.0,
-    "price": 31.99,
-    "bsr": 287619,
-    "image_url": "https://m.media-amazon.com/images/I/61nv6krYqYL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKNZLZ9S",
     "title": "15&quot; Propane Regulator Copper Pigtail Tubing Hose POL x POL 7/8&quot; HEX",
     "type": "candidate",
@@ -39655,17 +39666,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ1QKKP5",
-    "title": "12V Flame Sensor Fit for Aqua-HOT Hydro-HOT Webasto Burner Heater Heads",
-    "type": "candidate",
-    "score": 33.75,
-    "price": 41.99,
-    "bsr": 344874,
-    "image_url": "https://m.media-amazon.com/images/I/51dejhXLXzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ1QKKP5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBQGQKZP",
     "title": "RV Baggage Cargo Access Locking Door 40 x 16 Light Gray",
     "type": "candidate",
@@ -40202,6 +40202,17 @@
     "bsr": 290243,
     "image_url": "https://m.media-amazon.com/images/I/71mz9yJhZML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKM13X42",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ1QKKP5",
+    "title": "12V Flame Sensor Fit for Aqua-HOT Hydro-HOT Webasto Burner Heater Heads",
+    "type": "candidate",
+    "score": 33.0,
+    "price": 41.99,
+    "bsr": 341965,
+    "image_url": "https://m.media-amazon.com/images/I/51dejhXLXzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ1QKKP5",
     "walmart_url": null
   },
   {
