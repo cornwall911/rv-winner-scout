@@ -1540,6 +1540,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJG8KBLN",
+    "title": "83 x 71 Inch Plastic Mattress Underlay",
+    "type": "winner",
+    "score": 83.45,
+    "price": 40.84,
+    "bsr": 141033,
+    "image_url": "https://m.media-amazon.com/images/I/71R+snN0b-L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJG8KBLN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H69MDVYL",
     "title": "SIMOE 6,500 BTU Over-the-Sill RV Window Air Conditioner | Smart Split Window AC Unit with WiFi App &amp; Voice Control, Quiet 50d",
     "type": "winner",
@@ -3861,6 +3872,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBB5FYFR",
+    "title": "65&quot; 3-in-1 Corduroy RV Sleeper Sofa with Swivel Table",
+    "type": "should_test",
+    "score": 78.2,
+    "price": 359.98,
+    "bsr": 125899,
+    "image_url": "https://m.media-amazon.com/images/I/91OYPKzI5NL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBB5FYFR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H11L2M7H",
     "title": "RV AC Airflow Diverter for Furrion AC,Dual Output RV Airflow System Upgrade | Peel-and-Stick RV AC Vent Deflector for Camper/",
     "type": "should_test",
@@ -4422,17 +4444,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBB5FYFR",
-    "title": "65&quot; 3-in-1 Corduroy RV Sleeper Sofa with Swivel Table",
-    "type": "should_test",
-    "score": 77.0,
-    "price": 359.98,
-    "bsr": 130130,
-    "image_url": "https://m.media-amazon.com/images/I/91OYPKzI5NL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBB5FYFR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ2LFS8N",
     "title": "13700 BTU Under Dash Air Conditioner Kit,12 Volt Electric AC Unit with 4 Vents &amp; Scroll Compressor for Car RV Van Truck Tractor ATV, Universal Split System with Evaporator Condenser",
     "type": "should_test",
@@ -4463,17 +4474,6 @@
     "bsr": 18127,
     "image_url": "https://m.media-amazon.com/images/I/81i7RotEI6L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6P54VR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8XKTSBP",
-    "title": "RV Shower Head with Hose, 8-Setting Handheld Shower Head with Power Wash | Top Power Wash Jet, 58-Inch Stainless Steel Hose a",
-    "type": "should_test",
-    "score": 76.85,
-    "price": 23.98,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81GfFTm4e5L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8XKTSBP",
     "walmart_url": null
   },
   {
@@ -6490,14 +6490,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJG8KBLN",
-    "title": "83 x 71 Inch Plastic Mattress Underlay",
+    "asin": "B0H1GCCH84",
+    "title": "Plastic Ventilated Mattress Underlay Pad for RV, Camper &amp; Boat",
     "type": "should_test",
     "score": 70.75,
-    "price": 40.84,
-    "bsr": 119667,
-    "image_url": "https://m.media-amazon.com/images/I/71R+snN0b-L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJG8KBLN",
+    "price": 35.14,
+    "bsr": 70154,
+    "image_url": "https://m.media-amazon.com/images/I/81mwneSioeL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H1GCCH84",
     "walmart_url": null
   },
   {
@@ -6531,17 +6531,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+H9Qj9UeL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6BF292Q",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H1GCCH84",
-    "title": "Plastic Ventilated Mattress Underlay Pad for RV, Camper &amp; Boat",
-    "type": "should_test",
-    "score": 70.55,
-    "price": 36.99,
-    "bsr": 53152,
-    "image_url": "https://m.media-amazon.com/images/I/81mwneSioeL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H1GCCH84",
     "walmart_url": null
   },
   {
@@ -7301,6 +7290,17 @@
     "bsr": 299789,
     "image_url": "https://m.media-amazon.com/images/I/61bBy-QD+FL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ86MHML",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8XKTSBP",
+    "title": "RV Shower Head with Hose, 8-Setting Handheld Shower Head with Power Wash",
+    "type": "should_test",
+    "score": 68.5,
+    "price": 23.98,
+    "bsr": 76287,
+    "image_url": "https://m.media-amazon.com/images/I/81GfFTm4e5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8XKTSBP",
     "walmart_url": null
   },
   {
@@ -16280,6 +16280,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHD29W7R",
+    "title": "2-in-1\nRV\nUniversal\nDetector,\nWhite",
+    "type": "should_test",
+    "score": 55.0,
+    "price": 52.99,
+    "bsr": 20052,
+    "image_url": "https://m.media-amazon.com/images/I/61cKigzCHWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHD29W7R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7R169T6",
     "title": "RV Toilet Water Valve Kit for Dometic 300/301/310/311/320/321",
     "type": "should_test",
@@ -16475,17 +16486,6 @@
     "bsr": 50272,
     "image_url": "https://m.media-amazon.com/images/I/813cRF+AuSL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ4LZ96Z",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHD29W7R",
-    "title": "2-in-1\nRV\nUniversal\nDetector,\nWhite",
-    "type": "should_test",
-    "score": 54.5,
-    "price": 52.99,
-    "bsr": 20664,
-    "image_url": "https://m.media-amazon.com/images/I/61cKigzCHWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHD29W7R",
     "walmart_url": null
   },
   {
@@ -21032,6 +21032,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFM8BTYR",
+    "title": "12V LED Interior Light Bar, 120 LEDs Van Light Bar 12V Led Light",
+    "type": "candidate",
+    "score": 54.5,
+    "price": 21.99,
+    "bsr": 125707,
+    "image_url": "https://m.media-amazon.com/images/I/81CF1iCDADL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFM8BTYR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HQ32Q8DP",
     "title": "2026 Upgraded Heavy Duty RV Roof Cover,3000PA Waterproof Camper Top Cover with 16 Adjustable Buckles &amp; 16 Reflective Reinforc",
     "type": "candidate",
@@ -21945,17 +21956,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9YTXKCR",
-    "title": "RV Door Holder 5 Pack, Camper Baggage Door Catch for Trailer, White",
-    "type": "candidate",
-    "score": 53.25,
-    "price": 9.99,
-    "bsr": 55500,
-    "image_url": "https://m.media-amazon.com/images/I/61r8vE-HpiL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9YTXKCR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH7DKY9Q",
     "title": "30 Amp RV Extension Cord 35 FT TT-30P to TT-30R Heavy Duty Outdoor ETL",
     "type": "candidate",
@@ -22481,6 +22481,17 @@
     "bsr": 43297,
     "image_url": "https://m.media-amazon.com/images/I/51UwTqonuHL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HH7JV2QT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HP9MK4TR",
+    "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable",
+    "type": "candidate",
+    "score": 52.35,
+    "price": 15.99,
+    "bsr": 57967,
+    "image_url": "https://m.media-amazon.com/images/I/51ZOps8bgcL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP9MK4TR",
     "walmart_url": null
   },
   {
@@ -23075,17 +23086,6 @@
     "bsr": 484451,
     "image_url": "https://m.media-amazon.com/images/I/61XZHFi6Q4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCNLYLZL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBRFCPJD",
-    "title": "PowerMax PMTP Plastic RV Toilet, 18-Inch Seat Height, Pedal Flush, White",
-    "type": "candidate",
-    "score": 51.75,
-    "price": 134.99,
-    "bsr": 153253,
-    "image_url": "https://m.media-amazon.com/images/I/51P18C1PmqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBRFCPJD",
     "walmart_url": null
   },
   {
@@ -23870,6 +23870,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFHRFKZL",
+    "title": "18 Pcs RV Spare Keys, Toolbox &amp; Compartment, Privacy Door Emergency Kit",
+    "type": "candidate",
+    "score": 51.0,
+    "price": 13.99,
+    "bsr": 120652,
+    "image_url": "https://m.media-amazon.com/images/I/71TNeIJK8jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFHRFKZL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H82CWR1Z",
     "title": "RV TV Antenna with Built-in Signal Amplifier, 360° Omni Directional Roof Mount Antenna for Camper, Motorhome &amp; Travel Trailer",
     "type": "candidate",
@@ -24508,6 +24519,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9YTXKCR",
+    "title": "RV Door Holder 5 Pack, Camper Baggage Door Catch for Trailer, White",
+    "type": "candidate",
+    "score": 50.25,
+    "price": 9.99,
+    "bsr": 60699,
+    "image_url": "https://m.media-amazon.com/images/I/61r8vE-HpiL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9YTXKCR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHDQZ8Y8",
     "title": "Heavy Duty RV Roof Cover, Waterproof &amp; UV Resistant, Fits 24ft to 26ft RVs | 420D Oxford Cloth RV Roof Cover for 5th Wheel, C",
     "type": "candidate",
@@ -24824,6 +24846,17 @@
     "bsr": 50992,
     "image_url": "https://m.media-amazon.com/images/I/61mF9H4pZAL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7S31GLX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBRFCPJD",
+    "title": "PowerMax PMTP Plastic RV Toilet, 18-Inch Seat Height, Pedal Flush, White",
+    "type": "candidate",
+    "score": 50.0,
+    "price": 134.99,
+    "bsr": 129953,
+    "image_url": "https://m.media-amazon.com/images/I/51P18C1PmqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBRFCPJD",
     "walmart_url": null
   },
   {
@@ -27093,17 +27126,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFHRFKZL",
-    "title": "18 Pcs RV Spare Keys, Toolbox &amp; Compartment, Privacy Door Emergency Kit",
-    "type": "candidate",
-    "score": 48.25,
-    "price": 13.99,
-    "bsr": 128549,
-    "image_url": "https://m.media-amazon.com/images/I/71TNeIJK8jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFHRFKZL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC6KR24X",
     "title": "2 in 1 RV Gravity Water Fill Inlet Funnel,Hands-Free Water Tank Fill Funnel | Screw-On,Hands-Free Design,4.1 in Wide Mouth,Ad",
     "type": "candidate",
@@ -27750,6 +27772,17 @@
     "bsr": 4861535,
     "image_url": "https://m.media-amazon.com/images/I/51wuC9KTSnL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKGP31J4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPBD58X6",
+    "title": "Mattress for Subaru Outback/Ascent, Camping Bed, No Inflation &amp; Easy Setup",
+    "type": "candidate",
+    "score": 48.0,
+    "price": 129.0,
+    "bsr": 123393,
+    "image_url": "https://m.media-amazon.com/images/I/71De1p1TooL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPBD58X6",
     "walmart_url": null
   },
   {
@@ -28721,17 +28754,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8CH3MH9",
-    "title": "RV Toilet Parts Compatible with Thetford Aqua-Magic, 42048 and 42049",
-    "type": "candidate",
-    "score": 47.25,
-    "price": 27.59,
-    "bsr": 42929,
-    "image_url": "https://m.media-amazon.com/images/I/71nGtca9nuL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8CH3MH9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF7ZBHW5",
     "title": "232306 232282 Suburban RV Water Heater Thermostat Limit Switch Kit",
     "type": "candidate",
@@ -28740,6 +28762,17 @@
     "bsr": 145995,
     "image_url": "https://m.media-amazon.com/images/I/71oot8AwvpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF7ZBHW5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFS1ZX85",
+    "title": "RV Electric Tongue Jack Cover, 600D, Black Reflective Strip",
+    "type": "candidate",
+    "score": 47.25,
+    "price": 9.99,
+    "bsr": 71219,
+    "image_url": "https://m.media-amazon.com/images/I/71NwRi4cfRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFS1ZX85",
     "walmart_url": null
   },
   {
@@ -29037,17 +29070,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Cv4oaIc2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHG5NDM6",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFS1ZX85",
-    "title": "RV Electric Tongue Jack Cover, 600D, Black Reflective Strip",
-    "type": "candidate",
-    "score": 46.75,
-    "price": 9.99,
-    "bsr": 134539,
-    "image_url": "https://m.media-amazon.com/images/I/71NwRi4cfRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFS1ZX85",
     "walmart_url": null
   },
   {
@@ -30085,17 +30107,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HP1FDCP1",
-    "title": "Nilight 3Pcs Truck Bed Light Strip, 60 Inch COB LED Light Kit with Waterproof On/Off Switch Blade Fuse 2-Way Splitter Extension Cable for Cargo, Pickup Truck, SUV, RV",
-    "type": "candidate",
-    "score": 46.25,
-    "price": 33.29,
-    "bsr": 2266,
-    "image_url": "https://m.media-amazon.com/images/I/71HLihd04iL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP1FDCP1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN1D6Y5T",
     "title": "RV Roof Cover for Thor Hurricane 29M 2018-2019, 420D Oxford Fabric Motorhome Top Tarp for Class A RV, Outdoor Roof Canopy with Tie Down Cords for Parked Motorhomes",
     "type": "candidate",
@@ -30470,6 +30481,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HP1FDCP1",
+    "title": "Nilight 3Pcs Truck Bed Light Strip, 60 Inch COB LED Light Kit with Waterproof On/Off Switch Blade Fuse 2-Way Splitter Extension Cable for Cargo, Pickup Truck, SUV, RV",
+    "type": "candidate",
+    "score": 45.75,
+    "price": 33.29,
+    "bsr": 2450,
+    "image_url": "https://m.media-amazon.com/images/I/71HLihd04iL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP1FDCP1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HD7FHWBR",
     "title": "Gas Tank Carrying Handle Safe Easy",
     "type": "candidate",
@@ -30478,17 +30500,6 @@
     "bsr": 413165,
     "image_url": "https://m.media-amazon.com/images/I/51QfcgUuyfL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HD7FHWBR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFM8BTYR",
-    "title": "12V LED Interior Light Bar, 120 LEDs Van Light Bar 12V Led Light",
-    "type": "candidate",
-    "score": 45.75,
-    "price": 21.99,
-    "bsr": 138511,
-    "image_url": "https://m.media-amazon.com/images/I/81CF1iCDADL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFM8BTYR",
     "walmart_url": null
   },
   {
@@ -32230,6 +32241,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HS3DNPPW",
+    "title": "5 Gallon Bucket Toilet Seat with Lid, Portable Emergency Bucket Toilet,1",
+    "type": "candidate",
+    "score": 44.25,
+    "price": 28.69,
+    "bsr": 56452,
+    "image_url": "https://m.media-amazon.com/images/I/615llP0HTHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS3DNPPW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H883YM5S",
     "title": "Saralluna RV Cable Hatch Cover PE UV-Resistant Heavy-Duty 3 Screws",
     "type": "candidate",
@@ -32546,17 +32568,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71mOPOqATQL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHYPQ6V1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HS3DNPPW",
-    "title": "5 Gallon Bucket Toilet Seat with Lid, Portable Emergency Bucket Toilet,1",
-    "type": "candidate",
-    "score": 44.0,
-    "price": 22.95,
-    "bsr": 40770,
-    "image_url": "https://m.media-amazon.com/images/I/615llP0HTHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS3DNPPW",
     "walmart_url": null
   },
   {
@@ -33220,6 +33231,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8CH3MH9",
+    "title": "RV Toilet Parts Compatible with Thetford Aqua-Magic, 42048 and 42049",
+    "type": "candidate",
+    "score": 43.25,
+    "price": 29.99,
+    "bsr": 69865,
+    "image_url": "https://m.media-amazon.com/images/I/71nGtca9nuL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8CH3MH9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8YL29XT",
     "title": "*30&quot; X 16&quot; Hatch Baggage Cargo COMPART Storage Door RV White/Black",
     "type": "candidate",
@@ -33880,17 +33902,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJVRPWWS",
-    "title": "Foldable Wash Basin, Small Portable Sink Tub with Hook for Travel",
-    "type": "candidate",
-    "score": 42.5,
-    "price": 9.99,
-    "bsr": 144291,
-    "image_url": "https://m.media-amazon.com/images/I/51oJU+8SVfL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJVRPWWS",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJCN5RRP",
     "title": "2 Pcs K2035-81 RV Roof Vent Screen Compatible with Dometic 6600/8000 | Compatible with Fan-Tastic &amp; Pop-N-Lock Vent Screen Ri",
     "type": "candidate",
@@ -34207,6 +34218,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71186OkicmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGZHMXJ9",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJVRPWWS",
+    "title": "Foldable Wash Basin, Small Portable Sink Tub with Hook for Travel",
+    "type": "candidate",
+    "score": 42.4,
+    "price": 9.99,
+    "bsr": 120901,
+    "image_url": "https://m.media-amazon.com/images/I/51oJU+8SVfL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJVRPWWS",
     "walmart_url": null
   },
   {
@@ -35978,17 +36000,6 @@
     "bsr": 66625,
     "image_url": "https://m.media-amazon.com/images/I/71rxqOnLFRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLN6BY37",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HP9MK4TR",
-    "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable",
-    "type": "candidate",
-    "score": 40.0,
-    "price": 15.99,
-    "bsr": 67385,
-    "image_url": "https://m.media-amazon.com/images/I/51ZOps8bgcL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP9MK4TR",
     "walmart_url": null
   },
   {
@@ -44231,6 +44242,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMG7DYCJ",
+    "title": "Upgraded 54”x24&quot; 5304507201 Refrigerator Door Gasket Replacement for Frigidaire White-Westinghouse Kenmore Freezer Door Gasket Part Replaces 216522306 216522356 5304507209 PS11770645 AP6037541",
+    "type": "candidate",
+    "score": 20.7,
+    "price": 64.99,
+    "bsr": 123666,
+    "image_url": "https://m.media-amazon.com/images/I/516XcqSDngL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMG7DYCJ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H14MJ6VW",
     "title": "14PCS 4Sizes Lynch Pin 3 Point Hitch Pins, 3/16X1-7/16, 1/4X1-3/4, 5/16X1-3/4, 7/16X1-3/4 Trailer Pins Assortment Kit",
     "type": "candidate",
@@ -44707,10 +44729,10 @@
     "asin": "B0HGLN5G3S",
     "title": "W10515057 W10515058 Refrigerator Light WPW10515058 WPW10515057 for Whirlpool Refrigerator WRS322FDAM04 WRS325FDAM02 WRS322FDAB03 WRS322FNAH01 WRS322FDAT01 WRS322FNAE03 WRS322FDAM03",
     "type": "candidate",
-    "score": 16.5,
+    "score": 16.45,
     "price": 31.99,
-    "bsr": 142886,
-    "image_url": "https://m.media-amazon.com/images/I/81DJY7Mn5xL.jpg",
+    "bsr": 126390,
+    "image_url": "https://m.media-amazon.com/images/I/81cQ2sx0SeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGLN5G3S",
     "walmart_url": null
   },
@@ -44880,17 +44902,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKVWQDLT",
-    "title": "Refrigerator Door-in-Door Latch Stop Repair Compatible with LG LRSDS2706S",
-    "type": "candidate",
-    "score": 14.25,
-    "price": 23.0,
-    "bsr": 131235,
-    "image_url": "https://m.media-amazon.com/images/I/713bfsE4qFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKVWQDLT",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H79VMQ9Y",
     "title": "for Honda U3000-49 Acc Multipurpose Camera Repair Kit, Fix Internal Electronic Fault Replacement Parts (New Kit with LKAS)",
     "type": "candidate",
@@ -44921,6 +44932,17 @@
     "bsr": 3419012,
     "image_url": "https://m.media-amazon.com/images/I/81bYoFhG6HL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFHG31PT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKVWQDLT",
+    "title": "Refrigerator Door-in-Door Latch Stop Repair Compatible with LG LRSDS2706S",
+    "type": "candidate",
+    "score": 13.75,
+    "price": 23.0,
+    "bsr": 125016,
+    "image_url": "https://m.media-amazon.com/images/I/713bfsE4qFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKVWQDLT",
     "walmart_url": null
   },
   {
