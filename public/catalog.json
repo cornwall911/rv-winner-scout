@@ -132,17 +132,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H36H3XG5",
-    "title": "HEECOOMI 3 Magnetic Solar Wireless Backup Camera, 360° Rotating Lens + 10.1&quot; HD Touchscreen DVR, 3x10000mAh Rechargeable IR R",
-    "type": "winner",
-    "score": 90.05,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Gza+O78LL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H36H3XG5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJTW3DW4",
     "title": "HEECOOMI 360° Adjustable Magnetic Solar Wireless Backup Camera System – 7&quot; 1080P Touchscreen, DVR Recording, IP69K Waterproof",
     "type": "winner",
@@ -349,6 +338,17 @@
     "bsr": 7578,
     "image_url": "https://m.media-amazon.com/images/I/71RgBFVD2iL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC5X73XW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H36H3XG5",
+    "title": "HEECOOMI 3 Magnetic Solar Wireless Backup Camera, 360° Rotating Lens + 10.1&quot; HD Touchscreen DVR, 3x10000mAh Rechargeable IR R",
+    "type": "winner",
+    "score": 89.6,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Gza+O78LL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H36H3XG5",
     "walmart_url": null
   },
   {
@@ -2362,6 +2362,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/81IZWjG9+WL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HD7GY4DL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFJJJ4J2",
+    "title": "Magnetic RV Insulated Door Cover for Winter, Curtain Size 33&#x27;&#x27; x 75&#x27;&#x27;",
+    "type": "winner",
+    "score": 81.6,
+    "price": 33.99,
+    "bsr": 25187,
+    "image_url": "https://m.media-amazon.com/images/I/81u7hbFa03L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFJJJ4J2",
     "walmart_url": null
   },
   {
@@ -7942,17 +7953,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFJJJ4J2",
-    "title": "Magnetic RV Insulated Door Cover for Winter, Curtain Size 30&#x27;&#x27; x 75&#x27;&#x27;",
-    "type": "should_test",
-    "score": 67.4,
-    "price": 32.99,
-    "bsr": 20089,
-    "image_url": "https://m.media-amazon.com/images/I/81u7hbFa03L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFJJJ4J2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H3L33HDH",
     "title": "GaofeiLTF Non-Ducted Heat Strip Kit 120V, 5600 BTU RV Auxiliary Heater | for 3314998.000, Fits Dometic Brisk Air II, Fits Pen",
     "type": "should_test",
@@ -8976,6 +8976,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HH9BYJBB",
+    "title": "RV Skirting for Winter - Heavy Duty Insulated Camper Skirt for Travel Trailer,5th Wheel,Motorhome &amp; Class A/B/C,Windproof Waterproof Snowproof Bottom Cover with Lock Cable (2.6ft High, 20ft Length)",
+    "type": "should_test",
+    "score": 65.25,
+    "price": 64.99,
+    "bsr": 11582,
+    "image_url": "https://m.media-amazon.com/images/I/61P7O0fp4jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH9BYJBB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5C8CTKL",
     "title": "Caravan Awning Draught Skirt 4m | For Camper Motorhome, Deep With Wheel Arch Covers, Includes Suckers, Motorhome Draft Camper",
     "type": "should_test",
@@ -9237,17 +9248,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51-OS4uRIML._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H87S4XDK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH9BYJBB",
-    "title": "RV Skirting for Winter - Heavy Duty Insulated Camper Skirt for Travel Trailer,5th Wheel,Motorhome &amp; Class A/B/C,Windproof Waterproof Snowproof Bottom Cover with Lock Cable (2.6ft High, 20ft Length)",
-    "type": "should_test",
-    "score": 64.75,
-    "price": 64.99,
-    "bsr": 11663,
-    "image_url": "https://m.media-amazon.com/images/I/61P7O0fp4jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH9BYJBB",
     "walmart_url": null
   },
   {
@@ -16236,6 +16236,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKP721G",
+    "title": "Adjustable Trailer Hitch for 2.5&quot; Receiver,Heavy Duty 6&quot; Drop Tow Hitch",
+    "type": "should_test",
+    "score": 55.0,
+    "price": 129.99,
+    "bsr": 17029,
+    "image_url": "https://m.media-amazon.com/images/I/71HXzRRdHbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKP721G",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7R169T6",
     "title": "RV Toilet Water Valve Kit for Dometic 300/301/310/311/320/321",
     "type": "should_test",
@@ -17402,6 +17413,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCNMLDD9",
+    "title": "10x20 FT RV Outdoor Mat, Lightweight Foldable Blue-Gray RV Patio Rug",
+    "type": "candidate",
+    "score": 65.65,
+    "price": 99.99,
+    "bsr": 24828,
+    "image_url": "https://m.media-amazon.com/images/I/71MVBF+KHkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCNMLDD9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJ1ZZWPF",
     "title": "Backup Camera Rain Shield, 4-Pack Rear View Camera Rain Guard, Black | Adhesive-backed curved PVC hoods, tool-free installati",
     "type": "candidate",
@@ -17476,17 +17498,6 @@
     "bsr": 10939,
     "image_url": "https://m.media-amazon.com/images/I/61HbjIIqqRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ2D5GBP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCNMLDD9",
-    "title": "10x20 FT RV Outdoor Mat, Lightweight Foldable Blue-Gray RV Patio Rug",
-    "type": "candidate",
-    "score": 64.75,
-    "price": 99.99,
-    "bsr": 30203,
-    "image_url": "https://m.media-amazon.com/images/I/71MVBF+KHkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCNMLDD9",
     "walmart_url": null
   },
   {
@@ -17608,17 +17619,6 @@
     "bsr": 30255,
     "image_url": "https://m.media-amazon.com/images/I/71DhIYSy-7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ2BV4KZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGF44YWX",
-    "title": "LUHLEE 218 LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
-    "type": "candidate",
-    "score": 63.85,
-    "price": 45.99,
-    "bsr": 13501,
-    "image_url": "https://m.media-amazon.com/images/I/911x20YVNEL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF44YWX",
     "walmart_url": null
   },
   {
@@ -17916,6 +17916,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71X0OgqJ4vL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCPL65X2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGF44YWX",
+    "title": "LUHLEE 218 LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
+    "type": "candidate",
+    "score": 62.0,
+    "price": 45.99,
+    "bsr": 14841,
+    "image_url": "https://m.media-amazon.com/images/I/911x20YVNEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF44YWX",
     "walmart_url": null
   },
   {
@@ -19335,17 +19346,6 @@
     "bsr": 64294,
     "image_url": "https://m.media-amazon.com/images/I/81VN6TyBirL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNPBVLS2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGKP721G",
-    "title": "Adjustable Trailer Hitch for 2.5&quot; Receiver,Heavy Duty 6&quot; Drop Tow Hitch",
-    "type": "candidate",
-    "score": 56.75,
-    "price": 129.99,
-    "bsr": 13529,
-    "image_url": "https://m.media-amazon.com/images/I/71HXzRRdHbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKP721G",
     "walmart_url": null
   },
   {
@@ -24772,6 +24772,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJQHLVYT",
+    "title": "CSUXYD RV TV Antenna for Camper, RV Antenna Roof Mounted Outdoor (Gold)",
+    "type": "candidate",
+    "score": 50.25,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61R2h4Is7+L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJQHLVYT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKJYNLVR",
     "title": "12 Feet Propane Hose Adapter 1lb to 20lb Converter, Propane Tank Hose Extension, POL to 1lb Fitting &amp; Adapters for Buddy Heater, Coleman Stove, Blackstone 17/22&quot; Griddle, Weber Q-Grill, Tabletop Fire",
     "type": "candidate",
@@ -26254,17 +26265,6 @@
     "bsr": 164274,
     "image_url": "https://m.media-amazon.com/images/I/71MHd5nAwJL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHDZS36S",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJQHLVYT",
-    "title": "CSUXYD RV TV Antenna for Camper, RV Antenna Roof Mounted Outdoor (Gold)",
-    "type": "candidate",
-    "score": 48.75,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61R2h4Is7+L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJQHLVYT",
     "walmart_url": null
   },
   {
@@ -30030,17 +30030,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H73WKJVX",
-    "title": "Antenna Replacement for Furrion Back Up RV Camera",
-    "type": "candidate",
-    "score": 46.25,
-    "price": 6.99,
-    "bsr": 739916,
-    "image_url": "https://m.media-amazon.com/images/I/61vIl1CBcUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H73WKJVX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HP1FDCP1",
     "title": "Nilight 3Pcs Truck Bed Light Strip, 60 Inch COB LED Light Kit with Waterproof On/Off Switch Blade Fuse 2-Way Splitter Extension Cable for Cargo, Pickup Truck, SUV, RV",
     "type": "candidate",
@@ -30060,6 +30049,17 @@
     "bsr": 646762,
     "image_url": "https://m.media-amazon.com/images/I/617n6dQ5phL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN1D6Y5T",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HB4BXHC5",
+    "title": "RV TV Antenna Roof Mounted, Portable RV Antenna for Camper，Black",
+    "type": "candidate",
+    "score": 46.25,
+    "price": 66.99,
+    "bsr": 1101812,
+    "image_url": "https://m.media-amazon.com/images/I/71VFmRxMiFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HB4BXHC5",
     "walmart_url": null
   },
   {
@@ -30093,17 +30093,6 @@
     "bsr": 53705,
     "image_url": "https://m.media-amazon.com/images/I/81--oQDSc7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDF8668D",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HB4BXHC5",
-    "title": "RV TV Antenna Roof Mounted, Portable RV Antenna for Camper，Black",
-    "type": "candidate",
-    "score": 46.0,
-    "price": 66.99,
-    "bsr": 1003566,
-    "image_url": "https://m.media-amazon.com/images/I/71VFmRxMiFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HB4BXHC5",
     "walmart_url": null
   },
   {
@@ -30665,6 +30654,17 @@
     "bsr": 376983,
     "image_url": "https://m.media-amazon.com/images/I/71-g7fPLvGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8CY8FVY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H73WKJVX",
+    "title": "Antenna Replacement for Furrion Back Up RV Camera",
+    "type": "candidate",
+    "score": 45.5,
+    "price": 6.99,
+    "bsr": 872427,
+    "image_url": "https://m.media-amazon.com/images/I/61vIl1CBcUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H73WKJVX",
     "walmart_url": null
   },
   {
@@ -39105,17 +39105,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNX3H851",
-    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
-    "type": "candidate",
-    "score": 34.75,
-    "price": 64.99,
-    "bsr": 2083718,
-    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5LF18Z3",
     "title": "G361 RV Keys, 3 Pack Precut Replacement Keys | G301-G390 Series RV Keys Compatible with Global Link RV Trailer Camper Locks,",
     "type": "candidate",
@@ -40711,6 +40700,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNX3H851",
+    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
+    "type": "candidate",
+    "score": 32.0,
+    "price": 64.99,
+    "bsr": 2147422,
+    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4KNDQDR",
     "title": "431840 Awning Arm Repair Pin Kit for Power RV Camper Trailer Awning 540900 | RV Awning Arm Repair Pin W/Spacers Kit 431840 54",
     "type": "candidate",
@@ -42149,17 +42149,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71eIujV8DWL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H691XR18",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCNX1RT5",
-    "title": "Rear Roof Speakers Pods for Can Am Defender HD11 2026, 1 Pair",
-    "type": "candidate",
-    "score": 29.75,
-    "price": 129.9,
-    "bsr": 1284337,
-    "image_url": "https://m.media-amazon.com/images/I/816vgdfuT5L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCNX1RT5",
     "walmart_url": null
   },
   {
@@ -43835,6 +43824,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCNX1RT5",
+    "title": "Rear Roof Speakers Pods for Can Am Defender HD11 2026, 1 Pair",
+    "type": "candidate",
+    "score": 24.0,
+    "price": 129.9,
+    "bsr": 1427175,
+    "image_url": "https://m.media-amazon.com/images/I/816vgdfuT5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCNX1RT5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H3L46CDG",
     "title": "Facon Replacement Glass Shape for Dinette Light Fixture, 1Pc Alabaster Glass Cover for Model# SMDBF129512401, Dia: 7.72&#x27;&#x27; x H 3.07&#x27;&#x27;",
     "type": "candidate",
@@ -44605,17 +44605,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ7K7RLH",
-    "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
-    "type": "candidate",
-    "score": 16.2,
-    "price": 26.88,
-    "bsr": 662259,
-    "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLPDH8XB",
     "title": "6Pcs B Pillar Posts Trim Cover for 2007-2011 Honda CRV, Gloss Black",
     "type": "candidate",
@@ -44701,6 +44690,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/611CctTGbtL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HG9V9GWX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ7K7RLH",
+    "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
+    "type": "candidate",
+    "score": 14.95,
+    "price": 26.88,
+    "bsr": 701660,
+    "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
     "walmart_url": null
   },
   {
