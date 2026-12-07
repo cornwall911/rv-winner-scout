@@ -1886,7 +1886,7 @@
     "type": "winner",
     "score": 82.75,
     "price": 29.99,
-    "bsr": 39837,
+    "bsr": 60956,
     "image_url": "https://m.media-amazon.com/images/I/81ctQfvQ8CL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBB6CKNY",
     "walmart_url": null
@@ -4631,17 +4631,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HG9GGK4B",
-    "title": "RV Insulated Door Cover,33x80&quot; Magnetic Insulated Rv Door Cover for Winter",
-    "type": "should_test",
-    "score": 76.4,
-    "price": 33.98,
-    "bsr": 53529,
-    "image_url": "https://m.media-amazon.com/images/I/81d1TdSGebL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG9GGK4B",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8P9PY9N",
     "title": "LXYIUTRW 12V DC RV Air Conditioner, Heating and Cooling Rooftop Air Conditioner with Remote &amp; Panel Control Universal for RVs",
     "type": "should_test",
@@ -5827,6 +5816,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/81ImZI0FfgL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4VCJJ4W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBVT555Y",
+    "title": "RV Screen Door Protector, Adjustable Iron Dog Guard, 22-31.5 in",
+    "type": "should_test",
+    "score": 73.0,
+    "price": 36.9,
+    "bsr": 27475,
+    "image_url": "https://m.media-amazon.com/images/I/81P0gDn+eQL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBVT555Y",
     "walmart_url": null
   },
   {
@@ -7777,6 +7777,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG9GGK4B",
+    "title": "RV Insulated Door Cover,33x80&quot; Magnetic Insulated Rv Door Cover for Winter",
+    "type": "should_test",
+    "score": 67.65,
+    "price": 32.98,
+    "bsr": 48970,
+    "image_url": "https://m.media-amazon.com/images/I/81d1TdSGebL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG9GGK4B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF7Z18Y3",
     "title": "12V RV Macerator Pump, 20.5 Ft Extended Cables, 12 GPM, Storage Box",
     "type": "should_test",
@@ -8756,17 +8767,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBVT555Y",
-    "title": "RV Screen Door Protector, Adjustable Iron Dog Guard, 22-31.5 in",
-    "type": "should_test",
-    "score": 65.65,
-    "price": 36.9,
-    "bsr": 34098,
-    "image_url": "https://m.media-amazon.com/images/I/81P0gDn+eQL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBVT555Y",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HK33PRW7",
     "title": "RV Window Insulation Cover, Thermal Shade for Winter, Roll Up, 42 x 28 in",
     "type": "should_test",
@@ -8786,17 +8786,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/91CpB6QAGsL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKS4SQSR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFHQFRGJ",
-    "title": "2-Pack Magnetic Solar Light Outdoor, 176LED Motion Sensor RV Light Exterior",
-    "type": "should_test",
-    "score": 65.6,
-    "price": 24.77,
-    "bsr": 32425,
-    "image_url": "https://m.media-amazon.com/images/I/71O882XECOL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFHQFRGJ",
     "walmart_url": null
   },
   {
@@ -17765,6 +17754,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFHQFRGJ",
+    "title": "2-Pack Magnetic Solar Light Outdoor, 176LED Motion Sensor RV Light Exterior",
+    "type": "candidate",
+    "score": 62.9,
+    "price": 23.53,
+    "bsr": 29808,
+    "image_url": "https://m.media-amazon.com/images/I/71O882XECOL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFHQFRGJ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJV18ZVT",
     "title": "2 Pcs Backup Camera Rain Cover 2 Lens Protectors, Rear View Shield for Car",
     "type": "candidate",
@@ -18103,6 +18103,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/91+CKUiNXvL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8XPWVL7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDRLYY38",
+    "title": "Claymore Trailer Hitch Cover fits All Standard 2-Inch Trailer Hitch Receivers[Class 3 &amp; Class 4] Including for Ford Jeep RAM Chevy Toyota GMC Sierra &amp; More - Matte Black",
+    "type": "candidate",
+    "score": 60.95,
+    "price": 36.97,
+    "bsr": 56305,
+    "image_url": "https://m.media-amazon.com/images/I/717CsNx7E9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDRLYY38",
     "walmart_url": null
   },
   {
@@ -19019,17 +19030,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDRLYY38",
-    "title": "Claymore Trailer Hitch Cover fits All Standard 2-Inch Trailer Hitch Receivers[Class 3 &amp; Class 4] Including for Ford Jeep RAM Chevy Toyota GMC Sierra &amp; More - Matte Black",
-    "type": "candidate",
-    "score": 57.75,
-    "price": 33.97,
-    "bsr": 55794,
-    "image_url": "https://m.media-amazon.com/images/I/717CsNx7E9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDRLYY38",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCBRK8GM",
     "title": "Safoner Heavy Duty Large RV Step Stool, Camper Adjustable Folding Steps | 22&quot; x 13&quot; Wide Platform, 2,000 lb Capacity, 5 Heigh",
     "type": "candidate",
@@ -19148,6 +19148,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/611kC4d+ZEL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKHWB8KT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HD76D57B",
+    "title": "RV Camper Air Conditioner Cover RV AC Cover Reflective Strip 32inch",
+    "type": "candidate",
+    "score": 57.5,
+    "price": 18.99,
+    "bsr": 33144,
+    "image_url": "https://m.media-amazon.com/images/I/61G5FDfYbfL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD76D57B",
     "walmart_url": null
   },
   {
@@ -19522,17 +19533,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61DsTK0mCtL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJHKLV1M",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HD76D57B",
-    "title": "RV Camper Air Conditioner Cover RV AC Cover Reflective Strip 32inch",
-    "type": "candidate",
-    "score": 56.5,
-    "price": 18.99,
-    "bsr": 54391,
-    "image_url": "https://m.media-amazon.com/images/I/61G5FDfYbfL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD76D57B",
     "walmart_url": null
   },
   {
@@ -21224,7 +21224,7 @@
     "type": "candidate",
     "score": 54.25,
     "price": 29.99,
-    "bsr": 54191,
+    "bsr": 29952,
     "image_url": "https://m.media-amazon.com/images/I/71oCba2RZdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPD6PLL7",
     "walmart_url": null
@@ -21722,6 +21722,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/714UxibLhEL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCBL851W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9QJ1BRJ",
+    "title": "3000 LBS 12V DC Electric Winch with Steel Cable and Wired Control",
+    "type": "candidate",
+    "score": 53.5,
+    "price": 68.99,
+    "bsr": 59424,
+    "image_url": "https://m.media-amazon.com/images/I/71lO8u0BQ2L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9QJ1BRJ",
     "walmart_url": null
   },
   {
@@ -24783,6 +24794,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCYY118C",
+    "title": "RV Electric Tongue Jack Cover Large Size, Trailer Chain Holder Organizer",
+    "type": "candidate",
+    "score": 50.25,
+    "price": 17.99,
+    "bsr": 50372,
+    "image_url": "https://m.media-amazon.com/images/I/610DUquD-JL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCYY118C",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKJYNLVR",
     "title": "12 Feet Propane Hose Adapter 1lb to 20lb Converter, Propane Tank Hose Extension, POL to 1lb Fitting &amp; Adapters for Buddy Heater, Coleman Stove, Blackstone 17/22&quot; Griddle, Weber Q-Grill, Tabletop Fire",
     "type": "candidate",
@@ -25927,6 +25949,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJV5MGH4",
+    "title": "7ft 7-Pin Trailer Wiring Harness Extension &amp; Connector for Truck Bed",
+    "type": "candidate",
+    "score": 49.25,
+    "price": 25.99,
+    "bsr": 52534,
+    "image_url": "https://m.media-amazon.com/images/I/711eIlBMMAL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJV5MGH4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H1H5LLCR",
     "title": "92249 91160 520900 for Atwood Dometic Suburban RV water heater element",
     "type": "candidate",
@@ -26587,6 +26620,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKPYXLZ",
+    "title": "2 in. Receiver Hitch Riser/Drop, 7 and 9 Inches Extender (6 1/4&quot; Rise)",
+    "type": "candidate",
+    "score": 48.75,
+    "price": 39.99,
+    "bsr": 31041,
+    "image_url": "https://m.media-amazon.com/images/I/718PS78I1qL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKPYXLZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF84ZPHX",
     "title": "ElaraBerry 2 Pcs 20 lb Propane Tank Mount Brackets with Strap Holders | Heavy Duty Propane Tank Holder for Car Rv Trailers Tr",
     "type": "candidate",
@@ -26991,17 +27035,6 @@
     "bsr": 128549,
     "image_url": "https://m.media-amazon.com/images/I/71TNeIJK8jL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFHRFKZL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCYY118C",
-    "title": "RV Electric Tongue Jack Cover Large Size, Trailer Chain Holder Organizer | Waterproof PVC, Wider Fit, Built-In Chain Hooks, T",
-    "type": "candidate",
-    "score": 48.25,
-    "price": 17.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/610DUquD-JL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCYY118C",
     "walmart_url": null
   },
   {
@@ -30844,17 +30877,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGKPYXLZ",
-    "title": "2 in. Receiver Hitch Riser/Drop, 7 and 9 Inches Extender (6 1/4&quot; Rise)",
-    "type": "candidate",
-    "score": 45.25,
-    "price": 39.99,
-    "bsr": 54836,
-    "image_url": "https://m.media-amazon.com/images/I/718PS78I1qL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKPYXLZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHMDZXSJ",
     "title": "301702 RV Entry Step Control Module &amp; 300-1406 Motor Kit | Fit for for Stromberg Carlson, Lippert Kwikee, Frigette Entry Step",
     "type": "candidate",
@@ -31361,6 +31383,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG4TN2MF",
+    "title": "Stainless Steel 5/8&quot; Trailer Hitch Pin &amp; Clip, Fit 2&quot; &amp; 2.5&quot; Receiver",
+    "type": "candidate",
+    "score": 45.0,
+    "price": 8.99,
+    "bsr": 60081,
+    "image_url": "https://m.media-amazon.com/images/I/61TWc-ialoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG4TN2MF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H85HDGKX",
     "title": "Fuel Jug Holder: Mineye Gas Can Holder for Trailer- Fits 5 Gallon Fuel Containers- Storage Organizer Enclosed Race Trailer Garage Shop",
     "type": "candidate",
@@ -31589,6 +31622,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61rbkZ1wANL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H98GKCPR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9NY8237",
+    "title": "2&quot; Anti-Rattle Hitch Pin Bolt with Keeper Grip Clip Kit",
+    "type": "candidate",
+    "score": 44.75,
+    "price": 14.99,
+    "bsr": 58559,
+    "image_url": "https://m.media-amazon.com/images/I/61Yl-TWPePL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9NY8237",
     "walmart_url": null
   },
   {
@@ -32461,17 +32505,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJV5MGH4",
-    "title": "7ft 7-Pin Trailer Wiring Harness Extension &amp; Connector for Truck Bed",
-    "type": "candidate",
-    "score": 44.0,
-    "price": 25.99,
-    "bsr": 60661,
-    "image_url": "https://m.media-amazon.com/images/I/711eIlBMMAL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJV5MGH4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMC3CZM5",
     "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Grey",
     "type": "candidate",
@@ -32491,6 +32524,17 @@
     "bsr": 40770,
     "image_url": "https://m.media-amazon.com/images/I/615llP0HTHL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HS3DNPPW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H6FJXGWF",
+    "title": "12PCS Tarp Clips, Heavy Duty Lock Grip Tarp Clamps, Plastic Grip Clips",
+    "type": "candidate",
+    "score": 44.0,
+    "price": 5.99,
+    "bsr": 26254,
+    "image_url": "https://m.media-amazon.com/images/I/71fX1kvOLkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6FJXGWF",
     "walmart_url": null
   },
   {
@@ -32788,17 +32832,6 @@
     "bsr": 46597,
     "image_url": "https://m.media-amazon.com/images/I/51QVw0oD5LL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQZXRQHQ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG4TN2MF",
-    "title": "Stainless Steel 5/8&quot; Trailer Hitch Pin &amp; Clip, Fit 2&quot; &amp; 2.5&quot; Receiver",
-    "type": "candidate",
-    "score": 43.7,
-    "price": 8.99,
-    "bsr": 61032,
-    "image_url": "https://m.media-amazon.com/images/I/61TWc-ialoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG4TN2MF",
     "walmart_url": null
   },
   {
@@ -35453,17 +35486,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H6FJXGWF",
-    "title": "12PCS Tarp Clips, Heavy Duty Lock Grip Tarp Clamps, Plastic Grip Clips",
-    "type": "candidate",
-    "score": 40.75,
-    "price": 5.99,
-    "bsr": 26940,
-    "image_url": "https://m.media-amazon.com/images/I/71fX1kvOLkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H6FJXGWF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJQ35B25",
     "title": "2 Inch x 90 FT Double Sided Butyl Sealant Tape",
     "type": "candidate",
@@ -36553,17 +36575,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8NSN5HH",
-    "title": "5/8&quot; Trailer Hitch Pin, No Clips Required, Fit 2&quot; &amp; 2.5&quot; Receiver",
-    "type": "candidate",
-    "score": 39.25,
-    "price": 11.99,
-    "bsr": 53829,
-    "image_url": "https://m.media-amazon.com/images/I/51gKf8nm1xL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8NSN5HH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCYFW7SQ",
     "title": "0.6&quot; 30FT RV Black Vinyl Insert Trim Molding Screw Cover",
     "type": "candidate",
@@ -36825,6 +36836,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71PKCi-VFZL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8WMDFSY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9R5TRZ3",
+    "title": "Rubber Cover Compatible with B&amp;W Gooseneck Hitch Empty Turnoverball Socket",
+    "type": "candidate",
+    "score": 39.0,
+    "price": 15.99,
+    "bsr": 33546,
+    "image_url": "https://m.media-amazon.com/images/I/71rxjML5qDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9R5TRZ3",
     "walmart_url": null
   },
   {
@@ -37353,6 +37375,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81vccR40KIL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ26PQ47",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFTJZVZM",
+    "title": "Tricolor Sports 2 Inch Trailer Hitch Cover Tube Cover Plug Cap for Toyota Tacoma Highlander RAV4 Tundra 4Runner Hilux FJ Cruiser Land Cruiser SUV Trucks, RV &amp; More Exterior Accessories",
+    "type": "candidate",
+    "score": 38.25,
+    "price": 13.99,
+    "bsr": 47312,
+    "image_url": "https://m.media-amazon.com/images/I/612x7aFRFDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFTJZVZM",
     "walmart_url": null
   },
   {
@@ -37999,7 +38032,7 @@
     "type": "candidate",
     "score": 37.0,
     "price": 79.99,
-    "bsr": 42702,
+    "bsr": 49509,
     "image_url": "https://m.media-amazon.com/images/I/71MgEtOX7BL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGDD68CX",
     "walmart_url": null
@@ -38024,17 +38057,6 @@
     "bsr": 562016,
     "image_url": "https://m.media-amazon.com/images/I/61ZWicFiqDL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKNZLZ9S",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9NY8237",
-    "title": "2&quot; Anti-Rattle Hitch Pin Bolt with Keeper Grip Clip Kit",
-    "type": "candidate",
-    "score": 36.9,
-    "price": 14.99,
-    "bsr": 60084,
-    "image_url": "https://m.media-amazon.com/images/I/61Yl-TWPePL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9NY8237",
     "walmart_url": null
   },
   {
@@ -38731,6 +38753,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKS7JJRX",
+    "title": "Trailer Hitch Cover Bear Mountains Forest Tow Hitch Cover 2&quot;",
+    "type": "candidate",
+    "score": 35.5,
+    "price": 9.99,
+    "bsr": 47091,
+    "image_url": "https://m.media-amazon.com/images/I/81nkqcGGmEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKS7JJRX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H95GB72V",
     "title": "RecPro RV Extendable Adhesive Pressure Roller with Handle",
     "type": "candidate",
@@ -39259,6 +39292,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8NSN5HH",
+    "title": "5/8&quot; Trailer Hitch Pin, No Clips Required, Fit 2&quot; &amp; 2.5&quot; Receiver",
+    "type": "candidate",
+    "score": 34.25,
+    "price": 11.99,
+    "bsr": 52451,
+    "image_url": "https://m.media-amazon.com/images/I/51gKf8nm1xL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8NSN5HH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H6P5YSNT",
     "title": "RV Water Heater Gas Valve 161109 Replacement",
     "type": "candidate",
@@ -39696,17 +39740,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61CE3-P-ORL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7X1QS6R",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9R5TRZ3",
-    "title": "Rubber Cover Compatible with B&amp;W Gooseneck Hitch Empty Turnoverball Socket",
-    "type": "candidate",
-    "score": 33.5,
-    "price": 15.99,
-    "bsr": 31433,
-    "image_url": "https://m.media-amazon.com/images/I/71rxjML5qDL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9R5TRZ3",
     "walmart_url": null
   },
   {
@@ -40403,17 +40436,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFTJZVZM",
-    "title": "Tricolor Sports 2 Inch Trailer Hitch Cover Tube Cover Plug Cap for Toyota Tacoma Highlander RAV4 Tundra 4Runner Hilux FJ Cruiser Land Cruiser SUV Trucks, RV &amp; More Exterior Accessories",
-    "type": "candidate",
-    "score": 32.5,
-    "price": 13.99,
-    "bsr": 50099,
-    "image_url": "https://m.media-amazon.com/images/I/612x7aFRFDL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFTJZVZM",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFX8B54P",
     "title": "RV Antenna Directional Crank, Compatible with Winegard RP-6795, Elevating",
     "type": "candidate",
@@ -40763,6 +40785,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51NDYja9BjL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJR111QZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH182ZP4",
+    "title": "1/2&quot; x 4&quot; Trailer Hitch Pin, 2 Pack, Clevis Pin, Red Rubber Handle Safety Clip &amp; Anti-Loss Cable, Towing Hitch Pins for Utility Trailers, Tractors, Lawn Mowers, ATVs, UTVs &amp; Golf Carts",
+    "type": "candidate",
+    "score": 32.0,
+    "price": 13.5,
+    "bsr": 47241,
+    "image_url": "https://m.media-amazon.com/images/I/61zbgVF48gL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH182ZP4",
     "walmart_url": null
   },
   {
@@ -41214,17 +41247,6 @@
     "bsr": 42221,
     "image_url": "https://m.media-amazon.com/images/I/71z374flMgL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKS243KY",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH182ZP4",
-    "title": "1/2&quot; x 4&quot; Trailer Hitch Pin, 2 Pack, Clevis Pin, Red Rubber Handle Safety Clip &amp; Anti-Loss Cable, Towing Hitch Pins for Utility Trailers, Tractors, Lawn Mowers, ATVs, UTVs &amp; Golf Carts",
-    "type": "candidate",
-    "score": 31.5,
-    "price": 12.75,
-    "bsr": 48378,
-    "image_url": "https://m.media-amazon.com/images/I/61zbgVF48gL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH182ZP4",
     "walmart_url": null
   },
   {
