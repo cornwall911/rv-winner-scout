@@ -407,17 +407,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ5TJ2R8",
-    "title": "Diesel Heater 8KW, 12V/24V/110V All-in-One 10L Portable Diesel Air Heater with LCD Screen&amp; Remote Control, Suitable for Garage Car Camper RV Truck Shop Boat",
-    "type": "winner",
-    "score": 89.55,
-    "price": 189.99,
-    "bsr": 16347,
-    "image_url": "https://m.media-amazon.com/images/I/71ZsRP0hJdL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ5TJ2R8",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNXQVFDC",
     "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
     "type": "winner",
@@ -1031,6 +1020,17 @@
     "bsr": 9130,
     "image_url": "https://m.media-amazon.com/images/I/71RBYn+DAaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ4Y7GZB",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ5TJ2R8",
+    "title": "Diesel Heater 8KW, 12V/24V/110V All-in-One 10L Portable Diesel Air Heater with LCD Screen&amp; Remote Control, Suitable for Garage Car Camper RV Truck Shop Boat",
+    "type": "winner",
+    "score": 87.2,
+    "price": 189.99,
+    "bsr": 24297,
+    "image_url": "https://m.media-amazon.com/images/I/71ZsRP0hJdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ5TJ2R8",
     "walmart_url": null
   },
   {
@@ -7139,6 +7139,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGQVDYPS",
+    "title": "RV Camper Propane Tank Heater Cover Dual 30LB for Travel Trailers RV Parts | Thermostat Control (41-122°F), Timer Function, Y",
+    "type": "should_test",
+    "score": 69.0,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71LL0IH7PUL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGQVDYPS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GZDY7CR1",
     "title": "RV Side Exhaust Fan 12V 8500RPM Small RV Vent Fan Side Ventilation Fan | Low Noise Operation, Metal Mesh Guard, Heat-Resistan",
     "type": "should_test",
@@ -7422,17 +7433,6 @@
     "bsr": 159671,
     "image_url": "https://m.media-amazon.com/images/I/71wVKrNWCEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFJ2T7GF",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGQVDYPS",
-    "title": "RV Camper Propane Tank Heater Cover Dual 30LB for Travel Trailers RV Parts | Thermostat Control (41-122°F), Timer Function, Y",
-    "type": "should_test",
-    "score": 68.25,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71LL0IH7PUL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGQVDYPS",
     "walmart_url": null
   },
   {
@@ -21285,17 +21285,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBQHV5MY",
-    "title": "RV Tote Tank Gauge, Portable Fill Level Indicator for Waste Tanks",
-    "type": "candidate",
-    "score": 54.05,
-    "price": 13.99,
-    "bsr": 417519,
-    "image_url": "https://m.media-amazon.com/images/I/61o6OJQcD6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBQHV5MY",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HQ6WNWZD",
     "title": "Heavy Duty RV Roof Cover, 210D Oxford, Water Resistant (Black,31.2×9.8 ft) | Reflective anchor panels, adjustable webbing str",
     "type": "candidate",
@@ -22019,6 +22008,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/614DBj1MEXL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLKY4SVN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBQHV5MY",
+    "title": "RV Tote Tank Gauge, Portable Fill Level Indicator for Waste Tanks",
+    "type": "candidate",
+    "score": 53.05,
+    "price": 13.99,
+    "bsr": 585915,
+    "image_url": "https://m.media-amazon.com/images/I/61o6OJQcD6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBQHV5MY",
     "walmart_url": null
   },
   {
