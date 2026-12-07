@@ -2365,6 +2365,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKL8DLL",
+    "title": "350W Pure Sine Wave Inverter for Ryobi 18V Battery, 4-Bay",
+    "type": "winner",
+    "score": 81.7,
+    "price": 116.09,
+    "bsr": 60655,
+    "image_url": "https://m.media-amazon.com/images/I/81Vqm8qeW9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKL8DLL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBW6Y851",
     "title": "12V Rooftop RV Air Conditioner, Rooftop Parking AC Unit with Remote Control, 2600W Cooling/1500W Heating, Truck Cab Parking A",
     "type": "winner",
@@ -3564,6 +3575,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H5C6KTNW",
+    "title": "300W Car Power Inverter with Starlink Mini Adapter",
+    "type": "should_test",
+    "score": 78.75,
+    "price": 36.98,
+    "bsr": 59291,
+    "image_url": "https://m.media-amazon.com/images/I/71hV3ISG+FL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H5C6KTNW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HRV3R6SK",
     "title": "Magnetic Diesel Heater Wall Pass Through, 75mm Duct Port for Camper",
     "type": "should_test",
@@ -3968,17 +3990,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81eQs7P8UHL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGDYNBCB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGKL8DLL",
-    "title": "350W Pure Sine Wave Inverter for Ryobi 18V Battery, 4-Bay",
-    "type": "should_test",
-    "score": 77.95,
-    "price": 109.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/81Vqm8qeW9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKL8DLL",
     "walmart_url": null
   },
   {
@@ -5706,17 +5717,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Gv0SBCFRL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2M6D97S",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H5C6KTNW",
-    "title": "300W Car Power Inverter with Starlink Mini Adapter",
-    "type": "should_test",
-    "score": 73.35,
-    "price": 36.98,
-    "bsr": 56003,
-    "image_url": "https://m.media-amazon.com/images/I/71hV3ISG+FL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H5C6KTNW",
     "walmart_url": null
   },
   {
@@ -8467,6 +8467,17 @@
     "bsr": 1116914,
     "image_url": "https://m.media-amazon.com/images/I/714WSI5slWL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GS8LC8W4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCP3F35G",
+    "title": "120W RV USB Outlet, Dual PD3.0 Type-C 100W Laptop Car Charger",
+    "type": "should_test",
+    "score": 66.5,
+    "price": 23.99,
+    "bsr": 58807,
+    "image_url": "https://m.media-amazon.com/images/I/71g4Irfd85L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCP3F35G",
     "walmart_url": null
   },
   {
@@ -12944,17 +12955,6 @@
     "bsr": 463366,
     "image_url": "https://m.media-amazon.com/images/I/71RzG01kyNS.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HH95F7SJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCP3F35G",
-    "title": "120W RV USB Outlet, Dual PD3.0 Type-C 100W Laptop Car Charger",
-    "type": "should_test",
-    "score": 60.4,
-    "price": 23.99,
-    "bsr": 46126,
-    "image_url": "https://m.media-amazon.com/images/I/71g4Irfd85L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCP3F35G",
     "walmart_url": null
   },
   {
@@ -31262,6 +31262,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9Y4C16F",
+    "title": "RV Outlet Box 50 Amp 125V/250V with NEMA 14-50R Receptacle",
+    "type": "candidate",
+    "score": 45.25,
+    "price": 17.99,
+    "bsr": 53479,
+    "image_url": "https://m.media-amazon.com/images/I/61TS3vk9HiL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9Y4C16F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHMXGSSL",
     "title": "R001832 060744-001 RV Awning Motor - Compatible with Carefree of Colorado | Replaces 060744001 Compatible with Compass/Longit",
     "type": "candidate",
@@ -32337,17 +32348,6 @@
     "bsr": 203942,
     "image_url": "https://m.media-amazon.com/images/I/71tbNuYCYaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H96VJHKJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9Y4C16F",
-    "title": "RV Outlet Box 50 Amp 125V/250V with NEMA 14-50R Receptacle",
-    "type": "candidate",
-    "score": 44.25,
-    "price": 17.99,
-    "bsr": 57797,
-    "image_url": "https://m.media-amazon.com/images/I/61TS3vk9HiL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9Y4C16F",
     "walmart_url": null
   },
   {
@@ -35475,17 +35475,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPPBWNZ6",
-    "title": "2-Pack Hand Crank Phone Charger USB Manual Generator Hand",
-    "type": "candidate",
-    "score": 40.95,
-    "price": 11.26,
-    "bsr": 52139,
-    "image_url": "https://m.media-amazon.com/images/I/51d1hnwkhJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPPBWNZ6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHM2VFVC",
     "title": "Diesel Heater Exhaust &amp; Fuel Pipe Kit 24mm Thru Hull 650mm Standpipe",
     "type": "candidate",
@@ -35846,6 +35835,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Wx3BMrj9L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDPF7N4W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPPBWNZ6",
+    "title": "2-Pack Hand Crank Phone Charger USB Manual Generator Hand",
+    "type": "candidate",
+    "score": 40.25,
+    "price": 11.29,
+    "bsr": 50759,
+    "image_url": "https://m.media-amazon.com/images/I/51d1hnwkhJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPPBWNZ6",
     "walmart_url": null
   },
   {
@@ -42127,6 +42127,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/91pcE8hnoxL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ2JDXMC",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HT3N16WT",
+    "title": "Hand Crank Generator, USB Emergency Portable Charger for Mobile Phone，Blue",
+    "type": "candidate",
+    "score": 30.5,
+    "price": 7.99,
+    "bsr": 49196,
+    "image_url": "https://m.media-amazon.com/images/I/718oqb4OEWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HT3N16WT",
     "walmart_url": null
   },
   {
