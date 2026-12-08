@@ -1006,7 +1006,7 @@
     "type": "winner",
     "score": 87.25,
     "price": 71.29,
-    "bsr": 9130,
+    "bsr": 6633,
     "image_url": "https://m.media-amazon.com/images/I/71RBYn+DAaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ4Y7GZB",
     "walmart_url": null
@@ -4141,7 +4141,7 @@
     "type": "should_test",
     "score": 77.65,
     "price": 229.0,
-    "bsr": 2821,
+    "bsr": 2247,
     "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
@@ -4290,6 +4290,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9RWG765",
+    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
+    "type": "should_test",
+    "score": 77.3,
+    "price": 227.99,
+    "bsr": 2118,
+    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HP38F7WT",
     "title": "for Starlink Mini Wireless Remote Control Switch, 164FT Long Range",
     "type": "should_test",
@@ -4298,17 +4309,6 @@
     "bsr": 81407,
     "image_url": "https://m.media-amazon.com/images/I/61H7YS7qOeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HP38F7WT",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKG7BXY5",
-    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
-    "type": "should_test",
-    "score": 77.25,
-    "price": 32.99,
-    "bsr": 6915,
-    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -4936,6 +4936,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81v8n8USmgL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK82GM7B",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKG7BXY5",
+    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
+    "type": "should_test",
+    "score": 75.75,
+    "price": 32.99,
+    "bsr": 5840,
+    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -6839,17 +6850,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61usH-R+eGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZYBWMHD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9RWG765",
-    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
-    "type": "should_test",
-    "score": 69.7,
-    "price": 227.99,
-    "bsr": 1873,
-    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
     "walmart_url": null
   },
   {
@@ -13079,17 +13079,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHLX4QB1",
-    "title": "1000W Power Inverter 12V to 110V/120V，Power Inverters for Vehicles",
-    "type": "should_test",
-    "score": 60.25,
-    "price": 64.99,
-    "bsr": 5024,
-    "image_url": "https://m.media-amazon.com/images/I/81oO-mSlP6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHLX4QB1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCT439DT",
     "title": "QJSZMEI RV Winter Skirting with Waste Disposal Window (85.3ft×2.6ft) | Camper Insulated Skirting Travel Trailers, Rv Skirting",
     "type": "should_test",
@@ -13637,6 +13626,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/817loRTxGpL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRDJ3YP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHLX4QB1",
+    "title": "1000W Power Inverter 12V to 110V/120V，Power Inverters for Vehicles",
+    "type": "should_test",
+    "score": 59.25,
+    "price": 64.99,
+    "bsr": 5000,
+    "image_url": "https://m.media-amazon.com/images/I/81oO-mSlP6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHLX4QB1",
     "walmart_url": null
   },
   {
