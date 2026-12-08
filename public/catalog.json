@@ -2321,17 +2321,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSFWNN1",
-    "title": "Starlink Mini&amp;V5 Clamp Mount, Widen‑Jaw Design, for RV Boat Rail Pole Mount",
-    "type": "winner",
-    "score": 81.75,
-    "price": 33.99,
-    "bsr": 55378,
-    "image_url": "https://m.media-amazon.com/images/I/61BLYGlZcHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF4HN94D",
     "title": "for Starlink Mini Pole Clamp Mount , Starlink Mini Mount Accessories Adjustable Bracket for Car RV Boat Camper, Roof Rack Ladder Rail Adapter Pipe Truck Tripod Yacht Outdoor for Travel Camping",
     "type": "winner",
@@ -2366,12 +2355,12 @@
   },
   {
     "asin": "B0HBQZXB3G",
-    "title": "Suction Cup Mount for Starlink Mini V5 for RV, Car Roof, Window,Boat",
+    "title": "Suction Cup Mount for Starlink Mini V5 for RV, Car Roof, Window,Boat | No-drill temporary mount with strong suction and adjus",
     "type": "winner",
     "score": 81.75,
     "price": 39.9,
-    "bsr": 53271,
-    "image_url": "https://m.media-amazon.com/images/I/51JzrO2JcyL.jpg",
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51JzrO2JcyL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQZXB3G",
     "walmart_url": null
   },
@@ -3938,17 +3927,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSKLY74",
-    "title": "LUHLEE Rechargeable Ceiling Light, Motion Sensor Magnetic Interior RV Light",
-    "type": "should_test",
-    "score": 78.05,
-    "price": 39.99,
-    "bsr": 45520,
-    "image_url": "https://m.media-amazon.com/images/I/711WVsGJFlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSKLY74",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDCP8KJL",
     "title": "7.3“ Magnetic RV Solar Light with Amber Lights",
     "type": "should_test",
@@ -4774,6 +4752,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8XKTSBP",
+    "title": "RV Shower Head with Hose, 8-Setting Handheld Shower Head with Power Wash | Top Power Wash Jet, 58-Inch Stainless Steel Hose a",
+    "type": "should_test",
+    "score": 76.1,
+    "price": 23.98,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81GfFTm4e5L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8XKTSBP",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2PDBV1B",
     "title": "8900BTU 24V DC RV Air Conditioner with Heating, Ultra Quiet and Fast Cooling Rooftop AC Unit, Non-Ducted Rooftop RV Air Condi",
     "type": "should_test",
@@ -5156,6 +5145,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Cz5Uv49wL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GGY7V378",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDSFWNN1",
+    "title": "Starlink Mini&amp;V5 Clamp Mount, Widen‑Jaw Design, for RV Boat Rail Pole Mount | Upgraded 0.39&quot;-2.36&quot; (10-60mm) wide-jaw clamp g",
+    "type": "should_test",
+    "score": 75.25,
+    "price": 33.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61BLYGlZcHL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
     "walmart_url": null
   },
   {
@@ -7205,17 +7205,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9WQGV28",
-    "title": "Update Adhesive RV Shower Corner Storage Bar, 2 Pack",
-    "type": "should_test",
-    "score": 68.7,
-    "price": 9.49,
-    "bsr": 36933,
-    "image_url": "https://m.media-amazon.com/images/I/612uQ+CNKrL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9WQGV28",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKF9GJRY",
     "title": "Starlink Mini Case, Aluminum Frame &amp; EVA Foam, Rain &amp; Dust Proof",
     "type": "should_test",
@@ -7268,17 +7257,6 @@
     "bsr": 299789,
     "image_url": "https://m.media-amazon.com/images/I/61bBy-QD+FL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ86MHML",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8XKTSBP",
-    "title": "RV Shower Head with Hose, 8-Setting Handheld Shower Head with Power Wash",
-    "type": "should_test",
-    "score": 68.5,
-    "price": 23.98,
-    "bsr": 76287,
-    "image_url": "https://m.media-amazon.com/images/I/81GfFTm4e5L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8XKTSBP",
     "walmart_url": null
   },
   {
@@ -9251,6 +9229,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HH8PS5SP",
+    "title": "RV Tank Heater Pad 12V/13.5V | 3 Pack, Built-In Thermostat, 8 mm Insulation, Peel-and-Stick Backing, Fits Holding Tanks up to",
+    "type": "should_test",
+    "score": 65.0,
+    "price": 49.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71t7vBhUV7L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH8PS5SP",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HPS9F6YM",
     "title": "Leakbee 2-in-1 RV Accessories Gas Detector,Replace The Old RV Gas Detector #31011,100dB Loud Alarm,12V DC for Motorhome Trave",
     "type": "should_test",
@@ -9977,17 +9966,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH8PS5SP",
-    "title": "RV Tank Heater Pad 12V/13.5V",
-    "type": "should_test",
-    "score": 64.0,
-    "price": 49.99,
-    "bsr": 309292,
-    "image_url": "https://m.media-amazon.com/images/I/71t7vBhUV7L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH8PS5SP",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGFV771V",
     "title": "12&quot; x 18&quot; RV Tank Heater Pad 2PCS, RV Holding Tank Heater Pad up to 50Gals",
     "type": "should_test",
@@ -10175,17 +10153,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC2TR9TB",
-    "title": "Air Dryer for Boat RV,Storage Room,Small RV Boat Dehumidifier Ship Dryer",
-    "type": "should_test",
-    "score": 63.7,
-    "price": 48.59,
-    "bsr": 27656,
-    "image_url": "https://m.media-amazon.com/images/I/61-Ej3X+mJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC2TR9TB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB4NGJ54",
     "title": "Hitch Step 2 Inch Receiver 4-Position Adjustable Height, Adjustable Heavy Duty 2 Step Folded Dog Stairs Bumper Step for Pickup Truck, RV, Trailer, SUV",
     "type": "should_test",
@@ -10370,6 +10337,17 @@
     "bsr": 54957,
     "image_url": "https://m.media-amazon.com/images/I/61FrlgtTz-L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H418JLC8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC2TR9TB",
+    "title": "Air Dryer for Boat RV,Storage Room,Small RV Boat Dehumidifier Ship Dryer | Ship Dryer to Dry and Warm Air Circulator for Encl",
+    "type": "should_test",
+    "score": 63.25,
+    "price": 48.59,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61-Ej3X+mJL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC2TR9TB",
     "walmart_url": null
   },
   {
@@ -12988,6 +12966,17 @@
     "bsr": 4624611,
     "image_url": "https://m.media-amazon.com/images/I/710gGcKP6eL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0D384SKVG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8MX6JCT",
+    "title": "RddenIy Attic Fan Cover with Velcro Strips for Vents, Whole House Fan Cover for Ceiling, Attic, RV, Garage, Reflective, Therm",
+    "type": "should_test",
+    "score": 60.5,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+Nq9CwbBL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8MX6JCT",
     "walmart_url": null
   },
   {
@@ -18315,6 +18304,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDSKLY74",
+    "title": "LUHLEE Rechargeable Ceiling Light, Motion Sensor Magnetic Interior RV Light | 1s Magnetic on rv interior ,usb chargeable ,rem",
+    "type": "candidate",
+    "score": 60.75,
+    "price": 39.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/711WVsGJFlL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSKLY74",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHRTWPXN",
     "title": "RV Fiberglass Gloss Oil Shine Restorer, 100ML RV Oxidation Remover (1)",
     "type": "candidate",
@@ -18587,17 +18587,6 @@
     "bsr": 555433,
     "image_url": "https://m.media-amazon.com/images/I/81tGkkHm-2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HB4L61VG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8J84XDG",
-    "title": "Keiurot Truck Bed Lights Motion Sensor for RV Pickup Camper White 2Pack",
-    "type": "candidate",
-    "score": 59.75,
-    "price": 25.89,
-    "bsr": 51531,
-    "image_url": "https://m.media-amazon.com/images/I/710PKWDYOqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8J84XDG",
     "walmart_url": null
   },
   {
@@ -19030,17 +19019,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8MX6JCT",
-    "title": "RddenIy Attic Fan Cover with Velcro Strips for Vents, Whole House Fan Cover for Ceiling, Attic, RV, Garage, Reflective, Therm",
-    "type": "candidate",
-    "score": 58.2,
-    "price": 21.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+Nq9CwbBL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8MX6JCT",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GZ31QS83",
     "title": "Shower Head,Chrome Finish 1/2&#x27;&#x27; Connector with Start/Stop Function, for RV, Boat and Outdoor Use",
     "type": "candidate",
@@ -19247,17 +19225,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61rAlOZSuyL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCBRK8GM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8SLZGNW",
-    "title": "RV Tension Rods, Adjustable Cabinet Rods 16-27.5 in, 6 Pack",
-    "type": "candidate",
-    "score": 57.75,
-    "price": 14.44,
-    "bsr": 36268,
-    "image_url": "https://m.media-amazon.com/images/I/51aXdLYW54L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8SLZGNW",
     "walmart_url": null
   },
   {
@@ -20713,6 +20680,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8J84XDG",
+    "title": "Keiurot Truck Bed Lights Motion Sensor for RV Pickup Camper White 2Pack | 2 Modes Wireless 1500mAh Battery Rechargeable for C",
+    "type": "candidate",
+    "score": 54.75,
+    "price": 25.89,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/710PKWDYOqL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8J84XDG",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HQ6PZSWL",
     "title": "Heavy Duty RV Roof Cover, Waterproof UV Resistant Camper Top Cover (Black,37.73 × 9.84 ft)",
     "type": "candidate",
@@ -21150,17 +21128,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61udIchncxL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7X7RCX1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HS75M3F1",
-    "title": "Car Air Mattress for SUV Truck Back Seat,Camping Bed with Pump &amp; 2 Pillows",
-    "type": "candidate",
-    "score": 54.5,
-    "price": 49.99,
-    "bsr": 30454,
-    "image_url": "https://m.media-amazon.com/images/I/71q0B6xo+-L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS75M3F1",
     "walmart_url": null
   },
   {
@@ -21956,6 +21923,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HS75M3F1",
+    "title": "Car Air Mattress for SUV Truck Back Seat,Camping Bed with Pump &amp; 2 Pillows | Thickened SUV Car Air Mattress,Inflatable Truck",
+    "type": "candidate",
+    "score": 53.25,
+    "price": 49.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71q0B6xo+-L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS75M3F1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4YWY1GW",
     "title": "RV Magnetic Screen Door Curtains, RV Bug Screen Door Mesh, 33&quot;W x 75&quot;H | Heavy Duty Fiberglass Mesh for RV Camper Travel Trai",
     "type": "candidate",
@@ -22583,17 +22561,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH7JV2QT",
-    "title": "2 Pack Collapsible Wash Basin Set, Foldable Portable Basins",
-    "type": "candidate",
-    "score": 52.5,
-    "price": 11.95,
-    "bsr": 43297,
-    "image_url": "https://m.media-amazon.com/images/I/51UwTqonuHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH7JV2QT",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HP9MK4TR",
     "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable",
     "type": "candidate",
@@ -22602,6 +22569,17 @@
     "bsr": 57967,
     "image_url": "https://m.media-amazon.com/images/I/51ZOps8bgcL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HP9MK4TR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8SLZGNW",
+    "title": "Kadrama RV Tension Rods, Adjustable Cabinet Rods 16-27.5 in, 6 Pack | Non-Slip Rubber Ends, Tool-Free Setup, Metal Constructi",
+    "type": "candidate",
+    "score": 52.25,
+    "price": 16.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51aXdLYW54L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8SLZGNW",
     "walmart_url": null
   },
   {
@@ -23100,6 +23078,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHMXGNW4",
+    "title": "14&quot; x 14&quot; Roof Vent Cover Camper RV Trailer Wedge Style Replacement",
+    "type": "candidate",
+    "score": 52.0,
+    "price": 75.88,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51P6REjhzLL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHMXGNW4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7HD1FYS",
     "title": "RV Step Covers, 19 x 7.5 Inch, 4 Pack, Black",
     "type": "candidate",
@@ -23119,6 +23108,17 @@
     "bsr": 32101,
     "image_url": "https://m.media-amazon.com/images/I/71u1YLuBDVL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDW21X5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH7JV2QT",
+    "title": "Alaboom 2 Pack Collapsible Wash Basin Set, Foldable Portable Basins | Space Saving Plastic Dishwasher for Garden Camping, Fis",
+    "type": "candidate",
+    "score": 51.75,
+    "price": 11.95,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51UwTqonuHL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH7JV2QT",
     "walmart_url": null
   },
   {
@@ -24717,17 +24717,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9YTXKCR",
-    "title": "RV Door Holder 5 Pack, Camper Baggage Door Catch for Trailer, White",
-    "type": "candidate",
-    "score": 50.25,
-    "price": 9.99,
-    "bsr": 60699,
-    "image_url": "https://m.media-amazon.com/images/I/61r8vE-HpiL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9YTXKCR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHDQZ8Y8",
     "title": "Heavy Duty RV Roof Cover, Waterproof &amp; UV Resistant, Fits 24ft to 26ft RVs | 420D Oxford Cloth RV Roof Cover for 5th Wheel, C",
     "type": "candidate",
@@ -25341,6 +25330,17 @@
     "bsr": 367203,
     "image_url": "https://m.media-amazon.com/images/I/71P+xMXB5FL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDYV6WS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9WQGV28",
+    "title": "FOCSPROD Update Adhesive RV Shower Corner Storage Bar, 2 Pack | Stainless Steel RV Storage Organization Corner Bar, RV Shower",
+    "type": "candidate",
+    "score": 49.75,
+    "price": 9.49,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/612uQ+CNKrL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9WQGV28",
     "walmart_url": null
   },
   {
@@ -26895,6 +26895,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9YTXKCR",
+    "title": "Kadrama RV Door Holder 5 Pack, Camper Baggage Door Catch for Trailer, White | Spring Loaded ABS Design, Includes Mounting Scr",
+    "type": "candidate",
+    "score": 48.5,
+    "price": 9.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61r8vE-HpiL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9YTXKCR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJQ7MG91",
     "title": "KES 18/8 Stainless Steel Mobile Home Tub Faucet with Diverter 8 in, Chrome | No Leak All Metal RV Bathtub Faucet High-Flow Tu",
     "type": "candidate",
@@ -28380,6 +28391,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H5QN71XG",
+    "title": "Qeykizy 4 Inch T-Style RV Door Holder, 304 Stainless Steel RV Door Latch | Door Holder Catch for RV, Camper, Travel Trailer,",
+    "type": "candidate",
+    "score": 47.75,
+    "price": 6.98,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71eXi1p5cxL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H5QN71XG",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H97B19GX",
     "title": "Cididu 2Pcs Trailer Hitch Storage Bracket, 2 in Hitch Holder for Truck Bed",
     "type": "candidate",
@@ -29194,6 +29216,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGD94DPJ",
+    "title": "RV Vent Screen K2035-81, Fit for Dometic Fan-Tastic 6600/8000 | RV Vent Screen Replacement, Fit for Dometic Fan-Tastic 6600/8",
+    "type": "candidate",
+    "score": 47.0,
+    "price": 28.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qyIeTN0qL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGD94DPJ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HG4FZ6DN",
     "title": "BBTO RV Water Inlet Funnel 4.72 Inch Wide Mouth Fresh Water Filler, White | Travel Trailer Essentials Accessories, Quick Fill",
     "type": "candidate",
@@ -29942,17 +29975,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHMXGNW4",
-    "title": "14&quot; x 14&quot; Roof Vent Cover Camper RV Trailer Wedge Style Replacement",
-    "type": "candidate",
-    "score": 46.5,
-    "price": 75.88,
-    "bsr": 312633,
-    "image_url": "https://m.media-amazon.com/images/I/51P6REjhzLL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHMXGNW4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0FW8VDM96",
     "title": "Non-Sag White RV Sealant – 3 Tubes (30.9 oz / 915 mL Total) | Durable, Paintable Seal for RV Sidewalls &amp; Panels | Flexible Bond Prevents Leaks &amp; Cracks",
     "type": "candidate",
@@ -30327,17 +30349,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQ48G3HF",
-    "title": "Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home, 2 Pack",
-    "type": "candidate",
-    "score": 46.25,
-    "price": 48.99,
-    "bsr": 274265,
-    "image_url": "https://m.media-amazon.com/images/I/61nv6krYqYL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H94G7P3K",
     "title": "RV Gate Valve, 3-Inch RV Waste Valve, RV Dump Valve with Bayonet Adapter | RV Black Tank Valve Fits 3 inch RV Sewer Hose Fitt",
     "type": "candidate",
@@ -30687,6 +30698,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61tzAXTYu+L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQCHYVLR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9496C1F",
+    "title": "MREEGS 7&quot;RV AC Vent Covers, Ceiling Grilles with Rotatable Louvers 2 Pack | Round Ceiling Air Vent Port, Adjustable Rotate Lo",
+    "type": "candidate",
+    "score": 45.9,
+    "price": 18.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61IDXPG3D5L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9496C1F",
     "walmart_url": null
   },
   {
@@ -31083,17 +31105,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61cIZOjTz0L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H1KRVXBJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9496C1F",
-    "title": "7&quot;RV AC Vent Covers, Ceiling Grilles with Rotatable Louvers 2 Pack",
-    "type": "candidate",
-    "score": 45.5,
-    "price": 18.99,
-    "bsr": 292793,
-    "image_url": "https://m.media-amazon.com/images/I/61IDXPG3D5L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9496C1F",
     "walmart_url": null
   },
   {
@@ -31732,17 +31743,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61alT9pXiGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6PG67D",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGD94DPJ",
-    "title": "RV Vent Screen K2035-81, Fit for Dometic Fan-Tastic 6600/8000 | RV Vent Screen Replacement, Fit for Dometic Fan-Tastic 6600/8",
-    "type": "candidate",
-    "score": 44.9,
-    "price": 28.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qyIeTN0qL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGD94DPJ",
     "walmart_url": null
   },
   {
@@ -32502,17 +32502,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51gMbUxNrbL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HTBSCHR9",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H5QN71XG",
-    "title": "4 Inch T-Style RV Door Holder, 304 Stainless Steel RV Door Latch",
-    "type": "candidate",
-    "score": 44.25,
-    "price": 6.98,
-    "bsr": 36252,
-    "image_url": "https://m.media-amazon.com/images/I/71eXi1p5cxL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H5QN71XG",
     "walmart_url": null
   },
   {
@@ -42028,6 +42017,17 @@
     "bsr": 512349,
     "image_url": "https://m.media-amazon.com/images/I/71AjquxSxdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ7CNC9K",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQ48G3HF",
+    "title": "RPOMU Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home,",
+    "type": "candidate",
+    "score": 30.7,
+    "price": 48.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61nv6krYqYL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
     "walmart_url": null
   },
   {
