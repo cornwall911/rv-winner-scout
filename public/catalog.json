@@ -616,17 +616,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJP6P2C",
-    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
-    "type": "winner",
-    "score": 89.2,
-    "price": 269.99,
-    "bsr": 74255,
-    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC6MSXG6",
     "title": "WIPPRO Diesel Heater 8KW, 12V 24V 110V All-in-One,2Gal Portable Diesel Air Heater with LCD Switch &amp; Remote Control for Car RV",
     "type": "winner",
@@ -880,17 +869,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HB952XS2",
-    "title": "4 Air Outlet Ducts Diesel Heater for Garage, RV, Tent Camping,",
-    "type": "winner",
-    "score": 88.2,
-    "price": 127.0,
-    "bsr": 113233,
-    "image_url": "https://m.media-amazon.com/images/I/71w5RkZikfL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HB952XS2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBQG8J4Z",
     "title": "Magnetic Solar Wireless Backup Camera for Car, 7&quot; 1080P Monitor",
     "type": "winner",
@@ -998,6 +976,17 @@
     "bsr": 395613,
     "image_url": "https://m.media-amazon.com/images/I/61QM7Ogc1eL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMHG3WLR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKJP6P2C",
+    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater | Smart LCD, Remote &amp; Bluetooth APP Control, For RVs, Campe",
+    "type": "winner",
+    "score": 87.35,
+    "price": 239.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/710bvaXZaoL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
     "walmart_url": null
   },
   {
@@ -1240,6 +1229,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51FhXyxFjxL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQMPND1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HB952XS2",
+    "title": "ICECOSMOS 4 Air Outlet Ducts Diesel Heater for Garage, RV, Tent Camping, | 12V &amp;110-120Volt 15000BTU Heating Capacity for Ten",
+    "type": "winner",
+    "score": 84.5,
+    "price": 127.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71w5RkZikfL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HB952XS2",
     "walmart_url": null
   },
   {
@@ -1724,6 +1724,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71JzpXmV7KL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H1V6PQH6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRV3R6SK",
+    "title": "Magnetic Diesel Heater Wall Pass Through, 75mm Duct Port for Camper | Snap On and Off in Seconds, Four-Piece Set, Screws Incl",
+    "type": "winner",
+    "score": 82.95,
+    "price": 29.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71L-MFiJ2rL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRV3R6SK",
     "walmart_url": null
   },
   {
@@ -3594,17 +3605,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81lozsfy08L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ7K2HS7",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRV3R6SK",
-    "title": "Magnetic Diesel Heater Wall Pass Through, 75mm Duct Port for Camper",
-    "type": "should_test",
-    "score": 78.65,
-    "price": 29.99,
-    "bsr": 152140,
-    "image_url": "https://m.media-amazon.com/images/I/71L-MFiJ2rL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRV3R6SK",
     "walmart_url": null
   },
   {
@@ -7799,6 +7799,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGF73NJ3",
+    "title": "2Pack RV Tank Heater Pads with Automatic Thermostat,17.9 x 11.8in,120V | Self-Adhesive RV Holding Tank Heater with 2 Tape Rol",
+    "type": "should_test",
+    "score": 67.6,
+    "price": 29.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61BJtVbp-CL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF73NJ3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKJPH219",
     "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Camera Rain Shield",
     "type": "should_test",
@@ -9053,6 +9064,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPG6ZTZ5",
+    "title": "Leafgreen Solutions LLC Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Du",
+    "type": "should_test",
+    "score": 65.25,
+    "price": 34.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MIb1lEUhL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5C8CTKL",
     "title": "Caravan Awning Draught Skirt 4m | For Camper Motorhome, Deep With Wheel Arch Covers, Includes Suckers, Motorhome Draft Camper",
     "type": "should_test",
@@ -9853,17 +9875,6 @@
     "bsr": 43266,
     "image_url": "https://m.media-amazon.com/images/I/81-wpypYixL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9XTCRTB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGF73NJ3",
-    "title": "2Pack RV Tank Heater Pads with Automatic Thermostat,17.9 x 11.8in,120V",
-    "type": "should_test",
-    "score": 64.0,
-    "price": 29.99,
-    "bsr": 132171,
-    "image_url": "https://m.media-amazon.com/images/I/61BJtVbp-CL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF73NJ3",
     "walmart_url": null
   },
   {
@@ -12177,6 +12188,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPTCVMR9",
+    "title": "400W Bilge Heater for Boats, RVs &amp; Campers, Automatic Freeze Protection | 40°F On / 55°F Off Automatic Thermostat,3-Color LED",
+    "type": "should_test",
+    "score": 61.65,
+    "price": 129.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Gl6OuiGXL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPTCVMR9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HT9L17TV",
     "title": "Heavy Duty RV Roof Cover - Waterproof Top Only Tarp for Travel Trailer",
     "type": "should_test",
@@ -12680,17 +12702,6 @@
     "bsr": 57118,
     "image_url": "https://m.media-amazon.com/images/I/71Q9S7CP1rL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKVYP3BJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPTCVMR9",
-    "title": "400W Bilge Heater for Boats, RVs &amp; Campers, Automatic Freeze Protection",
-    "type": "should_test",
-    "score": 60.9,
-    "price": 129.99,
-    "bsr": 120878,
-    "image_url": "https://m.media-amazon.com/images/I/71Gl6OuiGXL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPTCVMR9",
     "walmart_url": null
   },
   {
@@ -18755,6 +18766,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNJVKNS3",
+    "title": "RV Furnace Vent Screen 2 Pack, 2.8″ Round Vent, C-Hook Lock",
+    "type": "candidate",
+    "score": 59.0,
+    "price": 14.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71FCS5HZm9L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNJVKNS3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDSRCFMX",
     "title": "Furnimart Power Recliner Chair for Adults with 360°Swivel Casters, Small Electric Recliners for Small Spaces, Nursery Glider with Padded Armrest, Side Pocket, Faux Fur Brown",
     "type": "candidate",
@@ -19390,17 +19412,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MVBF+KHkL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCNMLDD9",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNJVKNS3",
-    "title": "RV Furnace Vent Screen 2 Pack, 2.8″ Round Vent, C-Hook Lock",
-    "type": "candidate",
-    "score": 57.25,
-    "price": 14.99,
-    "bsr": 69773,
-    "image_url": "https://m.media-amazon.com/images/I/71WH5dBvieL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNJVKNS3",
     "walmart_url": null
   },
   {
@@ -35618,6 +35629,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKWJGD3",
+    "title": "HUAREW RV Roof Vent Operator Assembly with Knob and Screw, Gray | Compatible with V2119, V2092 and V2128, For 14&quot; x 14&quot; Stand",
+    "type": "candidate",
+    "score": 41.0,
+    "price": 15.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51ChbqpBc+L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHM2VFVC",
     "title": "Diesel Heater Exhaust &amp; Fuel Pipe Kit 24mm Thru Hull 650mm Standpipe",
     "type": "candidate",
@@ -37004,17 +37026,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGKWJGD3",
-    "title": "RV Roof Vent Operator Assembly with Knob and Screw, Gray",
-    "type": "candidate",
-    "score": 39.25,
-    "price": 15.99,
-    "bsr": 120568,
-    "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8SNQG6S",
     "title": "3 Pack RV Waste Valve Handle Replacement, Valve Extension Rod RV Tank Pull | RV Sewer Valve Handle Replacement for RV Dump Va",
     "type": "candidate",
@@ -37430,6 +37441,17 @@
     "bsr": 56722,
     "image_url": "https://m.media-amazon.com/images/I/71yGNyaF9mL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7C1TRZD",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HG4L1MR6",
+    "title": "Airtaxi 5.8 in RV Roof Vent Garnish Trim Ring for 14 x 14 in Vents, White | White Modular Design, Simple assembly required be",
+    "type": "candidate",
+    "score": 38.5,
+    "price": 29.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/41J3+LZaJIL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG4L1MR6",
     "walmart_url": null
   },
   {
@@ -40700,17 +40722,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HG4L1MR6",
-    "title": "5.8 in RV Roof Vent Garnish Trim Ring for 14 x 14 in Vents, White",
-    "type": "candidate",
-    "score": 32.75,
-    "price": 29.99,
-    "bsr": 157509,
-    "image_url": "https://m.media-amazon.com/images/I/41J3+LZaJIL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG4L1MR6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H4KH4579",
     "title": "GENTERUN RV Screen Door Slide Replacement Black Plastic 7193291 Motorhome",
     "type": "candidate",
@@ -43029,17 +43040,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61tgFmOgkPL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHNLPVWX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPG6ZTZ5",
-    "title": "Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Duct Vent - High Temp",
-    "type": "candidate",
-    "score": 28.0,
-    "price": 34.99,
-    "bsr": 100075,
-    "image_url": "https://m.media-amazon.com/images/I/71MIb1lEUhL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
     "walmart_url": null
   },
   {
