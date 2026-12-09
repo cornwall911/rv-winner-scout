@@ -1017,7 +1017,7 @@
     "type": "winner",
     "score": 87.25,
     "price": 71.29,
-    "bsr": 6633,
+    "bsr": 6080,
     "image_url": "https://m.media-amazon.com/images/I/71RBYn+DAaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ4Y7GZB",
     "walmart_url": null
@@ -31215,6 +31215,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61a48qunJxL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8S141B5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H6YFG7HK",
+    "title": "RV Short King Bed Sheet Set, 72&quot; x 75&quot; - RV Short King Sheets - Light Grey",
+    "type": "candidate",
+    "score": 45.5,
+    "price": 39.99,
+    "bsr": 5943,
+    "image_url": "https://m.media-amazon.com/images/I/51Rlapiyp0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6YFG7HK",
     "walmart_url": null
   },
   {
