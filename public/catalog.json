@@ -2365,6 +2365,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKG7BXY5",
+    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
+    "type": "winner",
+    "score": 81.75,
+    "price": 32.99,
+    "bsr": 5787,
+    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGKL8DLL",
     "title": "350W Pure Sine Wave Inverter for Ryobi 18V Battery, 4-Bay",
     "type": "winner",
@@ -3839,17 +3850,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLSH5GWK",
-    "title": "EF ECOFLOW 3072Wh DELTA 3000 Gen4 Portable Power Station, 3600W AC Output",
-    "type": "should_test",
-    "score": 78.25,
-    "price": 1299.0,
-    "bsr": 4750,
-    "image_url": "https://m.media-amazon.com/images/I/617+1969uzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSH5GWK",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYS6SKR6",
     "title": "Sporthfish RV Skylight Insulator 14&quot;x22&quot;x3&quot; for Roof Vents Skylights 1PCS | Skylight Shade for Most Motorhome Camper Trailer",
     "type": "should_test",
@@ -4075,7 +4075,7 @@
     "type": "should_test",
     "score": 77.65,
     "price": 229.0,
-    "bsr": 2247,
+    "bsr": 2563,
     "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
@@ -4232,17 +4232,6 @@
     "bsr": 22062,
     "image_url": "https://m.media-amazon.com/images/I/710ZXi8pelL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6NW8H7",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9RWG765",
-    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
-    "type": "should_test",
-    "score": 77.3,
-    "price": 227.99,
-    "bsr": 2118,
-    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
     "walmart_url": null
   },
   {
@@ -4642,17 +4631,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMJ527CS",
-    "title": "BLUETTI Elite 30 Mini Portable Power Station 288Wh 300W LFP Solar Generator",
-    "type": "should_test",
-    "score": 76.15,
-    "price": 239.97,
-    "bsr": 5625,
-    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYVSHS5R",
     "title": "PAULINN RV Screen Door Protector for Dogs, Adjusts from 16.5 to 30.5 inch, Adjustable Camper Screen Door Guard w/Screw Mount,",
     "type": "should_test",
@@ -4870,17 +4848,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81v8n8USmgL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK82GM7B",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKG7BXY5",
-    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
-    "type": "should_test",
-    "score": 75.75,
-    "price": 32.99,
-    "bsr": 5840,
-    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -5412,6 +5379,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMJ527CS",
+    "title": "BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator",
+    "type": "should_test",
+    "score": 74.45,
+    "price": 239.97,
+    "bsr": 1592,
+    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4W8F84N",
     "title": "FOSSiBOT F1800 Portable Power Station 1800W (3600W Surge), 1024Wh Solar Generator with LiFePO4 Battery, 10ms Seamless UPS, Pu",
     "type": "should_test",
@@ -5431,6 +5409,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Tyw60XZUL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ5ZWHXV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9RWG765",
+    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
+    "type": "should_test",
+    "score": 74.25,
+    "price": 203.98,
+    "bsr": 2198,
+    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
     "walmart_url": null
   },
   {
@@ -6157,6 +6146,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/612n2mjJK9L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDSVXQTG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLSH5GWK",
+    "title": "EF ECOFLOW 3072Wh DELTA 3000 Gen4 Portable Power Station, 3600W AC Output",
+    "type": "should_test",
+    "score": 71.8,
+    "price": 1499.0,
+    "bsr": 4684,
+    "image_url": "https://m.media-amazon.com/images/I/617+1969uzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSH5GWK",
     "walmart_url": null
   },
   {
@@ -8019,17 +8019,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0GV1VFMJH",
-    "title": "300W Portable Power Station, 192Wh Small Generator Surge 600W",
-    "type": "should_test",
-    "score": 67.3,
-    "price": 119.99,
-    "bsr": 2101,
-    "image_url": "https://m.media-amazon.com/images/I/61Ua3cehDBL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GV1VFMJH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7BMRPCL",
     "title": "Wide Aluminum Scissor Stairs, 4 Steps Folding RV Step Ladder | 17&quot; Wide Truck Camper Steps, Anti-Slip Surface, for Mobile Hom",
     "type": "should_test",
@@ -8115,6 +8104,17 @@
     "bsr": 22966,
     "image_url": "https://m.media-amazon.com/images/I/610C90x1OhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZLHBWK1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0GV1VFMJH",
+    "title": "300W Portable Power Station, 192Wh Small Generator Surge 600W",
+    "type": "should_test",
+    "score": 67.15,
+    "price": 119.99,
+    "bsr": 3110,
+    "image_url": "https://m.media-amazon.com/images/I/61Ua3cehDBL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GV1VFMJH",
     "walmart_url": null
   },
   {
@@ -13626,17 +13626,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61EkTfQ9yBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJQW2DGF",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHLX4QB1",
-    "title": "1000W Power Inverter 12V to 110V/120V，Power Inverters for Vehicles",
-    "type": "should_test",
-    "score": 59.25,
-    "price": 64.99,
-    "bsr": 5000,
-    "image_url": "https://m.media-amazon.com/images/I/81oO-mSlP6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHLX4QB1",
     "walmart_url": null
   },
   {
@@ -19676,6 +19665,17 @@
     "bsr": 194822,
     "image_url": "https://m.media-amazon.com/images/I/61qFQP-kF9L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJWDNDG6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHLX4QB1",
+    "title": "1000W Power Inverter 12V to 110V/120V，Power Inverters for Vehicles",
+    "type": "candidate",
+    "score": 56.7,
+    "price": 64.99,
+    "bsr": 4869,
+    "image_url": "https://m.media-amazon.com/images/I/81oO-mSlP6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHLX4QB1",
     "walmart_url": null
   },
   {
