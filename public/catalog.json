@@ -643,7 +643,7 @@
     "type": "winner",
     "score": 89.2,
     "price": 509.0,
-    "bsr": 335638,
+    "bsr": 351424,
     "image_url": "https://m.media-amazon.com/images/I/6191LRYbfEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H98QYNMZ",
     "walmart_url": null
@@ -690,6 +690,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61m+8KPTgmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9KBN91X",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHWNG3G7",
+    "title": "VEVOR Diesel Heater DC 12 V All-in-One Fast Heating Diesel Air Heater",
+    "type": "winner",
+    "score": 89.0,
+    "price": 108.9,
+    "bsr": 129404,
+    "image_url": "https://m.media-amazon.com/images/I/71lNK1xBj4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHWNG3G7",
     "walmart_url": null
   },
   {
@@ -800,17 +811,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71FJGWvFntL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GWPYYRLC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHWNG3G7",
-    "title": "VEVOR Diesel Heater DC 12 V All-in-One Fast Heating Diesel Air Heater",
-    "type": "winner",
-    "score": 88.7,
-    "price": 108.9,
-    "bsr": 338746,
-    "image_url": "https://m.media-amazon.com/images/I/71lNK1xBj4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHWNG3G7",
     "walmart_url": null
   },
   {
@@ -4972,17 +4972,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H941GS9J",
-    "title": "3 Inch Diesel Heater Hose Kit for Most 5KW &amp; 8KW Diesel Heaters",
-    "type": "should_test",
-    "score": 75.7,
-    "price": 36.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/71Eof7DJaUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H941GS9J",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCGTKJKS",
     "title": "Electric Trailer Dolly 7500Lbs, 48V 800W Super Handy Electric Trailer Dolly",
     "type": "should_test",
@@ -7953,17 +7942,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGF73NJ3",
-    "title": "2Pack RV Tank Heater Pads with Automatic Thermostat,17.9 x 11.8in,120V | Self-Adhesive RV Holding Tank Heater with 2 Tape Rol",
-    "type": "should_test",
-    "score": 67.6,
-    "price": 29.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61BJtVbp-CL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF73NJ3",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8WW7V2K",
     "title": "VEVOR Motorized RV Awning Complete Kit &amp; Sunshade Screen, 18.06FT Electric Retractable RV Awning with Aluminum Alloy Frame &amp; Waterproof Fabric, Outdoor Camping Trailer Awnings Fit Most RVs (18FT Type)",
     "type": "should_test",
@@ -8569,6 +8547,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGF73NJ3",
+    "title": "2Pack RV Tank Heater Pads with Automatic Thermostat,17.9 x 11.8in,120V",
+    "type": "should_test",
+    "score": 66.25,
+    "price": 29.99,
+    "bsr": 122710,
+    "image_url": "https://m.media-amazon.com/images/I/61BJtVbp-CL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF73NJ3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GY7DWKF1",
     "title": "Kintim 4-Layer Filtration RV Water Filter with Cartridge Inspection Window | Replaceable Filter, Anti-Tip Stand, Metal-to-Met",
     "type": "should_test",
@@ -8910,6 +8899,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8MX6JCT",
+    "title": "RddenIy Attic Fan Cover with Velcro Strips for Vents, Whole House Fan Cover for Ceiling, Attic, RV, Garage, Reflective, Therm",
+    "type": "should_test",
+    "score": 65.55,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+Nq9CwbBL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8MX6JCT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GZNRBQ4L",
     "title": "VEVOR RV Water Filter System, 5-Micron 3 Stage Premium RV Water Filtration System with Three Cartridges and 3/4&quot; Fitting for",
     "type": "should_test",
@@ -9083,17 +9083,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61UM-kh9A4L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDJTFYZN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPG6ZTZ5",
-    "title": "Leafgreen Solutions LLC Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Du",
-    "type": "should_test",
-    "score": 65.25,
-    "price": 34.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MIb1lEUhL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
     "walmart_url": null
   },
   {
@@ -9303,17 +9292,6 @@
     "bsr": 30973,
     "image_url": "https://m.media-amazon.com/images/I/7187cFwwl6L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLBLLH6Z",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH8PS5SP",
-    "title": "RV Tank Heater Pad 12V/13.5V | 3 Pack, Built-In Thermostat, 8 mm Insulation, Peel-and-Stick Backing, Fits Holding Tanks up to",
-    "type": "should_test",
-    "score": 65.0,
-    "price": 49.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71t7vBhUV7L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH8PS5SP",
     "walmart_url": null
   },
   {
@@ -10073,6 +10051,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/7167EcnKN7L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJPQXHT3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH8PS5SP",
+    "title": "RV Tank Heater Pad 12V/13.5V",
+    "type": "should_test",
+    "score": 63.75,
+    "price": 49.99,
+    "bsr": 133009,
+    "image_url": "https://m.media-amazon.com/images/I/71t7vBhUV7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH8PS5SP",
     "walmart_url": null
   },
   {
@@ -13024,17 +13013,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8MX6JCT",
-    "title": "RddenIy Attic Fan Cover with Velcro Strips for Vents, Whole House Fan Cover for Ceiling, Attic, RV, Garage, Reflective, Therm",
-    "type": "should_test",
-    "score": 60.5,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+Nq9CwbBL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8MX6JCT",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HT49F7CT",
     "title": "VEVOR Trailer Dolly, 3500 lbs Tongue Weight, Carbon Steel Trailer Mover",
     "type": "should_test",
@@ -13769,6 +13747,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/714eb37CGdL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2YHPGJT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H941GS9J",
+    "title": "3 Inch Diesel Heater Hose Kit for Most 5KW &amp; 8KW Diesel Heaters",
+    "type": "should_test",
+    "score": 59.4,
+    "price": 36.99,
+    "bsr": 126090,
+    "image_url": "https://m.media-amazon.com/images/I/71Eof7DJaUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H941GS9J",
     "walmart_url": null
   },
   {
@@ -23815,6 +23804,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H787YC3G",
+    "title": "RVMATE 6 Inch White RV Vent Fan Blade - 12V D-Shaft RV Vent Motor, Replacement for RV Exhaust Fan/Bathroom Fan/Ceiling Fan/Window Exhaust Fan, Fit RV Trailer Camper Motor Truck (Pack of 2)",
+    "type": "candidate",
+    "score": 51.5,
+    "price": 19.98,
+    "bsr": 326770,
+    "image_url": "https://m.media-amazon.com/images/I/61i-dFFn8nL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H787YC3G",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4GVQQZF",
     "title": "6 Inch RV Bunk Mattress, 34&quot; x 75&quot; RV Mattress Gel Memory Foam, High Density Certified Camper Bunk Mattress for Travel Camper Trailer/Truck/RV, Medium Firm &amp;Removable Cover",
     "type": "candidate",
@@ -27871,17 +27871,6 @@
     "bsr": 67146,
     "image_url": "https://m.media-amazon.com/images/I/71vlfS6PvzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPTF3G3B",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGXT5D5W",
-    "title": "8 Pack Trailer Roof Vent Mounting Kit Replacement",
-    "type": "candidate",
-    "score": 48.25,
-    "price": 18.99,
-    "bsr": 370766,
-    "image_url": "https://m.media-amazon.com/images/I/71I-oQQIGUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGXT5D5W",
     "walmart_url": null
   },
   {
@@ -32505,17 +32494,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMCCQKV1",
-    "title": "Haoguo 500W Boat Engine Compartment Heater, 40°F ON/50°F OFF, Yellow",
-    "type": "candidate",
-    "score": 44.5,
-    "price": 139.99,
-    "bsr": 107647,
-    "image_url": "https://m.media-amazon.com/images/I/61BjwkIfAOL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMCCQKV1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJZS6GST",
     "title": "RV Sewer Hose P-Trap Holder for 3-Inch Sewer Hoses, Detachable Drain Hose Support with Storage Bag, Compact RV Sewer Hose Acc",
     "type": "candidate",
@@ -32901,6 +32879,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMCCQKV1",
+    "title": "Haoguo 500W Boat Engine Compartment Heater, 40°F ON/50°F OFF, Yellow",
+    "type": "candidate",
+    "score": 44.0,
+    "price": 139.99,
+    "bsr": 332345,
+    "image_url": "https://m.media-amazon.com/images/I/61BjwkIfAOL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCCQKV1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJPHV73J",
     "title": "KDUJKSO RV Slide Out Rack and Pinion Magnetic Guard Cover Baffle,1.77In Opening (Grey)",
     "type": "candidate",
@@ -33132,17 +33121,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLW7R38C",
-    "title": "Aluminum RV Camper Floor Vent Cover Register, 2&quot; x 10&quot;, Beige",
-    "type": "candidate",
-    "score": 44.0,
-    "price": 19.99,
-    "bsr": 478629,
-    "image_url": "https://m.media-amazon.com/images/I/61nSbdyVZxL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLW7R38C",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6FJXGWF",
     "title": "12PCS Tarp Clips, Heavy Duty Lock Grip Tarp Clamps, Plastic Grip Clips",
     "type": "candidate",
@@ -33184,6 +33162,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81NrB16cufL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKHRDZQQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGXT5D5W",
+    "title": "8 Pack Trailer Roof Vent Mounting Kit Replacement",
+    "type": "candidate",
+    "score": 43.9,
+    "price": 18.99,
+    "bsr": 285696,
+    "image_url": "https://m.media-amazon.com/images/I/71I-oQQIGUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGXT5D5W",
     "walmart_url": null
   },
   {
@@ -33462,6 +33451,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG1KLMBW",
+    "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
+    "type": "candidate",
+    "score": 43.75,
+    "price": 125.99,
+    "bsr": 331535,
+    "image_url": "https://m.media-amazon.com/images/I/612wgaBot2L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG1KLMBW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H45VKJ5K",
     "title": "ProCamp 3&quot; RV Sewer Cap with Tether | Waste Valve Dump Cap Cover | Replacement 3&quot; waste valve dump cap with tether strap; fit",
     "type": "candidate",
@@ -33539,6 +33539,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLW7R38C",
+    "title": "Aluminum RV Camper Floor Vent Cover Register, 2&quot; x 10&quot;, Beige",
+    "type": "candidate",
+    "score": 43.5,
+    "price": 18.99,
+    "bsr": 265318,
+    "image_url": "https://m.media-amazon.com/images/I/61nSbdyVZxL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLW7R38C",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBV9CBQY",
     "title": "AccEncyc 2Pcs Racing Fuel Jug Hose and Cap Kit with 1Pcs Hose Benders Clear",
     "type": "candidate",
@@ -33547,17 +33558,6 @@
     "bsr": 77475,
     "image_url": "https://m.media-amazon.com/images/I/61eI+Z-LghL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBV9CBQY",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG1KLMBW",
-    "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 129.99,
-    "bsr": 337061,
-    "image_url": "https://m.media-amazon.com/images/I/612wgaBot2L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG1KLMBW",
     "walmart_url": null
   },
   {
@@ -34067,6 +34067,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9S59BVS",
+    "title": "10A20281K1 Roof Vent Lid Lift Gear Operator Mechanism for MaxxAir Vent Fan",
+    "type": "candidate",
+    "score": 43.25,
+    "price": 18.99,
+    "bsr": 304058,
+    "image_url": "https://m.media-amazon.com/images/I/71qt7X8s6sL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9S59BVS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGK55437",
     "title": "DripCraft 3 Inch RV Sewer Termination Cap Fits Valterra T1020, Leak and Odor Proof Waste Valve Cap with Rubber Gasket and Tet",
     "type": "candidate",
@@ -34309,6 +34320,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHKW7M2M",
+    "title": "VEVOR Boat Engine Compartment Heater 800W Bilge Heater Fit Boats Up to 35FT",
+    "type": "candidate",
+    "score": 43.0,
+    "price": 180.9,
+    "bsr": 316280,
+    "image_url": "https://m.media-amazon.com/images/I/71tFTodnoCL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHKW7M2M",
+    "walmart_url": null
+  },
+  {
     "asin": "B075XJ11K9",
     "title": "Kohree 320 Lumen LED RV Exterior Porch Light | 12V DC, Clear and Amber Lenses Included, No Switch, Replacement Light for RVs,",
     "type": "candidate",
@@ -34537,17 +34559,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61kDU7RyWxL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLN8MD6X",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHKW7M2M",
-    "title": "VEVOR Boat Engine Compartment Heater 800W Bilge Heater Fit Boats Up to 35FT",
-    "type": "candidate",
-    "score": 42.5,
-    "price": 180.9,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/71tFTodnoCL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHKW7M2M",
     "walmart_url": null
   },
   {
@@ -35945,17 +35956,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/715Z-4oWy5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK3NWSQG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGKWJGD3",
-    "title": "HUAREW RV Roof Vent Operator Assembly with Knob and Screw, Gray | Compatible with V2119, V2092 and V2128, For 14&quot; x 14&quot; Stand",
-    "type": "candidate",
-    "score": 41.0,
-    "price": 15.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51ChbqpBc+L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
     "walmart_url": null
   },
   {
@@ -37576,17 +37576,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGFPYPS2",
-    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Compatible with Ventadome",
-    "type": "candidate",
-    "score": 38.75,
-    "price": 23.98,
-    "bsr": 134928,
-    "image_url": "https://m.media-amazon.com/images/I/61S3NGYfeRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGFPYPS2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJQ35B25",
     "title": "2 Inch x 90 FT Double Sided Butyl Sealant Tape",
     "type": "candidate",
@@ -39017,17 +39006,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9S59BVS",
-    "title": "10A20281K1 Roof Vent Lid Lift Gear Operator Mechanism for MaxxAir Vent Fan",
-    "type": "candidate",
-    "score": 36.25,
-    "price": 18.99,
-    "bsr": 469785,
-    "image_url": "https://m.media-amazon.com/images/I/71qt7X8s6sL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9S59BVS",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGFV118J",
     "title": "R001832 060744001 Awning Arm Motor Fits for Carefree of Colorado Compass,Longitude &amp; Altitude Awnings Replace 060744-001，RV A",
     "type": "candidate",
@@ -39663,17 +39641,6 @@
     "bsr": 422904,
     "image_url": "https://m.media-amazon.com/images/I/71mDPW2gvvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCYDD33Z",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKRFTZ85",
-    "title": "Car Heater Plug in Cigarette Lighter 12V 200W Windshield Defroster Defogger",
-    "type": "candidate",
-    "score": 35.0,
-    "price": 25.99,
-    "bsr": 128685,
-    "image_url": "https://m.media-amazon.com/images/I/71n2MTk69YL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKRFTZ85",
     "walmart_url": null
   },
   {
@@ -40920,6 +40887,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKWJGD3",
+    "title": "RV Roof Vent Operator Assembly with Knob and Screw, Gray",
+    "type": "candidate",
+    "score": 33.0,
+    "price": 15.99,
+    "bsr": 298388,
+    "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HLKF7XJN",
     "title": "RV Roof Vent Operator Assembly with 1 Knob and 3 Screw, Gray",
     "type": "candidate",
@@ -40950,17 +40928,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/614w4tf+YoL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8MW7BHC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ1QKKP5",
-    "title": "12V Flame Sensor Fit for Aqua-HOT Hydro-HOT Webasto Burner Heater Heads",
-    "type": "candidate",
-    "score": 33.0,
-    "price": 41.99,
-    "bsr": 341965,
-    "image_url": "https://m.media-amazon.com/images/I/51dejhXLXzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ1QKKP5",
     "walmart_url": null
   },
   {
@@ -41360,17 +41327,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLGFDBWR",
-    "title": "RV Camper Roof Vent Operator Vents Crank Replacement Part  with Knob 1PCS",
-    "type": "candidate",
-    "score": 32.5,
-    "price": 16.98,
-    "bsr": 382572,
-    "image_url": "https://m.media-amazon.com/images/I/518bqUrwPaL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLGFDBWR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGDRP5QZ",
     "title": "Waste Ball Kit 34117,RV Toilet Parts for Thetford Aqua Magic RV Toilet | RV Waste Ball Kit for Style II,Style Lite,Style Plus",
     "type": "candidate",
@@ -41412,6 +41368,28 @@
     "bsr": 224061,
     "image_url": "https://m.media-amazon.com/images/I/71VNRndCHSL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8XSY5CN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLGFDBWR",
+    "title": "RV Camper Roof Vent Operator Vents Crank Replacement Part  with Knob 1PCS",
+    "type": "candidate",
+    "score": 32.3,
+    "price": 16.98,
+    "bsr": 287478,
+    "image_url": "https://m.media-amazon.com/images/I/518bqUrwPaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLGFDBWR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKRFTZ85",
+    "title": "Car Heater Plug in Cigarette Lighter 12V 200W Windshield Defroster Defogger",
+    "type": "candidate",
+    "score": 32.25,
+    "price": 25.99,
+    "bsr": 302375,
+    "image_url": "https://m.media-amazon.com/images/I/71n2MTk69YL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKRFTZ85",
     "walmart_url": null
   },
   {
@@ -41998,6 +41976,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ1QKKP5",
+    "title": "12V Flame Sensor Fit for Aqua-HOT Hydro-HOT Webasto Burner Heater Heads",
+    "type": "candidate",
+    "score": 31.5,
+    "price": 41.99,
+    "bsr": 266133,
+    "image_url": "https://m.media-amazon.com/images/I/51dejhXLXzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ1QKKP5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHJNYC5Z",
     "title": "OLYCRAFT 10.9 Yard Black Marine Vinyl Upholstery Trim for DIY Project",
     "type": "candidate",
@@ -42182,6 +42171,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71tmvjN6T4L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9Y762LH",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGFPYPS2",
+    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Compatible with Ventadome",
+    "type": "candidate",
+    "score": 31.25,
+    "price": 23.98,
+    "bsr": 124449,
+    "image_url": "https://m.media-amazon.com/images/I/61S3NGYfeRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGFPYPS2",
     "walmart_url": null
   },
   {
@@ -43172,6 +43172,17 @@
     "bsr": 585430,
     "image_url": "https://m.media-amazon.com/images/I/61H-aWB3-WL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGF1JGKP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPG6ZTZ5",
+    "title": "Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Duct Vent - High Temp",
+    "type": "candidate",
+    "score": 29.5,
+    "price": 34.99,
+    "bsr": 126466,
+    "image_url": "https://m.media-amazon.com/images/I/71MIb1lEUhL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
     "walmart_url": null
   },
   {
