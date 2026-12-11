@@ -407,17 +407,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HB952XS2",
-    "title": "4 Air Outlet Ducts Diesel Heater for Garage, RV, Tent Camping,",
-    "type": "winner",
-    "score": 89.65,
-    "price": 127.0,
-    "bsr": 122919,
-    "image_url": "https://m.media-amazon.com/images/I/71w5RkZikfL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HB952XS2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGG2P8PV",
     "title": "AUTO-VOX Solar Wireless Backup Camera: 7.2&quot; Split Screen Dual Camera System",
     "type": "winner",
@@ -808,7 +797,7 @@
     "type": "winner",
     "score": 88.85,
     "price": 99.99,
-    "bsr": 112964,
+    "bsr": 107861,
     "image_url": "https://m.media-amazon.com/images/I/61Fl1DvaXbL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKYXJH9L",
     "walmart_url": null
@@ -902,6 +891,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HB952XS2",
+    "title": "4 Air Outlet Ducts Diesel Heater for Garage, RV, Tent Camping,",
+    "type": "winner",
+    "score": 88.3,
+    "price": 127.0,
+    "bsr": 102191,
+    "image_url": "https://m.media-amazon.com/images/I/71w5RkZikfL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HB952XS2",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBQG8J4Z",
     "title": "Magnetic Solar Wireless Backup Camera for Car, 7&quot; 1080P Monitor",
     "type": "winner",
@@ -954,17 +954,6 @@
     "bsr": 5758,
     "image_url": "https://m.media-amazon.com/images/I/71+idK5laDL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC5VTXFB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCLPJ1RN",
-    "title": "JEABONG12V8KW Diesel Heater All in One with App control Automatic",
-    "type": "winner",
-    "score": 87.85,
-    "price": 150.99,
-    "bsr": 114907,
-    "image_url": "https://m.media-amazon.com/images/I/71qbX2hzDpL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCLPJ1RN",
     "walmart_url": null
   },
   {
@@ -1097,6 +1086,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81p77mJ3rRL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKV8DJ1T",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCLPJ1RN",
+    "title": "JEABONG12V8KW Diesel Heater All in One with App control Automatic",
+    "type": "winner",
+    "score": 86.8,
+    "price": 150.99,
+    "bsr": 97045,
+    "image_url": "https://m.media-amazon.com/images/I/71qbX2hzDpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCLPJ1RN",
     "walmart_url": null
   },
   {
@@ -9933,17 +9933,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H3ZZ72FZ",
-    "title": "Hon&amp;Guan RV Exhaust Vent Cover Metal with Mesh and Noise Reduction Pad",
-    "type": "should_test",
-    "score": 64.15,
-    "price": 35.99,
-    "bsr": 55688,
-    "image_url": "https://m.media-amazon.com/images/I/61M9vF3CZfL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H3ZZ72FZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHCN6HMY",
     "title": "Heated Backup Camera, AHD 1080P 170° Wide Angle, Anti-Fog &amp; Anti-Frost, IP69 Streamlined Waterproof Design, 1/3&quot; Sensor, 6-Glass Lens &amp; Hydrophobic Lens Coating, 2 Power Options",
     "type": "should_test",
@@ -11726,6 +11715,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNJVKNS3",
+    "title": "RV Furnace Vent Screen 2 Pack, 2.8″ Round Vent, C-Hook Lock, RV Vent Cover Screen Fits Most Suburban &amp; Duo-Therm 2-Vents, Stainless Steel Mesh, Silicone Seal, Mud Dauber &amp; Wasp Proof",
+    "type": "should_test",
+    "score": 62.25,
+    "price": 14.99,
+    "bsr": 81634,
+    "image_url": "https://m.media-amazon.com/images/I/71FCS5HZm9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNJVKNS3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0FH2RJJF6",
     "title": "Propane Refill Adapter,Propane Refill Adapter for 1 lb. Tanks, with Pressure Gauge &amp; Valve, Heavy-Duty Brass 90° Elbow, QCC1/Type1 Connector, Fill Refillable Propane Cylinder 1Ib From 20 lb Tank.",
     "type": "should_test",
@@ -11800,17 +11800,6 @@
     "bsr": 152455,
     "image_url": "https://m.media-amazon.com/images/I/61CgXlWzQgL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJCZ9NSD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNJVKNS3",
-    "title": "RV Furnace Vent Screen 2 Pack, 2.8″ Round Vent, C-Hook Lock, RV Vent Cover Screen Fits Most Suburban &amp; Duo-Therm 2-Vents, Stainless Steel Mesh, Silicone Seal, Mud Dauber &amp; Wasp Proof",
-    "type": "should_test",
-    "score": 62.15,
-    "price": 14.99,
-    "bsr": 64582,
-    "image_url": "https://m.media-amazon.com/images/I/71FCS5HZm9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNJVKNS3",
     "walmart_url": null
   },
   {
@@ -12812,17 +12801,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81hhdMDJbSL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5C8R9NX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPTCVMR9",
-    "title": "400W Bilge Heater for Boats, RVs &amp; Campers, Automatic Freeze Protection",
-    "type": "should_test",
-    "score": 60.9,
-    "price": 129.99,
-    "bsr": 57056,
-    "image_url": "https://m.media-amazon.com/images/I/71Gl6OuiGXL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPTCVMR9",
     "walmart_url": null
   },
   {
@@ -17127,6 +17105,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPTCVMR9",
+    "title": "400W Bilge Heater for Boats, RVs &amp; Campers, Automatic Freeze Protection",
+    "type": "should_test",
+    "score": 53.4,
+    "price": 139.99,
+    "bsr": 76254,
+    "image_url": "https://m.media-amazon.com/images/I/71Gl6OuiGXL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPTCVMR9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8NRKTQT",
     "title": "3 Pack RV Winterizer Kit with 17&#x27;&#x27; Hose Pressure Gauge Pump Plug",
     "type": "should_test",
@@ -17267,6 +17256,17 @@
     "bsr": 152513,
     "image_url": "https://m.media-amazon.com/images/I/81dTsGFYMIL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCV9BS9R",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMC8RMBD",
+    "title": "Haoguo 650W Boat Engine Compartment Heater with Thermostat, Grey",
+    "type": "should_test",
+    "score": 52.9,
+    "price": 169.99,
+    "bsr": 106077,
+    "image_url": "https://m.media-amazon.com/images/I/61uQex7KnrL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMC8RMBD",
     "walmart_url": null
   },
   {
@@ -22495,6 +22495,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H3ZZ72FZ",
+    "title": "Hon&amp;Guan RV Exhaust Vent Cover Metal with Mesh and Noise Reduction Pad",
+    "type": "candidate",
+    "score": 53.0,
+    "price": 35.99,
+    "bsr": 94451,
+    "image_url": "https://m.media-amazon.com/images/I/61M9vF3CZfL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H3ZZ72FZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HQ3J9T8Q",
     "title": "Leakbee 4-in-1 RV Accessories Gas Detector, (Temp &amp; Humidity) Replace The Old RV Gas Detector #31011,12V DC for Motorhome Travel Trailer, Motor Coach (DP-E01 Flush Mount-Black)",
     "type": "candidate",
@@ -26620,17 +26631,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HN4NXVBV",
-    "title": "400W Boat Engine Compartment Heater, Marine Bilge Heater for Boats",
-    "type": "candidate",
-    "score": 49.1,
-    "price": 125.99,
-    "bsr": 67778,
-    "image_url": "https://m.media-amazon.com/images/I/713D9S+Ds8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN4NXVBV",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBQJ6JZL",
     "title": "Gas Can Pack Mount with Keys Locking Compatible with Rotopax Gasoline Pack &amp; Water Pack, RX-LOX-PM Style Fuel Pack Mount Kit with Roll Bar Clamps, for UTV ATV SXS Jeep Truck Overlanding",
     "type": "candidate",
@@ -26639,6 +26639,17 @@
     "bsr": 708861,
     "image_url": "https://m.media-amazon.com/images/I/71YWoW76XGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQJ6JZL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HN4NXVBV",
+    "title": "400W Boat Engine Compartment Heater, Marine Bilge Heater for Boats",
+    "type": "candidate",
+    "score": 49.0,
+    "price": 125.99,
+    "bsr": 84984,
+    "image_url": "https://m.media-amazon.com/images/I/713D9S+Ds8L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN4NXVBV",
     "walmart_url": null
   },
   {
@@ -30148,6 +30159,17 @@
     "bsr": 2384959,
     "image_url": "https://m.media-amazon.com/images/I/61wS4KDRCCL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFPP7677",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHM2VFVC",
+    "title": "Diesel Heater Exhaust &amp; Fuel Pipe Kit 24mm Thru Hull 650mm Standpipe",
+    "type": "candidate",
+    "score": 46.75,
+    "price": 33.99,
+    "bsr": 106327,
+    "image_url": "https://m.media-amazon.com/images/I/71VtvxbeNoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHM2VFVC",
     "walmart_url": null
   },
   {
@@ -35024,6 +35046,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJG7C2JN",
+    "title": "2027 Upgrade Car Heater for Vehicle,200W Fast Heating Portable Windshield Defroster defogger that Plugs into Cigarette Lighter,2 in 1 Heating &amp; Cooling,12V Heater for Car SUV Truck RV",
+    "type": "candidate",
+    "score": 42.5,
+    "price": 21.99,
+    "bsr": 92524,
+    "image_url": "https://m.media-amazon.com/images/I/81jWzhVYQ1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJG7C2JN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFGNQ3JX",
     "title": "Gas Can Spout Replacement Kit, Gas Can Nozzle Replacement 6 Kits",
     "type": "candidate",
@@ -36176,17 +36209,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/715Z-4oWy5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK3NWSQG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHM2VFVC",
-    "title": "Diesel Heater Exhaust &amp; Fuel Pipe Kit 24mm Thru Hull 650mm Standpipe",
-    "type": "candidate",
-    "score": 40.9,
-    "price": 34.99,
-    "bsr": 133475,
-    "image_url": "https://m.media-amazon.com/images/I/71VtvxbeNoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHM2VFVC",
     "walmart_url": null
   },
   {
@@ -39072,17 +39094,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJG7C2JN",
-    "title": "2027 Upgrade Car Heater for Vehicle,200W Fast Heating Portable Windshield Defroster defogger that Plugs into Cigarette Lighter,2 in 1 Heating &amp; Cooling,12V Heater for Car SUV Truck RV",
-    "type": "candidate",
-    "score": 36.5,
-    "price": 21.99,
-    "bsr": 81376,
-    "image_url": "https://m.media-amazon.com/images/I/81jWzhVYQ1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJG7C2JN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBP99KBB",
     "title": "Amoyttn 2 Sets RV Roof AC Gasket 14 x 14 Inch, Self-Adhesive Seal Kit | RV AC Gaskets With Self-Adhesive Backing And Dual-Thi",
     "type": "candidate",
@@ -41899,17 +41910,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8RD33C6",
-    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Parts,13.5×13.5in,Birch White",
-    "type": "candidate",
-    "score": 32.0,
-    "price": 26.88,
-    "bsr": 89149,
-    "image_url": "https://m.media-amazon.com/images/I/71oK1YKTyKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8RD33C6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKRMZYYT",
     "title": "RV Hatch Door Replacement, 7-3/4&quot; x 12.5&quot;, Black",
     "type": "candidate",
@@ -43384,17 +43384,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPG6ZTZ5",
-    "title": "Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to Your Camper RV Van Heater Duct Vent - High Temp",
-    "type": "candidate",
-    "score": 29.5,
-    "price": 34.99,
-    "bsr": 126466,
-    "image_url": "https://m.media-amazon.com/images/I/71MIb1lEUhL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8DWVVGP",
     "title": "LLPTA Satin Aluminum RV Awning Rafter Claw for Dometic Sunchaser II | Heavy duty satin aluminum awning rafter claw rivet set,",
     "type": "candidate",
@@ -44099,17 +44088,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HG24Z6WF",
-    "title": "2-Pack Rear Cab Vent Louvers Compatible with Ram 1500 2500 3500, Replacement for 68323649AB",
-    "type": "candidate",
-    "score": 27.5,
-    "price": 22.99,
-    "bsr": 74459,
-    "image_url": "https://m.media-amazon.com/images/I/61hQ-jhAayL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG24Z6WF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H33FRX6P",
     "title": "MORZENTA 4-Pack Trim Strip End Caps for Tabbert/Bürstner/Hobby Caravan, Caravan Molding End Cover Replacement Parts, Camper E",
     "type": "candidate",
@@ -44363,6 +44341,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPG6ZTZ5",
+    "title": "Pass Through Wall Port for 3&quot; &amp; 3.5&quot; Diesel Heater Hose Quick Connect to your Camper RV Van Heater Duct Vent - High Temp",
+    "type": "candidate",
+    "score": 26.5,
+    "price": 34.99,
+    "bsr": 98197,
+    "image_url": "https://m.media-amazon.com/images/I/71MIb1lEUhL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPG6ZTZ5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5W53WKV",
     "title": "2&quot; x 6&quot; inch Hitch Receiver Tube Weld-On Trailer Combo Bar Raw Steel",
     "type": "candidate",
@@ -44605,6 +44594,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG24Z6WF",
+    "title": "2-Pack Rear Cab Vent Louvers Compatible with Ram 1500 2500 3500, Replacement for 68323649AB",
+    "type": "candidate",
+    "score": 26.0,
+    "price": 22.99,
+    "bsr": 101423,
+    "image_url": "https://m.media-amazon.com/images/I/61hQ-jhAayL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG24Z6WF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCJP5C4W",
     "title": "G339 Universal RV Replacement Key Set Compatible with Global Link Trailer Camper Locks, Include G301-G390 Series G391 CH751 R",
     "type": "candidate",
@@ -44734,6 +44734,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71QZaP53teL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9Y7818H",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8RD33C6",
+    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Parts,13.5×13.5in,Birch White",
+    "type": "candidate",
+    "score": 25.5,
+    "price": 26.88,
+    "bsr": 94750,
+    "image_url": "https://m.media-amazon.com/images/I/71oK1YKTyKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8RD33C6",
     "walmart_url": null
   },
   {
