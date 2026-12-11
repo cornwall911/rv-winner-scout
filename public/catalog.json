@@ -1,16 +1,5 @@
 [
   {
-    "asin": "B0HNXQVFDC",
-    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
-    "type": "winner",
-    "score": 90.9,
-    "price": 279.95,
-    "bsr": 1057014,
-    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN4RPB58",
     "title": "65000BTU RV Tankless Propane Water Heater with 15x15in White Door",
     "type": "winner",
@@ -96,6 +85,17 @@
     "bsr": 173228,
     "image_url": "https://m.media-amazon.com/images/I/61+AlFY+ykL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPST52F2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNXQVFDC",
+    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
+    "type": "winner",
+    "score": 90.2,
+    "price": 279.95,
+    "bsr": 236760,
+    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
   },
   {
@@ -1760,17 +1760,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLSGNQJG",
-    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
-    "type": "winner",
-    "score": 83.0,
-    "price": 199.99,
-    "bsr": 208146,
-    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GZW6T12W",
     "title": "Starlink Wall Pass Through Kit, IP68 Waterproof Aluminum RJ45 CAT6 Bulkhead Socket, Hidden Cable Style for Starlink Gen3/4/4X / Mini Only, Ideal for RV Camper Boat Trailer &amp; Off-Grid Users",
     "type": "winner",
@@ -2395,6 +2384,17 @@
     "bsr": 62941,
     "image_url": "https://m.media-amazon.com/images/I/71L5r3-OAAL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPB97KHK",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLSGNQJG",
+    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
+    "type": "winner",
+    "score": 81.7,
+    "price": 199.99,
+    "bsr": 151552,
+    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
     "walmart_url": null
   },
   {
@@ -19393,17 +19393,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 58.0,
-    "price": 269.0,
-    "bsr": 308537,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GZ31QS83",
     "title": "Shower Head,Chrome Finish 1/2&#x27;&#x27; Connector with Start/Stop Function, for RV, Boat and Outdoor Use",
     "type": "candidate",
@@ -19819,6 +19808,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+6Hy6vJ7L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMDDT7DG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 57.0,
+    "price": 269.0,
+    "bsr": 131874,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
