@@ -2029,7 +2029,7 @@
     "type": "winner",
     "score": 82.5,
     "price": 239.99,
-    "bsr": 179933,
+    "bsr": 147261,
     "image_url": "https://m.media-amazon.com/images/I/71o8mXbmDeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDYPV2HV",
     "walmart_url": null
@@ -6017,6 +6017,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPL9YG1R",
+    "title": "Oxygenics BodySpa RV Matte Black Handheld Shower Head",
+    "type": "should_test",
+    "score": 72.6,
+    "price": 60.08,
+    "bsr": 145882,
+    "image_url": "https://m.media-amazon.com/images/I/51OJxToXkVL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPL9YG1R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9KCGGLR",
     "title": "Rocoren Starlink Mini Car Adapter 10FT 60W DC USB-C 45W USB-A 30W 12V-24V",
     "type": "should_test",
@@ -6113,17 +6124,6 @@
     "bsr": 327449,
     "image_url": "https://m.media-amazon.com/images/I/71WYcSwpVcL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8BX7X5L",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPL9YG1R",
-    "title": "Oxygenics BodySpa RV Matte Black Handheld Shower Head",
-    "type": "should_test",
-    "score": 72.25,
-    "price": 49.95,
-    "bsr": 174925,
-    "image_url": "https://m.media-amazon.com/images/I/51OJxToXkVL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPL9YG1R",
     "walmart_url": null
   },
   {
@@ -7279,17 +7279,6 @@
     "bsr": 54687,
     "image_url": "https://m.media-amazon.com/images/I/71H7k1lFpdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQBV1QTL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9XTCRTB",
-    "title": "3 Pack RV Tank Heater Pad 12&quot;x18&quot;, 120V 60W Self-Regulating Heating Pad | 8mm Insulation Foam, Anti‑Freeze RV Heater Pad, For",
-    "type": "should_test",
-    "score": 69.0,
-    "price": 55.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81-wpypYixL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9XTCRTB",
     "walmart_url": null
   },
   {
@@ -9405,6 +9394,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMWJZKND",
+    "title": "Purewell 3 Stage RV Water Filter System, Reduces Chlorine Odor for Campers",
+    "type": "should_test",
+    "score": 64.85,
+    "price": 199.99,
+    "bsr": 137894,
+    "image_url": "https://m.media-amazon.com/images/I/81Yy8rOi3SL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMWJZKND",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H87S4XDK",
     "title": "QVYQVY RV Water Heater Tank Rinser,Metal Flush Wand,Nozzle,1/2-3/4 Adapter | Powerful Water Spray,Flushes and Removes Sedimen",
     "type": "should_test",
@@ -9886,6 +9886,17 @@
     "bsr": 180381,
     "image_url": "https://m.media-amazon.com/images/I/51dtA33VdaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN6BTNNM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9XTCRTB",
+    "title": "3 Pack RV Tank Heater Pad 12&quot;x18&quot;, 120V 60W Self-Regulating Heating Pad",
+    "type": "should_test",
+    "score": 64.15,
+    "price": 55.99,
+    "bsr": 49687,
+    "image_url": "https://m.media-amazon.com/images/I/81-wpypYixL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9XTCRTB",
     "walmart_url": null
   },
   {
@@ -10425,6 +10436,17 @@
     "bsr": 157986,
     "image_url": "https://m.media-amazon.com/images/I/61Yd8IY6WzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHF8DQ3L",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK865Z5V",
+    "title": "Dual Stage RV Water Filter System, Camper Water Filter, Inline Filtration",
+    "type": "should_test",
+    "score": 63.4,
+    "price": 69.99,
+    "bsr": 143977,
+    "image_url": "https://m.media-amazon.com/images/I/71JEqR7nsTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK865Z5V",
     "walmart_url": null
   },
   {
@@ -11418,6 +11440,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJH7WXKG",
+    "title": "2026 Boat Engine Compartment Heater 700W | PTC Ceramic Marine Bilge Heater with Automatic Thermostat, IPX7 Anodized Aluminum Case &amp; IPX8 Fan, Fast Safe Heating for Boats, RVs Compartments",
+    "type": "should_test",
+    "score": 62.45,
+    "price": 135.89,
+    "bsr": 80190,
+    "image_url": "https://m.media-amazon.com/images/I/71dxs2iqEiL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJH7WXKG",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBCF6Z28",
     "title": "3 Pack RV Shower Corner Storage Bars, Adjustable 7-13 Inch, Stainless Steel",
     "type": "should_test",
@@ -11481,6 +11514,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/712ktw20FTL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7BB6G57",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFWXZ9JX",
+    "title": "DC HOUSE 33-Series 110V RV Water Transfer Pump, 4.0GPM 50PSI Booster Pump",
+    "type": "should_test",
+    "score": 62.4,
+    "price": 63.99,
+    "bsr": 109214,
+    "image_url": "https://m.media-amazon.com/images/I/71o02QVFgNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFWXZ9JX",
     "walmart_url": null
   },
   {
@@ -11847,17 +11891,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMWJZKND",
-    "title": "Purewell 3 Stage RV Water Filter System, Reduces Chlorine Odor for Campers | Multi-Stage Sediment and Carbon Filtration Helps",
-    "type": "should_test",
-    "score": 62.0,
-    "price": 199.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71obENsJfnL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMWJZKND",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF7W3KCJ",
     "title": "Heavy‑Weight Rollable Felt RV Skirting 22m/72ft | 90cm Height RV Skirting,Supplied with 10M Hook‑and‑Loop Tape for Winter Out",
     "type": "should_test",
@@ -12042,17 +12075,6 @@
     "bsr": 66256,
     "image_url": "https://m.media-amazon.com/images/I/617XC060vtL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRK2YWPQ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJH7WXKG",
-    "title": "2026 Boat Engine Compartment Heater 700W | PTC Ceramic Marine Bilge Heater with Automatic Thermostat, IPX7 Anodized Aluminum Case &amp; IPX8 Fan, Fast Safe Heating for Boats, RVs Compartments",
-    "type": "should_test",
-    "score": 61.9,
-    "price": 136.99,
-    "bsr": 158278,
-    "image_url": "https://m.media-amazon.com/images/I/71dxs2iqEiL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJH7WXKG",
     "walmart_url": null
   },
   {
@@ -12735,17 +12757,6 @@
     "bsr": 1731429,
     "image_url": "https://m.media-amazon.com/images/I/61HAPc2wcdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCR5GFYG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFWXZ9JX",
-    "title": "DC HOUSE 33-Series 110V RV Water Transfer Pump, 4.0GPM 50PSI Booster Pump",
-    "type": "should_test",
-    "score": 61.15,
-    "price": 63.99,
-    "bsr": 146098,
-    "image_url": "https://m.media-amazon.com/images/I/71o02QVFgNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFWXZ9JX",
     "walmart_url": null
   },
   {
@@ -14047,17 +14058,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDHLM5G9",
-    "title": "Dual-Purpose RV Winterizing Blowout Adapter with Pressure Gauge",
-    "type": "should_test",
-    "score": 59.25,
-    "price": 22.99,
-    "bsr": 163314,
-    "image_url": "https://m.media-amazon.com/images/I/71YM4Wt5PYL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDHLM5G9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HPBFYNRJ",
     "title": "Car Mattress for Ford Bronco, Camping Bed, Non-inflatable &amp; Easy Setup | No Air Leaks, Less Gear, Foam Sleeping Pad for 1-2 A",
     "type": "should_test",
@@ -14572,17 +14572,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61vTkc9YBmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJM234YN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK865Z5V",
-    "title": "Dual Stage RV Water Filter System, Camper Water Filter, Inline Filtration | For RVs, Boats, Motorhomes, Marine &amp; Garden, With",
-    "type": "should_test",
-    "score": 58.25,
-    "price": 69.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71JEqR7nsTL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK865Z5V",
     "walmart_url": null
   },
   {
@@ -15254,6 +15243,17 @@
     "bsr": 54517,
     "image_url": "https://m.media-amazon.com/images/I/91LVJPLs6ZL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HSKBXN69",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDHLM5G9",
+    "title": "Dual-Purpose RV Winterizing Blowout Adapter with Pressure Gauge",
+    "type": "should_test",
+    "score": 56.9,
+    "price": 22.99,
+    "bsr": 123660,
+    "image_url": "https://m.media-amazon.com/images/I/71YM4Wt5PYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDHLM5G9",
     "walmart_url": null
   },
   {
@@ -17237,17 +17237,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFR6ZWD1",
-    "title": "Dual Hex Wrench Removal Tool for Water Heater Element and Anode Rod",
-    "type": "should_test",
-    "score": 53.25,
-    "price": 9.99,
-    "bsr": 117772,
-    "image_url": "https://m.media-amazon.com/images/I/51foheSY5lL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFR6ZWD1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC3LHCFJ",
     "title": "RV Tank Rinser with Gate Valve, 45 Degree Clear Sewer Adapter",
     "type": "should_test",
@@ -18172,17 +18161,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7QY8SX",
-    "title": "RV Water Inlet Funnel Wide Mouth 3D Printed Funnel for 1¼&#x27;&#x27; Inlet, Orange",
-    "type": "candidate",
-    "score": 64.2,
-    "price": 12.99,
-    "bsr": 165553,
-    "image_url": "https://m.media-amazon.com/images/I/71g4yfGm2gL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7QY8SX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCB4277M",
     "title": "Van Tailgate Awning Cover, Oxford Fabric Thickened Rear Barn Cover with Tie Rope, 71&quot; x 45&quot; Waterproof Canopy Sun Shade, Universal for RVs Trucks Vans Campers MPVs (Black)",
     "type": "candidate",
@@ -18565,6 +18543,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71cDaxQwQTL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7RQ8NLV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7QY8SX",
+    "title": "RV Water Inlet Funnel Wide Mouth 3D Printed Funnel for 1¼&#x27;&#x27; Inlet, Orange",
+    "type": "candidate",
+    "score": 61.85,
+    "price": 12.99,
+    "bsr": 131524,
+    "image_url": "https://m.media-amazon.com/images/I/71g4yfGm2gL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7QY8SX",
     "walmart_url": null
   },
   {
@@ -23683,6 +23672,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFR6ZWD1",
+    "title": "Dual Hex Wrench Removal Tool for Water Heater Element and Anode Rod",
+    "type": "candidate",
+    "score": 51.5,
+    "price": 9.99,
+    "bsr": 139960,
+    "image_url": "https://m.media-amazon.com/images/I/51foheSY5lL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFR6ZWD1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJC4PKSM",
     "title": "Universal Backup Camera, AHD 1080P/CVBS, RCA Rear View Camera",
     "type": "candidate",
@@ -24464,17 +24464,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKDQPCNH",
-    "title": "9-in-1 RV Sewer Cleanout Plug Wrench Fits 3&quot; &amp; 4&quot; Male or Female Sewer Plug",
-    "type": "candidate",
-    "score": 51.0,
-    "price": 15.99,
-    "bsr": 151357,
-    "image_url": "https://m.media-amazon.com/images/I/61jeVeyGfvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKDQPCNH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMY3HBG9",
     "title": "Flame King (KT12ACR-2) 2-Stage Auto Changeover LP Propane Gas Regulator With Two 12 Inch Pigtails For RVs, Vans, Trailers",
     "type": "candidate",
@@ -24483,6 +24472,17 @@
     "bsr": 972,
     "image_url": "https://m.media-amazon.com/images/I/61aRUvZuk4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMY3HBG9",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8WVYKMZ",
+    "title": "Aluminum RV Sewer Hose Storage, Adjustable Under RV Sewer Hose Storage Tube",
+    "type": "candidate",
+    "score": 51.0,
+    "price": 149.99,
+    "bsr": 133618,
+    "image_url": "https://m.media-amazon.com/images/I/61h9y8Bcl2L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8WVYKMZ",
     "walmart_url": null
   },
   {
@@ -25509,6 +25509,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKDQPCNH",
+    "title": "9-in-1 RV Sewer Cleanout Plug Wrench Fits 3&quot; &amp; 4&quot; Male or Female Sewer Plug",
+    "type": "candidate",
+    "score": 50.0,
+    "price": 15.99,
+    "bsr": 108153,
+    "image_url": "https://m.media-amazon.com/images/I/61jeVeyGfvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKDQPCNH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF4K6563",
     "title": "Garvee Rv Steps with Handrail, Anti-Slip 4 Step Rv Stairs | Reflective Strips, Removable Handrails and Supporting 660Lbs Capa",
     "type": "candidate",
@@ -25792,6 +25803,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/617n6dQ5phL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMX37XY5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HB4MX3ZN",
+    "title": "2 Pack RV Bumper End Caps, 4 Inch Square, Star and Stripe Design",
+    "type": "candidate",
+    "score": 50.0,
+    "price": 22.99,
+    "bsr": 107737,
+    "image_url": "https://m.media-amazon.com/images/I/8199FYArasL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HB4MX3ZN",
     "walmart_url": null
   },
   {
@@ -26650,17 +26672,6 @@
     "bsr": 45936,
     "image_url": "https://m.media-amazon.com/images/I/81wZTbNxKHL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLJZRBC5",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HB4MX3ZN",
-    "title": "2 Pack RV Bumper End Caps, 4 Inch Square, Star and Stripe Design",
-    "type": "candidate",
-    "score": 49.25,
-    "price": 22.99,
-    "bsr": 147442,
-    "image_url": "https://m.media-amazon.com/images/I/8199FYArasL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HB4MX3ZN",
     "walmart_url": null
   },
   {
@@ -34793,17 +34804,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8WVYKMZ",
-    "title": "Lyrivan Aluminum RV Sewer Hose Storage Tube, Adjustable EZ Hose Carrier | 54&quot;-95&quot;,I-Beam Mount, Secure with Locking Screws, E",
-    "type": "candidate",
-    "score": 42.7,
-    "price": 149.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61h9y8Bcl2L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8WVYKMZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLW7R38C",
     "title": "Aluminum RV Camper Floor Vent Cover Register, 2&quot; x 10&quot;, Beige",
     "type": "candidate",
@@ -40480,6 +40480,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDSMHHC2",
+    "title": "1-1/2&#x27;&#x27; Fill Hose for RV Concession Fresh Water Tank - With Two Clamps 3 FT",
+    "type": "candidate",
+    "score": 34.25,
+    "price": 16.99,
+    "bsr": 126141,
+    "image_url": "https://m.media-amazon.com/images/I/71LPcRF0p6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSMHHC2",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5QBQL7Y",
     "title": "JoyLamoria Travel Trailer Curtain Camo Hunting Reed Wetland Curtains | Light Filtering Semi Sheer Privacy Curtain Tier for Ha",
     "type": "candidate",
@@ -41569,6 +41580,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJQYW6X8",
+    "title": "RV Water Pump Fittings for SHURFLO,SEAFLO,JABSCO,FLOJET + Seal Tape (2, 1/2&#x27;&#x27; -14 FNPT x 1/2&#x27;&#x27; Elbow Barb)",
+    "type": "candidate",
+    "score": 32.75,
+    "price": 7.99,
+    "bsr": 77953,
+    "image_url": "https://m.media-amazon.com/images/I/41w5F-8CQjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJQYW6X8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4KH4579",
     "title": "GENTERUN RV Screen Door Slide Replacement Black Plastic 7193291 Motorhome",
     "type": "candidate",
@@ -42523,17 +42545,6 @@
     "bsr": 539836,
     "image_url": "https://m.media-amazon.com/images/I/51bBktckCgL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHCZ4V6B",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJQYW6X8",
-    "title": "RV Water Pump Fittings for SHURFLO,SEAFLO,JABSCO,FLOJET + Seal Tape (2, 1/2&#x27;&#x27; -14 FNPT x 1/2&#x27;&#x27; Elbow Barb)",
-    "type": "candidate",
-    "score": 31.45,
-    "price": 7.99,
-    "bsr": 75693,
-    "image_url": "https://m.media-amazon.com/images/I/41w5F-8CQjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJQYW6X8",
     "walmart_url": null
   },
   {
@@ -43909,17 +43920,6 @@
     "bsr": 198010,
     "image_url": "https://m.media-amazon.com/images/I/71wGzZMhtiL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6JKVVJN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDSMHHC2",
-    "title": "1-1/2&#x27;&#x27; Fill Hose for RV Concession Fresh Water Tank - With Two Clamps 3 FT",
-    "type": "candidate",
-    "score": 28.25,
-    "price": 16.99,
-    "bsr": 140214,
-    "image_url": "https://m.media-amazon.com/images/I/71LPcRF0p6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSMHHC2",
     "walmart_url": null
   },
   {
