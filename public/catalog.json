@@ -418,17 +418,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7XD1XC",
-    "title": "1296P HD 7.2&#x27;&#x27; Magnetic Wireless Backup Camera for Trucks Clear Day &amp; Night",
-    "type": "winner",
-    "score": 89.6,
-    "price": 109.98,
-    "bsr": 14377,
-    "image_url": "https://m.media-amazon.com/images/I/81T7qlyeXoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7XD1XC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN4WJF7N",
     "title": "65000BTU RV Tankless Propane Water Heater with 18 x 18 Inches RV Water Heater Door",
     "type": "winner",
@@ -679,6 +668,17 @@
     "bsr": 32527,
     "image_url": "https://m.media-amazon.com/images/I/71ZsRP0hJdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ5TJ2R8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7XD1XC",
+    "title": "1296P HD 7.2&#x27;&#x27; Magnetic Wireless Backup Camera for Trucks Clear Day &amp; Night",
+    "type": "winner",
+    "score": 89.15,
+    "price": 109.98,
+    "bsr": 14285,
+    "image_url": "https://m.media-amazon.com/images/I/81T7qlyeXoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7XD1XC",
     "walmart_url": null
   },
   {
@@ -3674,6 +3674,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCHRD3VH",
+    "title": "Mental RV Door Lock Keyless Entry with Keypad/Handle/Remotes/Keys",
+    "type": "should_test",
+    "score": 78.75,
+    "price": 89.99,
+    "bsr": 20750,
+    "image_url": "https://m.media-amazon.com/images/I/6155yBbsZNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCHRD3VH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H94VKD5F",
     "title": "DaranEner Portable Power Station 576Wh, 600W AC Output (1200W Peak) | 100W PD USB-C Charge, 1.5Hr Fast Recharge, 3 AC Outlets",
     "type": "should_test",
@@ -4378,17 +4389,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLVRNZDC",
-    "title": "EF ECOFLOW 3763Wh DELTA 3800 Gen4 Portable Power Station, 3600W AC Output | 7200W Surge, LiFePO4 Battery Generator, 4–12kWh E",
-    "type": "should_test",
-    "score": 77.25,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jcQqQsR6L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLVRNZDC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H88MX35S",
     "title": "MoonMount Oval Heavy Duty Vacuum Anchor for Awnings, Camping Accessories",
     "type": "should_test",
@@ -4441,6 +4441,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/818IJFdNbqL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZ3BWJZN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLVRNZDC",
+    "title": "EF ECOFLOW Portable Power Station 3600Wh DELTA Pro, 120V 3600W AC Output",
+    "type": "should_test",
+    "score": 77.0,
+    "price": 2599.0,
+    "bsr": 10730,
+    "image_url": "https://m.media-amazon.com/images/I/61qMM6iBt3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLVRNZDC",
     "walmart_url": null
   },
   {
@@ -4812,7 +4823,7 @@
     "type": "should_test",
     "score": 76.0,
     "price": 39.99,
-    "bsr": 18979,
+    "bsr": 20628,
     "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
     "walmart_url": null
@@ -5431,17 +5442,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81d1TdSGebL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HG9GGK4B",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCHRD3VH",
-    "title": "Mental RV Door Lock Keyless Entry with Keypad/Handle/Remotes/Keys",
-    "type": "should_test",
-    "score": 74.5,
-    "price": 89.99,
-    "bsr": 21631,
-    "image_url": "https://m.media-amazon.com/images/I/6155yBbsZNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCHRD3VH",
     "walmart_url": null
   },
   {
@@ -6358,17 +6358,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDZ6J42W",
-    "title": "SinKeu 300W Portable Power Station with 40W Foldable Solar Panel",
-    "type": "should_test",
-    "score": 71.4,
-    "price": 239.98,
-    "bsr": 11203,
-    "image_url": "https://m.media-amazon.com/images/I/71Ic2bOHeRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDZ6J42W",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5BTXSVN",
     "title": "FOGATTI Camper Heater 35,000 BTU - for Camper, Motorhome, RV Owners | 40dB Whisper-Quiet ，Easy Installation for Camper, Motor",
     "type": "should_test",
@@ -7172,6 +7161,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H8SP7SNL",
+    "title": "Heated Water Hose for RV 25FT, -40°F Freeze Resistant Heated Hose with Thermostat, for Winter Camping, Travel Trailer Motorhome",
+    "type": "should_test",
+    "score": 69.25,
+    "price": 73.99,
+    "bsr": 10996,
+    "image_url": "https://m.media-amazon.com/images/I/71lWMprlVlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8SP7SNL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKTPFSDC",
     "title": "WEN 5250-Watt Dual Fuel Electric Start Inverter Generator (DF525iX)",
     "type": "should_test",
@@ -7392,17 +7392,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8SP7SNL",
-    "title": "Heated Water Hose for RV 25FT, -40°F Freeze Resistant Heated Hose with Thermostat, for Winter Camping, Travel Trailer Motorhome",
-    "type": "should_test",
-    "score": 68.75,
-    "price": 73.99,
-    "bsr": 11846,
-    "image_url": "https://m.media-amazon.com/images/I/71lWMprlVlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8SP7SNL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8SX8VPF",
     "title": "Aluminum Car Roof Step for Hyundai Santa Cruz",
     "type": "should_test",
@@ -7455,6 +7444,17 @@
     "bsr": 11988,
     "image_url": "https://m.media-amazon.com/images/I/81wuCwYZmWL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC7HKS1R",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDZ6J42W",
+    "title": "SinKeu 300W Portable Power Station with 40W Foldable Solar Panel",
+    "type": "should_test",
+    "score": 68.55,
+    "price": 239.98,
+    "bsr": 12125,
+    "image_url": "https://m.media-amazon.com/images/I/71Ic2bOHeRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDZ6J42W",
     "walmart_url": null
   },
   {
@@ -8536,6 +8536,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJPH219",
+    "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Camera Rain Shield",
+    "type": "should_test",
+    "score": 66.4,
+    "price": 6.99,
+    "bsr": 6947,
+    "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HL93267Y",
     "title": "Camper Door Shade for Heartland North Trail 2111FK 2018-2026 | 25 × 16 in Foldable Blackout Privacy Curtain for Camper Entry",
     "type": "should_test",
@@ -8775,17 +8786,6 @@
     "bsr": 121096,
     "image_url": "https://m.media-amazon.com/images/I/61bpAwRiHZL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8728XS4",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKJPH219",
-    "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Camera Rain Shield",
-    "type": "should_test",
-    "score": 65.95,
-    "price": 6.99,
-    "bsr": 6061,
-    "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
     "walmart_url": null
   },
   {
@@ -9482,6 +9482,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ6D435J",
+    "title": "100W Power Inverter for Vehicle: Orange Direct Cigarette Lighter Car Charger Adapter - Fanless Ultra Compact Silent Plug-in Outlet for Laptop CPAP Camping Road Trip &amp; Emergency",
+    "type": "should_test",
+    "score": 64.65,
+    "price": 19.99,
+    "bsr": 12391,
+    "image_url": "https://m.media-amazon.com/images/I/61mUICnW1AL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ6D435J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJ5NLZJJ",
     "title": "4800W Portable Open Frame Gas Inverter Generator for Home Backup &amp; RV Power | 55 lbs portable inverter generator with &lt;3% THD",
     "type": "should_test",
@@ -9897,17 +9908,6 @@
     "bsr": 125006,
     "image_url": "https://m.media-amazon.com/images/I/81v+-LOm7dL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HP6QBS9Q",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ6D435J",
-    "title": "100W Power Inverter for Vehicle: Orange Direct Cigarette Lighter Car Charger Adapter - Fanless Ultra Compact Silent Plug-in Outlet for Laptop CPAP Camping Road Trip &amp; Emergency",
-    "type": "should_test",
-    "score": 64.05,
-    "price": 19.99,
-    "bsr": 11643,
-    "image_url": "https://m.media-amazon.com/images/I/61mUICnW1AL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ6D435J",
     "walmart_url": null
   },
   {
@@ -18920,6 +18920,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGF9NF61",
+    "title": "Propane Tank Storage Bag with Rigid Panel, Holds 6 Pack 1LB Propane Tanks",
+    "type": "candidate",
+    "score": 59.8,
+    "price": 39.99,
+    "bsr": 20741,
+    "image_url": "https://m.media-amazon.com/images/I/81bcF+nKbTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF9NF61",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7VLBP88",
     "title": "URRED RV Wall Hugger Power Loveseat Recliner Sofa，Brown：54&quot;",
     "type": "candidate",
@@ -22019,17 +22030,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/812fkXx-+0L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HG9N829X",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGF9NF61",
-    "title": "Propane Tank Storage Bag with Rigid Panel, Holds 6 Pack 1LB Propane Tanks",
-    "type": "candidate",
-    "score": 53.7,
-    "price": 38.99,
-    "bsr": 23936,
-    "image_url": "https://m.media-amazon.com/images/I/81bcF+nKbTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF9NF61",
     "walmart_url": null
   },
   {
@@ -30767,17 +30767,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H6YFG7HK",
-    "title": "RV Short King Bed Sheet Set, 72&quot; x 75&quot; - RV Short King Sheets - Light Grey",
-    "type": "candidate",
-    "score": 46.15,
-    "price": 39.99,
-    "bsr": 5781,
-    "image_url": "https://m.media-amazon.com/images/I/51Rlapiyp0L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H6YFG7HK",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2L9VNH4",
     "title": "20 lb Propane Tank Cover Heavy Duty 1200D Tear Resistance Oxford cloth",
     "type": "candidate",
@@ -30786,17 +30775,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/51RsmtNgA6L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2L9VNH4",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBPDMD7X",
-    "title": "Heavy Duty Tarp Clips 10 Pack - Lock Grip Tarp Clamps with Bungee Cords &amp; Carabiners, Windproof Reusable Tarp Tie Down Clips for Garden Greenhouse Camping Tent Canopy Boat RV Pool Cover",
-    "type": "candidate",
-    "score": 46.0,
-    "price": 8.99,
-    "bsr": 19606,
-    "image_url": "https://m.media-amazon.com/images/I/71wKx2RsSJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBPDMD7X",
     "walmart_url": null
   },
   {
@@ -31391,6 +31369,17 @@
     "bsr": 376983,
     "image_url": "https://m.media-amazon.com/images/I/71-g7fPLvGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8CY8FVY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H6YFG7HK",
+    "title": "RV Short King Bed Sheet Set, 72&quot; x 75&quot; - RV Short King Sheets - Light Grey",
+    "type": "candidate",
+    "score": 45.5,
+    "price": 39.99,
+    "bsr": 6462,
+    "image_url": "https://m.media-amazon.com/images/I/51Rlapiyp0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6YFG7HK",
     "walmart_url": null
   },
   {
@@ -32494,6 +32483,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBPDMD7X",
+    "title": "Heavy Duty Tarp Clips 10 Pack - Lock Grip Tarp Clamps with Bungee Cords &amp; Carabiners, Windproof Reusable Tarp Tie Down Clips for Garden Greenhouse Camping Tent Canopy Boat RV Pool Cover",
+    "type": "candidate",
+    "score": 44.5,
+    "price": 8.99,
+    "bsr": 21141,
+    "image_url": "https://m.media-amazon.com/images/I/71wKx2RsSJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBPDMD7X",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H1W3K3L1",
     "title": "MENGBEI 2-Pack 15&quot; RV Propane Hose with 1/4&quot; Male NPT &amp; QCC1/Type 1 Connection, 350 PSI RV Propane Tank Hose for Dual-Tank Re",
     "type": "candidate",
@@ -33269,7 +33269,7 @@
     "type": "candidate",
     "score": 44.0,
     "price": 5.99,
-    "bsr": 16433,
+    "bsr": 12791,
     "image_url": "https://m.media-amazon.com/images/I/71fX1kvOLkL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6FJXGWF",
     "walmart_url": null
