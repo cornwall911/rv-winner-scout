@@ -1617,17 +1617,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCHBCH37",
-    "title": "Electric Trailer Dolly 9000Lbs, 48V 800W Super Handy Electric Trailer Dolly with All-Terrain 6Wheels, Anti-Tip Design, Adjustable 2 &amp; 2-5/16 in Hitch Balls, Handheld Controller for RVs, Campers, Boat",
-    "type": "winner",
-    "score": 83.5,
-    "price": 1399.0,
-    "bsr": 58675,
-    "image_url": "https://m.media-amazon.com/images/I/71fmDRApqhL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCHBCH37",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJG8KBLN",
     "title": "83 x 71 Inch Plastic Mattress Underlay",
     "type": "winner",
@@ -1735,6 +1724,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/41ZjyK2vyYL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H1L4BNN3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCHBCH37",
+    "title": "Electric Trailer Dolly 9000Lbs, 48V 800W Super Handy Electric Trailer Dolly with All-Terrain 6Wheels, Anti-Tip Design, Adjustable 2 &amp; 2-5/16 in Hitch Balls, Handheld Controller for RVs, Campers, Boat",
+    "type": "winner",
+    "score": 83.1,
+    "price": 1399.0,
+    "bsr": 69378,
+    "image_url": "https://m.media-amazon.com/images/I/71fmDRApqhL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCHBCH37",
     "walmart_url": null
   },
   {
@@ -5841,6 +5841,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG9GGK4B",
+    "title": "RV Insulated Door Cover,33x80&quot; Magnetic Insulated Rv Door Cover for Winter",
+    "type": "should_test",
+    "score": 73.25,
+    "price": 32.98,
+    "bsr": 58744,
+    "image_url": "https://m.media-amazon.com/images/I/81d1TdSGebL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG9GGK4B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBB5FYFR",
     "title": "KEIKI 65&quot; 3-in-1 Corduroy RV Sleeper Sofa with Swivel Table",
     "type": "should_test",
@@ -8316,17 +8327,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HG9GGK4B",
-    "title": "RV Insulated Door Cover,33x80&quot; Magnetic Insulated Rv Door Cover for Winter",
-    "type": "should_test",
-    "score": 66.9,
-    "price": 32.98,
-    "bsr": 49333,
-    "image_url": "https://m.media-amazon.com/images/I/81d1TdSGebL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG9GGK4B",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H9RYYLKF",
     "title": "110-120 Volt 15000BTU Rooftop Air Conditioner with Heat Pump",
     "type": "should_test",
@@ -8599,17 +8599,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qqwYshOmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDPPBV9X",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFHQFRGJ",
-    "title": "2-Pack Magnetic Solar Light Outdoor, 176LED Motion Sensor RV Light Exterior",
-    "type": "should_test",
-    "score": 66.3,
-    "price": 23.53,
-    "bsr": 31825,
-    "image_url": "https://m.media-amazon.com/images/I/71O882XECOL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFHQFRGJ",
     "walmart_url": null
   },
   {
@@ -12782,17 +12771,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGG3Z661",
-    "title": "RV Windshield Cover for Ford E350/E450 Class C 1997-2026 | 4-Layer Protection, All-Season Shield, Mirror Cutouts, Wind Resist",
-    "type": "should_test",
-    "score": 61.15,
-    "price": 29.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MLPIO1hDL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGG3Z661",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H961H7GS",
     "title": "SEAFLO Foot Galley Pump, 240 GPH / 4 GPM Manual Diaphragm Water Pump, Self-Priming, Dry Run Safe, 1/2&quot; Hose, Foot Pedal Pump for Marine RV Caravan Yacht Sink, SFGP-G240-03, 4-Year Warranty",
     "type": "should_test",
@@ -12867,6 +12845,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81hhdMDJbSL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5C8R9NX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGG3Z661",
+    "title": "RV Windshield Cover for Ford E350/E450 Class C 1997-2026",
+    "type": "should_test",
+    "score": 60.9,
+    "price": 29.99,
+    "bsr": 60928,
+    "image_url": "https://m.media-amazon.com/images/I/71MLPIO1hDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGG3Z661",
     "walmart_url": null
   },
   {
@@ -13216,7 +13205,7 @@
     "type": "should_test",
     "score": 60.5,
     "price": 153.9,
-    "bsr": 62951,
+    "bsr": 67357,
     "image_url": "https://m.media-amazon.com/images/I/61HbSYWAbQL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HT49F7CT",
     "walmart_url": null
@@ -16478,6 +16467,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPD6PLL7",
+    "title": "Mockins Steel Anti Rattle Hitch Tightener w/ Dual U-Bolts &amp; L-Shaped Plate",
+    "type": "should_test",
+    "score": 55.5,
+    "price": 29.99,
+    "bsr": 58906,
+    "image_url": "https://m.media-amazon.com/images/I/71oCba2RZdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPD6PLL7",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9S1DN96",
     "title": "4 Pcs Brass 17&quot; Rv Winterizer Blowout Adapter Kit",
     "type": "should_test",
@@ -18411,6 +18411,17 @@
     "bsr": 45275,
     "image_url": "https://m.media-amazon.com/images/I/71nZ2EP0nYL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDZ37CHX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFHQFRGJ",
+    "title": "2-Pack Magnetic Solar Light Outdoor, 176LED Motion Sensor RV Light Exterior",
+    "type": "candidate",
+    "score": 62.9,
+    "price": 23.53,
+    "bsr": 35655,
+    "image_url": "https://m.media-amazon.com/images/I/71O882XECOL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFHQFRGJ",
     "walmart_url": null
   },
   {
@@ -21835,17 +21846,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPD6PLL7",
-    "title": "Mockins Steel Anti Rattle Hitch Tightener w/ Dual U-Bolts &amp; L-Shaped Plate",
-    "type": "candidate",
-    "score": 54.25,
-    "price": 29.99,
-    "bsr": 29952,
-    "image_url": "https://m.media-amazon.com/images/I/71oCba2RZdL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPD6PLL7",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8S3YFGG",
     "title": "OlaVeg Heavy Duty RV Roof Cover fits 21ft to 24ft Class A/B/C Motorhomes | RV Caravan Roof Cover, Waterproof UV and Snow Resi",
     "type": "candidate",
@@ -24318,6 +24318,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Fhme+l92L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKD7VRF6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HSJ3PLGZ",
+    "title": "Bow Hitch Cover for 2 Inch Trailer Receivers, Coquette Bow Hitch Plug with Lock Plug, Screw Mounted Bow, Fits Trucks, SUVs and Cars (Hot Pink)",
+    "type": "candidate",
+    "score": 51.25,
+    "price": 27.99,
+    "bsr": 65031,
+    "image_url": "https://m.media-amazon.com/images/I/61ocx-vNajL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HSJ3PLGZ",
     "walmart_url": null
   },
   {
@@ -29876,17 +29887,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMK22KPB",
-    "title": "5Pcs Magnetic T Type RV Levelers Combination Set, Magnetism and Screws Mounted, RV Parts Accessories Exterior Leveling Stablilization Levelers",
-    "type": "candidate",
-    "score": 47.0,
-    "price": 3.99,
-    "bsr": 67021,
-    "image_url": "https://m.media-amazon.com/images/I/61cBVoLI7wL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMK22KPB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKF29SLQ",
     "title": "Aluminum RV Floor Vent Cover,Magnetic Removable Cover Vent Register 2&quot;x10&quot;",
     "type": "candidate",
@@ -29895,6 +29895,17 @@
     "bsr": 118081,
     "image_url": "https://m.media-amazon.com/images/I/61lei44dOOL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKF29SLQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HG9GQBC9",
+    "title": "Adjustable Trailer Hitch Receiver for 2-Inch Receiver, Steel Tow Hitch Multiple Height Levels for Level Towing, Heavy-Duty Construction for Truck, SUV, RV, or Trailer",
+    "type": "candidate",
+    "score": 47.0,
+    "price": 49.99,
+    "bsr": 64656,
+    "image_url": "https://m.media-amazon.com/images/I/517+0BRgPwL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG9GQBC9",
     "walmart_url": null
   },
   {
@@ -30360,14 +30371,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HSJ3PLGZ",
-    "title": "Bow Hitch Cover for 2 Inch Trailer Receivers, Coquette Bow Hitch Plug with Lock Plug, Screw Mounted Bow, Fits Trucks, SUVs and Cars (Hot Pink)",
+    "asin": "B0HMK22KPB",
+    "title": "5Pcs Magnetic T Type RV Levelers Combination Set, Magnetism and Screws Mounted, RV Parts Accessories Exterior Leveling Stablilization Levelers",
     "type": "candidate",
     "score": 46.5,
-    "price": 27.99,
-    "bsr": 66937,
-    "image_url": "https://m.media-amazon.com/images/I/61ocx-vNajL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HSJ3PLGZ",
+    "price": 3.99,
+    "bsr": 58179,
+    "image_url": "https://m.media-amazon.com/images/I/61cBVoLI7wL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMK22KPB",
     "walmart_url": null
   },
   {
@@ -30742,17 +30753,6 @@
     "bsr": 655333,
     "image_url": "https://m.media-amazon.com/images/I/71MPqT-ZNAL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HH4429KV",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG9GQBC9",
-    "title": "Adjustable Trailer Hitch Receiver for 2-Inch Receiver, Steel Tow Hitch Multiple Height Levels for Level Towing, Heavy-Duty Construction for Truck, SUV, RV, or Trailer",
-    "type": "candidate",
-    "score": 46.25,
-    "price": 49.99,
-    "bsr": 58354,
-    "image_url": "https://m.media-amazon.com/images/I/517+0BRgPwL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG9GQBC9",
     "walmart_url": null
   },
   {
@@ -31328,6 +31328,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKRZPMK6",
+    "title": "Sasquatch Mountain USA Flag Hitch Cover Fits for 2 Inch Hitch",
+    "type": "candidate",
+    "score": 46.0,
+    "price": 9.99,
+    "bsr": 58481,
+    "image_url": "https://m.media-amazon.com/images/I/810RWChWqyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKRZPMK6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9496C1F",
     "title": "MREEGS 7&quot;RV AC Vent Covers, Ceiling Grilles with Rotatable Louvers 2 Pack | Round Ceiling Air Vent Port, Adjustable Rotate Lo",
     "type": "candidate",
@@ -31589,6 +31600,17 @@
     "bsr": 808914,
     "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCB9PTGG",
+    "title": "Tarp Clips Heavy Duty, 30 Pcs Plastic Tarp Clamps Set",
+    "type": "candidate",
+    "score": 45.75,
+    "price": 9.49,
+    "bsr": 66786,
+    "image_url": "https://m.media-amazon.com/images/I/71CnbEVM7pL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCB9PTGG",
     "walmart_url": null
   },
   {
@@ -33781,17 +33803,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDTCRF4B",
-    "title": "7 &amp; 4 Pin Trailer Wiring Harness, 7 Way 4 Way USCAR Connector with Bracket | 7-way blade &amp; 4-way flat trailer connector with",
-    "type": "candidate",
-    "score": 43.75,
-    "price": 27.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/610cH2g0X7L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDTCRF4B",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGXMCY4F",
     "title": "Datanly 2 Pcs 6&#x27;&#x27; Trailer Jack Wheel Replacement, Fits 2&#x27;&#x27; Tube, 1, 200 Lbs | Tongue Jack Wheel Hitch with Pin, Zinc Steel Po",
     "type": "candidate",
@@ -34199,17 +34210,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFHS1XK4",
-    "title": "Heavy-Duty 5/8&quot; Trailer Hitch Pin with Grooved Head &amp; Trailer Hitch Clip",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 12.99,
-    "bsr": 67764,
-    "image_url": "https://m.media-amazon.com/images/I/81gZLmljg-L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFHS1XK4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJZ1SL98",
     "title": "Recliner Chair, Oversized Reclining Chair RV Couch (Velvet Gray)",
     "type": "candidate",
@@ -34284,17 +34284,6 @@
     "bsr": 401490,
     "image_url": "https://m.media-amazon.com/images/I/71bWUA9vY5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCYD9432",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCB9PTGG",
-    "title": "Tarp Clips Heavy Duty, 30 Pcs Plastic Tarp Clamps Set",
-    "type": "candidate",
-    "score": 43.25,
-    "price": 9.49,
-    "bsr": 54789,
-    "image_url": "https://m.media-amazon.com/images/I/71CnbEVM7pL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCB9PTGG",
     "walmart_url": null
   },
   {
@@ -34600,7 +34589,7 @@
     "type": "candidate",
     "score": 43.0,
     "price": 18.74,
-    "bsr": 60965,
+    "bsr": 38978,
     "image_url": "https://m.media-amazon.com/images/I/61dcUlkxzbL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B08LDCXV3K",
     "walmart_url": null
@@ -34889,17 +34878,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61J4WFdUVBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBBJB4QP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKRZPMK6",
-    "title": "Sasquatch Mountain USA Flag Hitch Cover Fits for 2 Inch Hitch",
-    "type": "candidate",
-    "score": 42.75,
-    "price": 9.99,
-    "bsr": 55820,
-    "image_url": "https://m.media-amazon.com/images/I/810RWChWqyL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKRZPMK6",
     "walmart_url": null
   },
   {
@@ -37103,6 +37081,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBP3V3JX",
+    "title": "BBTO Bow Trailer Hitch Cover for 2&quot; Receivers 3D Printed Plastic, Pink",
+    "type": "candidate",
+    "score": 40.05,
+    "price": 29.99,
+    "bsr": 59216,
+    "image_url": "https://m.media-amazon.com/images/I/61lwwQs7ceL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBP3V3JX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJYHC1MY",
     "title": "8Pcs Cargo Blocks for Tmat Truck Bed Organizer System, 2&quot; X Slot",
     "type": "candidate",
@@ -38005,17 +37994,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9R5TRZ3",
-    "title": "Rubber Cover Compatible with B&amp;W Gooseneck Hitch Empty Turnoverball Socket",
-    "type": "candidate",
-    "score": 39.0,
-    "price": 15.99,
-    "bsr": 33546,
-    "image_url": "https://m.media-amazon.com/images/I/71rxjML5qDL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9R5TRZ3",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H45T5BBJ",
     "title": "LandCamp ProCamp RV Waste Valve T-Handle | Cable-Actuated Grey Tank Pull | Cable-actuated replacement waste valve T-handle, g",
     "type": "candidate",
@@ -38533,6 +38511,28 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFTPRYST",
+    "title": "2 Inch Trailer Hitch Cover Tube Cover Plug Cap for Ford Pickup, SUV, Jeep, Cars, Trucks, RV &amp; More Exterior Accessories(s‘t)",
+    "type": "candidate",
+    "score": 38.2,
+    "price": 13.99,
+    "bsr": 60820,
+    "image_url": "https://m.media-amazon.com/images/I/617l6RO8YUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFTPRYST",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9R5TRZ3",
+    "title": "Rubber Cover Compatible with B&amp;W Gooseneck Hitch Empty Turnoverball Socket",
+    "type": "candidate",
+    "score": 38.0,
+    "price": 15.99,
+    "bsr": 58032,
+    "image_url": "https://m.media-amazon.com/images/I/71rxjML5qDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9R5TRZ3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5BT7V98",
     "title": "Safoner Aluminum RV Floor Vent Cover, 4&quot;x8&quot; Register RV Vent Accessories | Removable Cover, Durable Aluminum, Blocks Pet Hair",
     "type": "candidate",
@@ -38973,17 +38973,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBP3V3JX",
-    "title": "BBTO Bow Trailer Hitch Cover for 2&quot; Receivers 3D Printed Plastic, Pink",
-    "type": "candidate",
-    "score": 37.5,
-    "price": 29.99,
-    "bsr": 47520,
-    "image_url": "https://m.media-amazon.com/images/I/61lwwQs7ceL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBP3V3JX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC17VBCP",
     "title": "6.5&quot; RV Ceiling Vent Cover with Adjustable Louver for 4-5/8&quot; Ducting",
     "type": "candidate",
@@ -39267,6 +39256,17 @@
     "bsr": 483580,
     "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPDSLJNC",
+    "title": "KYX Car Dolly Set of 4, 6000 LBS Wheel Dolly, Heavy Duty Vehicle Dollies",
+    "type": "candidate",
+    "score": 37.0,
+    "price": 169.99,
+    "bsr": 66890,
+    "image_url": "https://m.media-amazon.com/images/I/71t2Jcx4dsL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPDSLJNC",
     "walmart_url": null
   },
   {
@@ -39600,6 +39600,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDTCRF4B",
+    "title": "7 &amp; 4 Pin Trailer Wiring Harness, 7 Way 4 Way USCAR Connector with Bracket",
+    "type": "candidate",
+    "score": 36.0,
+    "price": 31.99,
+    "bsr": 63285,
+    "image_url": "https://m.media-amazon.com/images/I/610cH2g0X7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDTCRF4B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBPYPJJ4",
     "title": "MHAEDWV R001832 Awning Arm Motor Replace 060744-001 060744001 | Fit for Carefree of Colorado RV Compass Longitude Altitude, O",
     "type": "candidate",
@@ -39732,17 +39743,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCZFDR4R",
-    "title": "4 Packs Car Wheel Dolly Set, Heavy Duty 7000lbs Steel Vehicle Dolly, Red",
-    "type": "candidate",
-    "score": 36.0,
-    "price": 109.99,
-    "bsr": 48590,
-    "image_url": "https://m.media-amazon.com/images/I/71OuBRCsjlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCZFDR4R",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7WM3RMG",
     "title": "CORDMITPRO 50A RV Replacement Female Connector, Yellow SS2-50R Angled End | ETL Listed, 125/250V 50 Amp, Ergonomic Angled Des",
     "type": "candidate",
@@ -39864,17 +39864,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFTPRYST",
-    "title": "2 Inch Trailer Hitch Cover Tube Cover Plug Cap for Ford Pickup, SUV, Jeep, Cars, Trucks, RV &amp; More Exterior Accessories(s‘t)",
-    "type": "candidate",
-    "score": 35.7,
-    "price": 13.99,
-    "bsr": 58602,
-    "image_url": "https://m.media-amazon.com/images/I/617l6RO8YUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFTPRYST",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFMSYRPW",
     "title": "IAQWE C1614722 11Inch 20Lb Gas Struts for Toolbox Camper Shell | 89N Gas Spring Shock for RV Cabinet Storage Box Lid DIY Proj",
     "type": "candidate",
@@ -39883,6 +39872,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51kY-f+DZVL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFMSYRPW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCZFDR4R",
+    "title": "4 Packs Car Wheel Dolly Set, Heavy Duty 7000lbs Steel Vehicle Dolly, Red",
+    "type": "candidate",
+    "score": 35.5,
+    "price": 109.99,
+    "bsr": 57986,
+    "image_url": "https://m.media-amazon.com/images/I/71OuBRCsjlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCZFDR4R",
     "walmart_url": null
   },
   {
@@ -40807,17 +40807,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71r1yX-Yx5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5L6H9JM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKJN7S3C",
-    "title": "for ATV UTV 3 in 1 Trailer Hitch with 2 Inch Ball Fits 2&quot; Receiver",
-    "type": "candidate",
-    "score": 33.9,
-    "price": 28.99,
-    "bsr": 56964,
-    "image_url": "https://m.media-amazon.com/images/I/614FMHZAkQL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJN7S3C",
     "walmart_url": null
   },
   {
@@ -42097,17 +42086,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKS2CQ24",
-    "title": "Abstract Blue Butterfly Hitch Cover Fits for 2 Inch Hitch",
-    "type": "candidate",
-    "score": 32.0,
-    "price": 9.99,
-    "bsr": 67641,
-    "image_url": "https://m.media-amazon.com/images/I/81Sb4r9gDdL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKS2CQ24",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H4KNDQDR",
     "title": "431840 Awning Arm Repair Pin Kit for Power RV Camper Trailer Awning 540900 | RV Awning Arm Repair Pin W/Spacers Kit 431840 54",
     "type": "candidate",
@@ -43043,6 +43021,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCZ5QVGT",
+    "title": "2PCS Tow Hook Covers,Car Accessories Universal Waterproof and Debris-Resistant UV-Resistant Silicone Trailer Hitch Cover,Automotive Replacement Accessories,for F150 2004-2026 (Red)",
+    "type": "candidate",
+    "score": 30.75,
+    "price": 8.99,
+    "bsr": 65311,
+    "image_url": "https://m.media-amazon.com/images/I/71UkEh+wI1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCZ5QVGT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HQ48G3HF",
     "title": "RPOMU Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home,",
     "type": "candidate",
@@ -43956,6 +43945,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKS2CQ24",
+    "title": "Abstract Blue Butterfly Hitch Cover Fits for 2 Inch Hitch",
+    "type": "candidate",
+    "score": 28.5,
+    "price": 9.99,
+    "bsr": 56785,
+    "image_url": "https://m.media-amazon.com/images/I/81Sb4r9gDdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKS2CQ24",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDJ5VBWB",
     "title": "2 PCS Car AC Vent Deflector, ABS Rectangle Car Air Vent Wind Deflector",
     "type": "candidate",
@@ -44286,6 +44286,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFHS1XK4",
+    "title": "Heavy-Duty 5/8&quot; Trailer Hitch Pin with Grooved Head &amp; Trailer Hitch Clip",
+    "type": "candidate",
+    "score": 27.5,
+    "price": 12.99,
+    "bsr": 61477,
+    "image_url": "https://m.media-amazon.com/images/I/81gZLmljg-L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFHS1XK4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GYWZSWDH",
     "title": "4&quot; Deck Mount Brass Kitchen Sink Faucet, 3-1/2&quot; Gooseneck Spout",
     "type": "candidate",
@@ -44440,6 +44451,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJN7S3C",
+    "title": "for ATV UTV 3 in 1 Trailer Hitch with 2 Inch Ball Fits 2&quot; Receiver",
+    "type": "candidate",
+    "score": 27.15,
+    "price": 28.99,
+    "bsr": 57355,
+    "image_url": "https://m.media-amazon.com/images/I/614FMHZAkQL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJN7S3C",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCJX7M83",
     "title": "G358 Universal RV Replacement Key Set Compatible with Global Link Trailer Camper Locks, Include G301-G390 Series G391 CH751 R001 Pre Cut Keys",
     "type": "candidate",
@@ -44525,6 +44547,17 @@
     "bsr": 69488,
     "image_url": "https://m.media-amazon.com/images/I/61rsiGRQp-L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGB5V6VL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBMHNFBS",
+    "title": "4 Pack 1/4&quot; x 2-3/4&quot; Trailer Hitch Pins with Anti-Loss Cable 2 Square &amp; 2 D-Shape Shaft Locking Pins, Zinc-Plated Steel Coupler Safety Pins for Mower, Tractor, Farm &amp; Towing Equipment",
+    "type": "candidate",
+    "score": 26.9,
+    "price": 9.99,
+    "bsr": 62025,
+    "image_url": "https://m.media-amazon.com/images/I/71JtJdQUV+L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBMHNFBS",
     "walmart_url": null
   },
   {
@@ -46439,6 +46472,17 @@
     "bsr": 1340567,
     "image_url": "https://m.media-amazon.com/images/I/61bJ-EsmGYL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHMQM862",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJTX3JCS",
+    "title": "Snowmobile Bumper Hitch Fit for Ski Doo Polaris Arctic Cat Yamaha",
+    "type": "candidate",
+    "score": 13.5,
+    "price": 19.99,
+    "bsr": 62078,
+    "image_url": "https://m.media-amazon.com/images/I/61IFC2r5gnL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJTX3JCS",
     "walmart_url": null
   },
   {
