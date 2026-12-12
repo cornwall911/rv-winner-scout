@@ -308,6 +308,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HF7XD1XC",
+    "title": "1296P HD 7.2&#x27;&#x27; Magnetic Wireless Backup Camera for Trucks Clear Day &amp; Night",
+    "type": "winner",
+    "score": 89.85,
+    "price": 109.98,
+    "bsr": 14145,
+    "image_url": "https://m.media-amazon.com/images/I/81T7qlyeXoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7XD1XC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCT3PC3K",
     "title": "5kW Diesel Air Heater, 12V/24V Split Parking Heater with Dual Brushless Motors, Low-Noise and Fuel-Efficient Heating, 10L Fuel Tank, Remote Control for Semi Trucks, RVs and Camper Vans",
     "type": "winner",
@@ -668,17 +679,6 @@
     "bsr": 351424,
     "image_url": "https://m.media-amazon.com/images/I/6191LRYbfEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H98QYNMZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF7XD1XC",
-    "title": "1296P HD 7.2&#x27;&#x27; Magnetic Wireless Backup Camera for Trucks Clear Day &amp; Night",
-    "type": "winner",
-    "score": 89.15,
-    "price": 109.98,
-    "bsr": 14285,
-    "image_url": "https://m.media-amazon.com/images/I/81T7qlyeXoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7XD1XC",
     "walmart_url": null
   },
   {
@@ -1496,6 +1496,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJNCF1J",
+    "title": "1296P HD Easy Install Truck Wireless Backup Camera - No Wiring &amp; Drilling",
+    "type": "winner",
+    "score": 83.85,
+    "price": 103.99,
+    "bsr": 8823,
+    "image_url": "https://m.media-amazon.com/images/I/71HzGNDVcRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJNCF1J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8JG1LBY",
     "title": "RV Airflow Compatible with Dometic FreshJet III Fast Cooling RV AC Silencer",
     "type": "winner",
@@ -2021,17 +2032,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/716PKInLVIL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJYWMHSX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKJNCF1J",
-    "title": "1296P HD Easy Install Truck Wireless Backup Camera - No Wiring &amp; Drilling",
-    "type": "winner",
-    "score": 82.55,
-    "price": 104.99,
-    "bsr": 11443,
-    "image_url": "https://m.media-amazon.com/images/I/71HzGNDVcRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJNCF1J",
     "walmart_url": null
   },
   {
@@ -2926,17 +2926,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKG7BXY5",
-    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
-    "type": "winner",
-    "score": 80.2,
-    "price": 32.99,
-    "bsr": 6142,
-    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H71HT9VM",
     "title": "Universal RV Awning Sun Shade with Zipper Window, 12&#x27; x 6&#x27;7&quot; Fit 13&#x27; Awning | Roll-Up Mesh Window, UPF 50+ &amp; Waterproof, Comp",
     "type": "winner",
@@ -3641,17 +3630,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCHRD3VH",
-    "title": "Mental RV Door Lock Keyless Entry with Keypad/Handle/Remotes/Keys",
-    "type": "should_test",
-    "score": 78.75,
-    "price": 89.99,
-    "bsr": 20750,
-    "image_url": "https://m.media-amazon.com/images/I/6155yBbsZNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCHRD3VH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H94VKD5F",
     "title": "DaranEner Portable Power Station 576Wh, 600W AC Output (1200W Peak) | 100W PD USB-C Charge, 1.5Hr Fast Recharge, 3 AC Outlets",
     "type": "should_test",
@@ -3902,6 +3880,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61oXP9TwzlL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2MB1RZ2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKG7BXY5",
+    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
+    "type": "should_test",
+    "score": 78.15,
+    "price": 32.99,
+    "bsr": 6384,
+    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -4499,6 +4488,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLSH5GWK",
+    "title": "EF ECOFLOW 3072Wh DELTA 3000 Gen4 Portable Power Station, 3600W AC Output",
+    "type": "should_test",
+    "score": 76.95,
+    "price": 1499.0,
+    "bsr": 8475,
+    "image_url": "https://m.media-amazon.com/images/I/617+1969uzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSH5GWK",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HC6P54VR",
     "title": "AP1000 1800W Portable Power Station with 100W Solar Panel",
     "type": "should_test",
@@ -4606,6 +4606,17 @@
     "bsr": 75471,
     "image_url": "https://m.media-amazon.com/images/I/81GfFTm4e5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8XKTSBP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCHRD3VH",
+    "title": "Mental RV Door Lock Keyless Entry with Keypad/Handle/Remotes/Keys",
+    "type": "should_test",
+    "score": 76.5,
+    "price": 89.99,
+    "bsr": 19618,
+    "image_url": "https://m.media-amazon.com/images/I/6155yBbsZNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCHRD3VH",
     "walmart_url": null
   },
   {
@@ -5709,6 +5720,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBQ26RYC",
+    "title": "Portable Power Station 300W, 296Wh Battery Generator for Emergency Backup",
+    "type": "should_test",
+    "score": 73.4,
+    "price": 119.99,
+    "bsr": 6697,
+    "image_url": "https://m.media-amazon.com/images/I/71UP0idnBjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBQ26RYC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GY8P9K4L",
     "title": "DaranEner Portable Power Station 300W (600W Surge), 192Wh LiFePO4 Lightweight Battery Backup, Solar Generator with 110V AC Ou",
     "type": "should_test",
@@ -5962,17 +5984,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBQ26RYC",
-    "title": "Portable Power Station 300W, 296Wh Battery Generator for Emergency Backup",
-    "type": "should_test",
-    "score": 72.75,
-    "price": 119.99,
-    "bsr": 8212,
-    "image_url": "https://m.media-amazon.com/images/I/71UP0idnBjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBQ26RYC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCVJ7W1B",
     "title": "Dual 30LB Propane Tank Heater Blanket, 41-122°F Temp Control &amp; 24H Timer",
     "type": "should_test",
@@ -6102,6 +6113,17 @@
     "bsr": 327449,
     "image_url": "https://m.media-amazon.com/images/I/71WYcSwpVcL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8BX7X5L",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8CXFW7J",
+    "title": "Daran 500W Portable Power Station,288Wh 1000W Peak LiFePO4 Solar Generator",
+    "type": "should_test",
+    "score": 72.4,
+    "price": 219.99,
+    "bsr": 18466,
+    "image_url": "https://m.media-amazon.com/images/I/71UhQ3L1oxL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8CXFW7J",
     "walmart_url": null
   },
   {
@@ -6366,17 +6388,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71j2tjq9qlL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7SFCSL8",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLSH5GWK",
-    "title": "EF ECOFLOW 3072Wh DELTA 3000 Gen4 Portable Power Station, 3600W AC Output",
-    "type": "should_test",
-    "score": 71.05,
-    "price": 1499.0,
-    "bsr": 5807,
-    "image_url": "https://m.media-amazon.com/images/I/617+1969uzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSH5GWK",
     "walmart_url": null
   },
   {
@@ -7392,17 +7403,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDZ6J42W",
-    "title": "SinKeu 300W Portable Power Station with 40W Foldable Solar Panel",
-    "type": "should_test",
-    "score": 68.55,
-    "price": 239.98,
-    "bsr": 12125,
-    "image_url": "https://m.media-amazon.com/images/I/71Ic2bOHeRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDZ6J42W",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HQ86MHML",
     "title": "Digital Propane Tank Gauge with LCD Display – Accurate Gas Level Indicator, PSI &amp; Percentage Readout, Temperature-Sensing, Fits 5–40 lb Tanks (Type 1 Connection) (Navy)",
     "type": "should_test",
@@ -7477,6 +7477,17 @@
     "bsr": 44926,
     "image_url": "https://m.media-amazon.com/images/I/71K2DFwvPeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGB6Z6RZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDZ6J42W",
+    "title": "SinKeu 300W Portable Power Station with 40W Foldable Solar Panel",
+    "type": "should_test",
+    "score": 68.35,
+    "price": 239.98,
+    "bsr": 8092,
+    "image_url": "https://m.media-amazon.com/images/I/71Ic2bOHeRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDZ6J42W",
     "walmart_url": null
   },
   {
@@ -8162,6 +8173,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H98TT1MN",
+    "title": "PowerSmart 4000 Watt Portable Inverter Generator for Home Use, Gas Powered",
+    "type": "should_test",
+    "score": 67.25,
+    "price": 409.99,
+    "bsr": 9845,
+    "image_url": "https://m.media-amazon.com/images/I/71Q6qq79UpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H98TT1MN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GZLHBWK1",
     "title": "Heavy-Duty 1680D Water-Resistant Griddle Carry Bag for Blackstone 2363 2250 2246 2364 Adventure Ready 14&quot; with Adjustable Shoulder Strap &amp; Front Pocket",
     "type": "should_test",
@@ -8203,6 +8225,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71UWS3T1r2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H454FKT8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKJPH219",
+    "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Camera Rain Shield",
+    "type": "should_test",
+    "score": 67.1,
+    "price": 6.99,
+    "bsr": 6566,
+    "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
     "walmart_url": null
   },
   {
@@ -8522,17 +8555,6 @@
     "bsr": 10028,
     "image_url": "https://m.media-amazon.com/images/I/71bAOwLh1cL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFN1KW91",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKJPH219",
-    "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Camera Rain Shield",
-    "type": "should_test",
-    "score": 66.4,
-    "price": 6.99,
-    "bsr": 6947,
-    "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
     "walmart_url": null
   },
   {
@@ -9229,17 +9251,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H98TT1MN",
-    "title": "PowerSmart 4000 Watt Portable Inverter Generator for Home Use, Gas Powered",
-    "type": "should_test",
-    "score": 65.0,
-    "price": 409.99,
-    "bsr": 13713,
-    "image_url": "https://m.media-amazon.com/images/I/71Q6qq79UpL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H98TT1MN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF7Z18Y3",
     "title": "12V RV Macerator Pump, 20.5 Ft Extended Cables, 12 GPM, Storage Box",
     "type": "should_test",
@@ -9424,6 +9435,17 @@
     "bsr": 55691,
     "image_url": "https://m.media-amazon.com/images/I/618NQnpgqZL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMC9CLTW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRJRTDYZ",
+    "title": "briidea 2-in-1 RV Accessory, Gas Detector,12V DC for RVs",
+    "type": "should_test",
+    "score": 64.8,
+    "price": 52.99,
+    "bsr": 19396,
+    "image_url": "https://m.media-amazon.com/images/I/61MDFhUFetL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRJRTDYZ",
     "walmart_url": null
   },
   {
@@ -12067,17 +12089,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRJRTDYZ",
-    "title": "briidea 2-in-1 RV Accessory, Gas Detector,12V DC for RVs",
-    "type": "should_test",
-    "score": 62.0,
-    "price": 52.99,
-    "bsr": 22452,
-    "image_url": "https://m.media-amazon.com/images/I/61MDFhUFetL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRJRTDYZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HRK2YWPQ",
     "title": "briidea RV Accessories 12V DC Replacement kit, Black",
     "type": "should_test",
@@ -12163,17 +12174,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/7167EcnKN7L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJPQXHT3",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHK3YL98",
-    "title": "RV Water Pressure Regulator Valve with Gauge for Camper Filter Accessories",
-    "type": "should_test",
-    "score": 61.75,
-    "price": 14.99,
-    "bsr": 17152,
-    "image_url": "https://m.media-amazon.com/images/I/71i9Q5EMJbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHK3YL98",
     "walmart_url": null
   },
   {
@@ -12317,6 +12317,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61TszZfekXL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQ977YS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHK3YL98",
+    "title": "RV Water Pressure Regulator Valve with Gauge for Camper Filter Accessories",
+    "type": "should_test",
+    "score": 61.65,
+    "price": 14.99,
+    "bsr": 19097,
+    "image_url": "https://m.media-amazon.com/images/I/71i9Q5EMJbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHK3YL98",
     "walmart_url": null
   },
   {
@@ -18403,17 +18414,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HL8CD5KF",
-    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
-    "type": "candidate",
-    "score": 62.8,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81GDrj4CUZL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ2F8TC1",
     "title": "Backup Camera Rain Shield Car Rear View Camera Anti-rain Cover，2-PC",
     "type": "candidate",
@@ -21117,6 +21117,17 @@
     "bsr": 11911,
     "image_url": "https://m.media-amazon.com/images/I/81ov2cym3TL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ697NJ6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HL8CD5KF",
+    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
+    "type": "candidate",
+    "score": 54.8,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81GDrj4CUZL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
     "walmart_url": null
   },
   {
@@ -32340,6 +32351,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9NZNYXZ",
+    "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
+    "type": "candidate",
+    "score": 44.9,
+    "price": 13.52,
+    "bsr": 6540,
+    "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HM7BCYQX",
     "title": "19Ft 5/16&#x27;&#x27; Butyl Sealant Tape,Multi-Purpose Butyl Tape RV with Good Sealing for Car Door/Window/Windshield,Cuttable Headlight Sealant Automotive Accessories for Most Vehicles",
     "type": "candidate",
@@ -34694,6 +34716,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ517PMY",
+    "title": "4pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Lens Hood Car Reversing Cover Black PVC Adhesive Weather Guard Rain",
+    "type": "candidate",
+    "score": 43.0,
+    "price": 6.99,
+    "bsr": 13040,
+    "image_url": "https://m.media-amazon.com/images/I/71EBS3z3NWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ517PMY",
+    "walmart_url": null
+  },
+  {
     "asin": "B075XJ11K9",
     "title": "Kohree 320 Lumen LED RV Exterior Porch Light | 12V DC, Clear and Amber Lenses Included, No Switch, Replacement Light for RVs,",
     "type": "candidate",
@@ -36421,17 +36454,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ517PMY",
-    "title": "4pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Lens Hood Car Reversing Cover Black PVC Adhesive Weather Guard Rain",
-    "type": "candidate",
-    "score": 40.75,
-    "price": 6.99,
-    "bsr": 15070,
-    "image_url": "https://m.media-amazon.com/images/I/71EBS3z3NWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ517PMY",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHDKYK4R",
     "title": "30A 125V NEMA TT-30P RV Replacement Male Plug with Handle, 3750 Watts",
     "type": "candidate",
@@ -37639,17 +37661,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/41s8387fYkL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H729N822",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9NZNYXZ",
-    "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
-    "type": "candidate",
-    "score": 39.4,
-    "price": 13.52,
-    "bsr": 6747,
-    "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
     "walmart_url": null
   },
   {
