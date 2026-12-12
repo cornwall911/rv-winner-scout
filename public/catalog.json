@@ -1419,17 +1419,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HTQB4NN1",
-    "title": "PECRON Portable Power Station F2000 LFP, 1920Wh LFP Battery, 2400W AC",
-    "type": "winner",
-    "score": 84.05,
-    "price": 599.0,
-    "bsr": 23134,
-    "image_url": "https://m.media-amazon.com/images/I/61EK9ZygOxL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HTQB4NN1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGGSV85B",
     "title": "RV Vent Fan 10-Speed Roof Vent Fan with Remote Control &amp; Rain Sensor 14 inch",
     "type": "winner",
@@ -1526,6 +1515,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61t9aVm405L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H717N7Y6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HTQB4NN1",
+    "title": "PECRON Portable Power Station F2000 LFP, 1920Wh LFP Battery, 2400W AC",
+    "type": "winner",
+    "score": 83.75,
+    "price": 599.0,
+    "bsr": 15536,
+    "image_url": "https://m.media-amazon.com/images/I/61EK9ZygOxL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HTQB4NN1",
     "walmart_url": null
   },
   {
@@ -3344,17 +3344,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHRY9LZ6",
-    "title": "LIVOWALNY 350W Portable Power Inverter Compatible with Ryobi 18V Battery (Tool Only), Compact Station: 2x70W USB-C PD, AC, USB-A, 12V DC, 800lm LED &amp; Display – Camping, Jobsite, Road Trip, Emergency",
-    "type": "should_test",
-    "score": 79.3,
-    "price": 56.99,
-    "bsr": 22150,
-    "image_url": "https://m.media-amazon.com/images/I/71FscQVsHLL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHRY9LZ6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJH32RVP",
     "title": "RV Keyless Entry Door Lock with Fingerprint Remote and Keypad for Camper",
     "type": "should_test",
@@ -3495,6 +3484,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61V-vOLMppL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4Q7YY4T",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHRY9LZ6",
+    "title": "LIVOWALNY 350W Portable Power Inverter Compatible with Ryobi 18V Battery (Tool Only), Compact Station: 2x70W USB-C PD, AC, USB-A, 12V DC, 800lm LED &amp; Display – Camping, Jobsite, Road Trip, Emergency",
+    "type": "should_test",
+    "score": 78.9,
+    "price": 56.99,
+    "bsr": 14149,
+    "image_url": "https://m.media-amazon.com/images/I/71FscQVsHLL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHRY9LZ6",
     "walmart_url": null
   },
   {
@@ -4224,17 +4224,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF4JKGMC",
-    "title": "Jackery Solar Generator 1000 Plus v2 200W Solar Panel",
-    "type": "should_test",
-    "score": 77.45,
-    "price": 949.0,
-    "bsr": 18569,
-    "image_url": "https://m.media-amazon.com/images/I/61MICgKkURL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF4JKGMC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H1GYXTF6",
     "title": "RV Exterior Sprayer Kit Without Port, 16.4FT Coiled Water Hose with 8-Pattern Sprayer &amp; GHT 3/4&quot; Quick Connect Adapter,Waterproof Bag Anti-Kink Coil Hose",
     "type": "should_test",
@@ -4287,6 +4276,17 @@
     "bsr": 22062,
     "image_url": "https://m.media-amazon.com/images/I/710ZXi8pelL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6NW8H7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF4JKGMC",
+    "title": "Jackery Solar Generator 1000 Plus v2 200W Solar Panel",
+    "type": "should_test",
+    "score": 77.25,
+    "price": 949.0,
+    "bsr": 13602,
+    "image_url": "https://m.media-amazon.com/images/I/61MICgKkURL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF4JKGMC",
     "walmart_url": null
   },
   {
@@ -6039,17 +6039,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPL9YG1R",
-    "title": "Oxygenics BodySpa RV Matte Black Handheld Shower Head",
-    "type": "should_test",
-    "score": 72.6,
-    "price": 60.08,
-    "bsr": 145882,
-    "image_url": "https://m.media-amazon.com/images/I/51OJxToXkVL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPL9YG1R",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H9KCGGLR",
     "title": "Rocoren Starlink Mini Car Adapter 10FT 60W DC USB-C 45W USB-A 30W 12V-24V",
     "type": "should_test",
@@ -6146,6 +6135,17 @@
     "bsr": 18466,
     "image_url": "https://m.media-amazon.com/images/I/71UhQ3L1oxL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8CXFW7J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPL9YG1R",
+    "title": "Oxygenics BodySpa RV Matte Black Handheld Shower Head",
+    "type": "should_test",
+    "score": 72.25,
+    "price": 49.95,
+    "bsr": 174469,
+    "image_url": "https://m.media-amazon.com/images/I/51OJxToXkVL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPL9YG1R",
     "walmart_url": null
   },
   {
@@ -9108,6 +9108,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ6D435J",
+    "title": "100W Power Inverter for Vehicle: Orange Direct Cigarette Lighter Car Charger Adapter - Fanless Ultra Compact Silent Plug-in Outlet for Laptop CPAP Camping Road Trip &amp; Emergency",
+    "type": "should_test",
+    "score": 65.45,
+    "price": 19.99,
+    "bsr": 12256,
+    "image_url": "https://m.media-amazon.com/images/I/61mUICnW1AL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ6D435J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5W87QDM",
     "title": "WSDCAM Two-Way Bike Alarm 120dB, USB-C Rechargeable With Remote",
     "type": "should_test",
@@ -9633,17 +9644,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/7188rf9JTlL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRWHM3P",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ6D435J",
-    "title": "100W Power Inverter for Vehicle: Orange Direct Cigarette Lighter Car Charger Adapter - Fanless Ultra Compact Silent Plug-in Outlet for Laptop CPAP Camping Road Trip &amp; Emergency",
-    "type": "should_test",
-    "score": 64.65,
-    "price": 19.99,
-    "bsr": 12391,
-    "image_url": "https://m.media-amazon.com/images/I/61mUICnW1AL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ6D435J",
     "walmart_url": null
   },
   {
@@ -30514,6 +30514,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H44WB8QT",
+    "title": "5 in 1 RV Water Heater Replacement Kit for Atwood, Includes 91365 Circuit Board, 93844 Solenoid Gas Valve, 91638 Burner Tube, 91447 ECO Thermostat &amp; Thermal Cut Off, 93868 Spark Igniter",
+    "type": "candidate",
+    "score": 46.75,
+    "price": 89.99,
+    "bsr": 174382,
+    "image_url": "https://m.media-amazon.com/images/I/71K6KDBTnLL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H44WB8QT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9XSR655",
     "title": "Neptuiby Car Window Fan Solar Powered Car Vent Fan Dual-mode Blow/suction Ventilator Solar Fans for Vehicles Truck RV Backsea",
     "type": "candidate",
@@ -33096,17 +33107,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61tuSrN7B4L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJZS6GST",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H44WB8QT",
-    "title": "5 in 1 RV Water Heater Replacement Kit for Atwood, Includes 91365 Circuit Board, 93844 Solenoid Gas Valve, 91638 Burner Tube,",
-    "type": "candidate",
-    "score": 44.5,
-    "price": 89.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71K6KDBTnLL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H44WB8QT",
     "walmart_url": null
   },
   {
