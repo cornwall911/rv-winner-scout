@@ -1941,7 +1941,7 @@
     "type": "winner",
     "score": 82.75,
     "price": 29.99,
-    "bsr": 17788,
+    "bsr": 18293,
     "image_url": "https://m.media-amazon.com/images/I/81zCSOjJsML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCYHG4LJ",
     "walmart_url": null
@@ -33847,6 +33847,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLKGHTWY",
+    "title": "Deer Hoist for 2 Inch Truck Pickup Trailer Hitch Receiver Mount",
+    "type": "candidate",
+    "score": 44.0,
+    "price": 129.99,
+    "bsr": 17020,
+    "image_url": "https://m.media-amazon.com/images/I/81YZMCPNuGL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLKGHTWY",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDSNXCBT",
     "title": "2 Pcs Trailer Coupler Pins, 1/4&quot; x 4&quot; Square Towing Hitch Pins | Heavy-Duty Trailer Safety Coupler Pins, Wire Lock Pin, Trail",
     "type": "candidate",
@@ -39160,17 +39171,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLKGHTWY",
-    "title": "Deer Hoist for 2 Inch Truck Pickup Trailer Hitch Receiver Mount",
-    "type": "candidate",
-    "score": 37.5,
-    "price": 129.99,
-    "bsr": 15545,
-    "image_url": "https://m.media-amazon.com/images/I/81YZMCPNuGL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLKGHTWY",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HQ5R96PV",
     "title": "Portable Outdoor Hand Crank Emergency Generator with Radio Light | 1000mAh LED Flashlight,Electronic Igniter, Survival Gear f",
     "type": "candidate",
@@ -40777,17 +40777,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNX3H851",
-    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
-    "type": "candidate",
-    "score": 34.75,
-    "price": 64.99,
-    "bsr": 2464748,
-    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5LF18Z3",
     "title": "G361 RV Keys, 3 Pack Precut Replacement Keys | G301-G390 Series RV Keys Compatible with Global Link RV Trailer Camper Locks,",
     "type": "candidate",
@@ -40928,6 +40917,17 @@
     "bsr": 172918,
     "image_url": "https://m.media-amazon.com/images/I/81BcqUQ0kAL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6PQ29T5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNX3H851",
+    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
+    "type": "candidate",
+    "score": 34.25,
+    "price": 64.99,
+    "bsr": 2532151,
+    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
     "walmart_url": null
   },
   {
@@ -46588,9 +46588,9 @@
     "asin": "B0HJ7K7RLH",
     "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
     "type": "candidate",
-    "score": 16.75,
+    "score": 17.0,
     "price": 26.88,
-    "bsr": 554725,
+    "bsr": 677722,
     "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
     "walmart_url": null
