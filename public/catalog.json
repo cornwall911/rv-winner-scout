@@ -1936,6 +1936,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ52TG3B",
+    "title": "RV Insulated Door Cover, Magnetic Thermal Door Curtain, Black",
+    "type": "winner",
+    "score": 82.75,
+    "price": 39.99,
+    "bsr": 23855,
+    "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HB4NXXZ3",
     "title": "Treeligo 12V Truck Air Conditioner, Mini Split AC Unit, 8000 BTU Fast Cooling DC Air Conditioner for Semi Truck, Camper, Cons",
     "type": "winner",
@@ -2395,6 +2406,17 @@
     "bsr": 60655,
     "image_url": "https://m.media-amazon.com/images/I/81Vqm8qeW9L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGKL8DLL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC6RZBXL",
+    "title": "AP1000 1800W Portable Power Station with 200W Solar Panel",
+    "type": "winner",
+    "score": 81.7,
+    "price": 659.99,
+    "bsr": 22029,
+    "image_url": "https://m.media-amazon.com/images/I/81E+vmbIRJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC6RZBXL",
     "walmart_url": null
   },
   {
@@ -4697,17 +4719,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC6RZBXL",
-    "title": "AP1000 1800W Portable Power Station with 200W Solar Panel",
-    "type": "should_test",
-    "score": 76.35,
-    "price": 659.99,
-    "bsr": 24504,
-    "image_url": "https://m.media-amazon.com/images/I/81E+vmbIRJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC6RZBXL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8P9PY9N",
     "title": "LXYIUTRW 12V DC RV Air Conditioner, Heating and Cooling Rooftop Air Conditioner with Remote &amp; Panel Control Universal for RVs",
     "type": "should_test",
@@ -4826,17 +4837,6 @@
     "bsr": 47481,
     "image_url": "https://m.media-amazon.com/images/I/611EEBxy8wL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6GRRYPT",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ52TG3B",
-    "title": "RV Insulated Door Cover, Magnetic Thermal Door Curtain, Black",
-    "type": "should_test",
-    "score": 76.0,
-    "price": 39.99,
-    "bsr": 25697,
-    "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
     "walmart_url": null
   },
   {
@@ -36074,7 +36074,7 @@
     "type": "candidate",
     "score": 42.0,
     "price": 26.99,
-    "bsr": 20995,
+    "bsr": 23643,
     "image_url": "https://m.media-amazon.com/images/I/71GY9Nj0-1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGRW675H",
     "walmart_url": null
