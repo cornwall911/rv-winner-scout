@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-12T16:21:26.084120+00:00",
-  "finished_at": "2026-12-12T19:06:35.982669+00:00",
+  "started_at": "2026-12-13T15:22:01.817427+00:00",
+  "finished_at": "2026-12-13T18:07:09.965023+00:00",
   "amazon": {
     "ok": true,
-    "products_seen": 4460,
+    "products_seen": 4447,
     "error": null
   },
   "walmart": {
