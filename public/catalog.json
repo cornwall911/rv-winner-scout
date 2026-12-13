@@ -2288,17 +2288,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ6YVG6L",
-    "title": "RV Insulated Door Cover, Magnetic Thermal Curtain, 33 x 80 Inch",
-    "type": "winner",
-    "score": 82.0,
-    "price": 37.49,
-    "bsr": 34101,
-    "image_url": "https://m.media-amazon.com/images/I/71cH86Uj-JL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ6YVG6L",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H9D79QKV",
     "title": "Banrterd 65,000 BTU RV Tankless Water Heater, 12V DC, 18x18 inches Black | with Dual Water Outlet, On Demand Instant Hot Wate",
     "type": "winner",
@@ -2417,6 +2406,17 @@
     "bsr": 60882,
     "image_url": "https://m.media-amazon.com/images/I/810kfQ8kkYL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHH8GLM4",
+    "title": "Wireless RV Leveling System, App RV Level for Motorhome Travel Trailer",
+    "type": "winner",
+    "score": 81.75,
+    "price": 55.99,
+    "bsr": 58198,
+    "image_url": "https://m.media-amazon.com/images/I/81-wadEeTCL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHH8GLM4",
     "walmart_url": null
   },
   {
@@ -2582,17 +2582,6 @@
     "bsr": 23286,
     "image_url": "https://m.media-amazon.com/images/I/61T+PKtXYhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGGJBFYN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHH8GLM4",
-    "title": "Wireless RV Leveling System, App RV Level for Motorhome Travel Trailer",
-    "type": "winner",
-    "score": 81.25,
-    "price": 55.99,
-    "bsr": 71386,
-    "image_url": "https://m.media-amazon.com/images/I/81-wadEeTCL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHH8GLM4",
     "walmart_url": null
   },
   {
@@ -3469,8 +3458,8 @@
     "title": "80 x 33 RV Door Cover, Magnetic RV Door Insulated Cover for Winter",
     "type": "should_test",
     "score": 79.0,
-    "price": 29.99,
-    "bsr": 50570,
+    "price": 27.99,
+    "bsr": 55598,
     "image_url": "https://m.media-amazon.com/images/I/81ctQfvQ8CL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBB6CKNY",
     "walmart_url": null
@@ -5475,6 +5464,17 @@
     "bsr": 63377,
     "image_url": "https://m.media-amazon.com/images/I/61D-xH-pAqL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCFPTRT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ6YVG6L",
+    "title": "RV Insulated Door Cover, Magnetic Thermal Curtain, 33 x 80 Inch",
+    "type": "should_test",
+    "score": 74.45,
+    "price": 37.49,
+    "bsr": 39303,
+    "image_url": "https://m.media-amazon.com/images/I/71cH86Uj-JL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ6YVG6L",
     "walmart_url": null
   },
   {
@@ -8272,6 +8272,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCNJ9SP8",
+    "title": "RV Frame Stabilizer with Replaceable Support Heads, Heavy Duty Anti-Wobble Trailer Stabilizer for I-Beam &amp; Box Frame Chassis, Ratchet Tension System for Travel Trailers, 5th Wheels &amp; Motorhomes",
+    "type": "should_test",
+    "score": 67.35,
+    "price": 85.49,
+    "bsr": 56230,
+    "image_url": "https://m.media-amazon.com/images/I/61NFA8UL6mL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCNJ9SP8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDYZHGCV",
     "title": "SinKeu 300W Portable Power Station, 260Wh Solar Generator",
     "type": "should_test",
@@ -9460,6 +9471,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHRX8M19",
+    "title": "Johorn 2.5&quot; Hitch Holder for 2019-2027 Dodge Ram 2500 3500 Truck Bed",
+    "type": "should_test",
+    "score": 65.0,
+    "price": 158.99,
+    "bsr": 51789,
+    "image_url": "https://m.media-amazon.com/images/I/612leFQ2q-L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHRX8M19",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HPS9F6YM",
     "title": "Leakbee 2-in-1 RV Accessories Gas Detector,Replace The Old RV Gas Detector #31011,100dB Loud Alarm,12V DC for Motorhome Trave",
     "type": "should_test",
@@ -10062,17 +10084,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81S1ATxwnKL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2YF9LQ2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCNJ9SP8",
-    "title": "RV Frame Stabilizer with Replaceable Support Heads, Heavy Duty Anti-Wobble Trailer Stabilizer for I-Beam &amp; Box Frame Chassis,",
-    "type": "should_test",
-    "score": 64.15,
-    "price": 85.49,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61NFA8UL6mL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCNJ9SP8",
     "walmart_url": null
   },
   {
@@ -18293,17 +18304,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCNMLDD9",
-    "title": "10x20 FT RV Outdoor Mat, Lightweight Foldable Blue-Gray RV Patio Rug",
-    "type": "candidate",
-    "score": 64.75,
-    "price": 99.99,
-    "bsr": 32062,
-    "image_url": "https://m.media-amazon.com/images/I/71MVBF+KHkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCNMLDD9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HK8RQ9CF",
     "title": "4pcs Backup Camera Rain Cover Rear View Hood Waterproof Lens Shield for Car",
     "type": "candidate",
@@ -20130,6 +20130,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCNMLDD9",
+    "title": "10x20 FT RV Outdoor Mat, Lightweight Foldable Blue-Gray RV Patio Rug",
+    "type": "candidate",
+    "score": 57.1,
+    "price": 99.99,
+    "bsr": 40822,
+    "image_url": "https://m.media-amazon.com/images/I/71MVBF+KHkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCNMLDD9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5MC9P8F",
     "title": "Fydun RV Step Stool Folding Step Stool Platform Adjustable Height 8 9 10 in 330 lbs Capacity with Non Slip Platform Rubber Fo",
     "type": "candidate",
@@ -20897,17 +20908,6 @@
     "bsr": 52051,
     "image_url": "https://m.media-amazon.com/images/I/81oN1lZHZUL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ75XWVP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGKP721G",
-    "title": "Adjustable Trailer Hitch for 2.5&quot; Receiver,Heavy Duty 6&quot; Drop Tow Hitch",
-    "type": "candidate",
-    "score": 55.5,
-    "price": 129.99,
-    "bsr": 28900,
-    "image_url": "https://m.media-amazon.com/images/I/71HXzRRdHbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKP721G",
     "walmart_url": null
   },
   {
@@ -23955,6 +23955,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61JAa1ba-eL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMJ52324",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGKP721G",
+    "title": "Adjustable Trailer Hitch for 2.5&quot; Receiver,Heavy Duty 6&quot; Drop Tow Hitch",
+    "type": "candidate",
+    "score": 51.5,
+    "price": 129.99,
+    "bsr": 34967,
+    "image_url": "https://m.media-amazon.com/images/I/71HXzRRdHbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKP721G",
     "walmart_url": null
   },
   {
@@ -39336,6 +39347,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCZFDR4R",
+    "title": "4 Packs Car Wheel Dolly Set, Heavy Duty 7000lbs Steel Vehicle Dolly, Red",
+    "type": "candidate",
+    "score": 37.5,
+    "price": 109.99,
+    "bsr": 52818,
+    "image_url": "https://m.media-amazon.com/images/I/71OuBRCsjlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCZFDR4R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HC17VBCP",
     "title": "6.5&quot; RV Ceiling Vent Cover with Adjustable Louver for 4-5/8&quot; Ducting",
     "type": "candidate",
@@ -40257,17 +40279,6 @@
     "bsr": 447245,
     "image_url": "https://m.media-amazon.com/images/I/61dhPsFVeGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN1X2QZP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCZFDR4R",
-    "title": "4 Packs Car Wheel Dolly Set, Heavy Duty 7000lbs Steel Vehicle Dolly, Red",
-    "type": "candidate",
-    "score": 35.5,
-    "price": 109.99,
-    "bsr": 57986,
-    "image_url": "https://m.media-amazon.com/images/I/71OuBRCsjlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCZFDR4R",
     "walmart_url": null
   },
   {
@@ -41357,6 +41368,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61qHcZwipCL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7WW7SCQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBVMF9YF",
+    "title": "3/8&quot; x 4&quot; Trailer Hitch Pin",
+    "type": "candidate",
+    "score": 33.6,
+    "price": 15.99,
+    "bsr": 40598,
+    "image_url": "https://m.media-amazon.com/images/I/61-fig3jVML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBVMF9YF",
     "walmart_url": null
   },
   {
@@ -44187,6 +44209,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJKSNTW",
+    "title": "for ATV UTV 3-Way Trailer Hitch Adapter with 2 Inch Tow Ball Mount",
+    "type": "candidate",
+    "score": 29.5,
+    "price": 28.99,
+    "bsr": 49320,
+    "image_url": "https://m.media-amazon.com/images/I/71yx2pDtS8L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJKSNTW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKRK9YHL",
     "title": "4 3/4&quot; Square Extrusion Slide Out Cover Tan RV",
     "type": "candidate",
@@ -44220,17 +44253,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJKSNTW",
-    "title": "for ATV UTV 3-Way Trailer Hitch Adapter with 2 Inch Tow Ball Mount",
-    "type": "candidate",
-    "score": 29.25,
-    "price": 28.99,
-    "bsr": 58778,
-    "image_url": "https://m.media-amazon.com/images/I/71yx2pDtS8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJKSNTW",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HG4SLCT6",
     "title": "Heavy-Duty Trailer Hitch Pin &amp; Clip with Grooved Head,Towing Hitch Clips &amp; pins,Trailer Hitch Pin &amp; Clip, 5/8-Inch Diameter,Fits 2-1/2 or 2-Inch Receiver Black (2Pack)",
     "type": "candidate",
@@ -44250,17 +44272,6 @@
     "bsr": 452985,
     "image_url": "https://m.media-amazon.com/images/I/61HklJqjLwL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HR7PXXPD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPDNKLS5",
-    "title": "KYX Snowmobile Dolly with 1750 LBS Capacity,Heavy Duty Snowmobile Dolly Set",
-    "type": "candidate",
-    "score": 29.0,
-    "price": 59.98,
-    "bsr": 34914,
-    "image_url": "https://m.media-amazon.com/images/I/71qgXC4yb9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPDNKLS5",
     "walmart_url": null
   },
   {
@@ -44594,6 +44605,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HH182ZP4",
+    "title": "1/2&quot; x 4&quot; Trailer Hitch Pin, 2 Pack, Clevis Pin, Red Rubber Handle Safety Clip &amp; Anti-Loss Cable, Towing Hitch Pins for Utility Trailers, Tractors, Lawn Mowers, ATVs, UTVs &amp; Golf Carts",
+    "type": "candidate",
+    "score": 28.0,
+    "price": 11.99,
+    "bsr": 40469,
+    "image_url": "https://m.media-amazon.com/images/I/61zbgVF48gL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH182ZP4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7LM16MX",
     "title": "2 PCS Car Air Conditioning Wind Deflector, ABS Rectangle Car Air Vent Wind Deflector, Adjustable Clip-on Auto AC Vent Mount, for Women &amp; Mom, for Most Vehicles (Black)",
     "type": "candidate",
@@ -44701,6 +44723,17 @@
     "bsr": 648132,
     "image_url": "https://m.media-amazon.com/images/I/51pgwpKnCXL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBVFFG39",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPDNKLS5",
+    "title": "KYX Snowmobile Dolly with 1750 LBS Capacity,Heavy Duty Snowmobile Dolly Set",
+    "type": "candidate",
+    "score": 27.5,
+    "price": 59.98,
+    "bsr": 40660,
+    "image_url": "https://m.media-amazon.com/images/I/71qgXC4yb9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPDNKLS5",
     "walmart_url": null
   },
   {
@@ -45636,17 +45669,6 @@
     "bsr": 169321,
     "image_url": "https://m.media-amazon.com/images/I/61feVSyLuQL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H958JGVB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH182ZP4",
-    "title": "1/2&quot; x 4&quot; Trailer Hitch Pin, 2 Pack, Clevis Pin, Red Rubber Handle Safety Clip &amp; Anti-Loss Cable, Towing Hitch Pins for Utility Trailers, Tractors, Lawn Mowers, ATVs, UTVs &amp; Golf Carts",
-    "type": "candidate",
-    "score": 25.0,
-    "price": 12.99,
-    "bsr": 52102,
-    "image_url": "https://m.media-amazon.com/images/I/61zbgVF48gL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH182ZP4",
     "walmart_url": null
   },
   {
