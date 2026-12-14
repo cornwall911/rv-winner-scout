@@ -1221,6 +1221,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFCVVZ21",
+    "title": "350W Pure Sine Wave Power Inverter for Ryobi 18V Battery, 2-Bay",
+    "type": "winner",
+    "score": 85.35,
+    "price": 85.99,
+    "bsr": 72154,
+    "image_url": "https://m.media-amazon.com/images/I/71AY5l8VN7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFCVVZ21",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMWDTQQP",
     "title": "AUTO-VOX Wireless RV Backup Camera with Triple-Split 3-Cameras System",
     "type": "winner",
@@ -1449,17 +1460,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61R2DV3pO6L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4S6W3KZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFCVVZ21",
-    "title": "350W Pure Sine Wave Power Inverter for Ryobi 18V Battery, 2-Bay",
-    "type": "winner",
-    "score": 84.2,
-    "price": 85.99,
-    "bsr": 54075,
-    "image_url": "https://m.media-amazon.com/images/I/71AY5l8VN7L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFCVVZ21",
     "walmart_url": null
   },
   {
@@ -2542,11 +2542,11 @@
   },
   {
     "asin": "B0HFQTW531",
-    "title": "Starlink Mini Car Adapter, Dual PD 35W+USB 30W, 12V-24V, 16.4FT",
+    "title": "Starlink Mini Car Adapter, Dual USB 65W+DC 60W, 12V-24V, 16.4FT",
     "type": "winner",
     "score": 81.5,
-    "price": 33.99,
-    "bsr": null,
+    "price": 24.99,
+    "bsr": 58175,
     "image_url": "https://m.media-amazon.com/images/I/61bCs3RnBOL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFQTW531",
     "walmart_url": null
@@ -2560,17 +2560,6 @@
     "bsr": 59480,
     "image_url": "https://m.media-amazon.com/images/I/71ipSslqnfL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHDW9N5T",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK862C8P",
-    "title": "3600W Portable Power Station PowerMax 3600PE with 200W Solar Panel",
-    "type": "winner",
-    "score": 81.5,
-    "price": 1099.0,
-    "bsr": 54137,
-    "image_url": "https://m.media-amazon.com/images/I/81Pm-MwA0KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK862C8P",
     "walmart_url": null
   },
   {
@@ -2684,17 +2673,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJCYZQTB",
-    "title": "XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel",
-    "type": "winner",
-    "score": 81.0,
-    "price": 1099.99,
-    "bsr": 50670,
-    "image_url": "https://m.media-amazon.com/images/I/810kfQ8kkYL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJG764YX",
     "title": "Full Metal RV Door Lock, 10-Digit Keypad for Most Trailers &amp; 5th Wheels | Fingerprint Lock, Voice Prompt, Easy Install, Dual-",
     "type": "winner",
@@ -2802,6 +2780,17 @@
     "bsr": 53570,
     "image_url": "https://m.media-amazon.com/images/I/71z15+GpeoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7HHC377",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H5C6KTNW",
+    "title": "300W Car Power Inverter with Starlink Mini Adapter",
+    "type": "winner",
+    "score": 80.75,
+    "price": 36.98,
+    "bsr": 68594,
+    "image_url": "https://m.media-amazon.com/images/I/71hV3ISG+FL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H5C6KTNW",
     "walmart_url": null
   },
   {
@@ -4004,17 +3993,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H5C6KTNW",
-    "title": "300W Car Power Inverter with Starlink Mini Adapter",
-    "type": "should_test",
-    "score": 78.1,
-    "price": 36.98,
-    "bsr": 55648,
-    "image_url": "https://m.media-amazon.com/images/I/71hV3ISG+FL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H5C6KTNW",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN1K7V6L",
     "title": "WOOCARTY 1080P 7&quot; Wireless Backup Camera System for Furrion Pre-Wired RV Truck, DVR Split Screen Monitor &amp; Magnetic IR Night",
     "type": "should_test",
@@ -4254,6 +4232,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61OO1Sh4DEL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZZVKRXP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJCYZQTB",
+    "title": "XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel",
+    "type": "should_test",
+    "score": 77.5,
+    "price": 1099.99,
+    "bsr": 56815,
+    "image_url": "https://m.media-amazon.com/images/I/810kfQ8kkYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
     "walmart_url": null
   },
   {
@@ -4551,6 +4540,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81AkLG9jwBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCB18KP3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK862C8P",
+    "title": "3600W Portable Power Station PowerMax 3600PE with 200W Solar Panel",
+    "type": "should_test",
+    "score": 76.95,
+    "price": 1099.0,
+    "bsr": 52465,
+    "image_url": "https://m.media-amazon.com/images/I/81Pm-MwA0KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK862C8P",
     "walmart_url": null
   },
   {
@@ -36465,17 +36465,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNRLVPB8",
-    "title": "Manual Hand Crank Phone Chargers Dynamo USB Charger for Power Outages,2Pack",
-    "type": "candidate",
-    "score": 42.0,
-    "price": 12.39,
-    "bsr": 42255,
-    "image_url": "https://m.media-amazon.com/images/I/61qipMYZfWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNRLVPB8",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMX37XY5",
     "title": "RV Roof Cover for Winnebago Adventurer 30T 2019-2020, 420D Oxford Fabric Motorhome Top Tarp for Class A RV, Outdoor Roof Canopy with Tie Down Cords for Parked Motorhomes",
     "type": "candidate",
@@ -36660,6 +36649,17 @@
     "bsr": 53117,
     "image_url": "https://m.media-amazon.com/images/I/71i5E+EcVVL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGBR7V7F",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPPBWNZ6",
+    "title": "2-Pack Hand Crank Phone Charger USB Manual Generator Hand",
+    "type": "candidate",
+    "score": 41.75,
+    "price": 10.99,
+    "bsr": 54043,
+    "image_url": "https://m.media-amazon.com/images/I/51d1hnwkhJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPPBWNZ6",
     "walmart_url": null
   },
   {
@@ -37048,17 +37048,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPPBWNZ6",
-    "title": "2-Pack Hand Crank Phone Charger USB Manual Generator Hand",
-    "type": "candidate",
-    "score": 41.25,
-    "price": 10.99,
-    "bsr": 58721,
-    "image_url": "https://m.media-amazon.com/images/I/51d1hnwkhJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPPBWNZ6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMCM82T5",
     "title": "LULLYY *12 VOLT RV LED DREAM LIGHTING LED WHITE 4 1/2&quot; ROUND",
     "type": "candidate",
@@ -37067,6 +37056,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/616UUgatLVL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCM82T5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNRLVPB8",
+    "title": "Manual Hand Crank Phone Chargers Dynamo USB Charger for Power Outages,2Pack",
+    "type": "candidate",
+    "score": 41.0,
+    "price": 13.39,
+    "bsr": 49204,
+    "image_url": "https://m.media-amazon.com/images/I/61qipMYZfWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNRLVPB8",
     "walmart_url": null
   },
   {
