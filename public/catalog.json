@@ -1936,17 +1936,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ52TG3B",
-    "title": "RV Insulated Door Cover, Magnetic Thermal Door Curtain, Black",
-    "type": "winner",
-    "score": 82.75,
-    "price": 39.99,
-    "bsr": 23855,
-    "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB4NXXZ3",
     "title": "Treeligo 12V Truck Air Conditioner, Mini Split AC Unit, 8000 BTU Fast Cooling DC Air Conditioner for Semi Truck, Camper, Cons",
     "type": "winner",
@@ -2307,17 +2296,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/716F1UA5s5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZ2RS58N",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0GZGF2SWX",
-    "title": "Agrieyes T312C Wireless Trailer Lights w/Receiver, Magnetic Tow Light",
-    "type": "winner",
-    "score": 82.0,
-    "price": 95.99,
-    "bsr": 2332,
-    "image_url": "https://m.media-amazon.com/images/I/71Mpk7eqTRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GZGF2SWX",
     "walmart_url": null
   },
   {
@@ -2695,6 +2673,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0GZGF2SWX",
+    "title": "Agrieyes T312C Wireless Trailer Lights w/Receiver, Magnetic Tow Light",
+    "type": "winner",
+    "score": 81.0,
+    "price": 95.99,
+    "bsr": 2066,
+    "image_url": "https://m.media-amazon.com/images/I/71Mpk7eqTRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GZGF2SWX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJCYZQTB",
     "title": "XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel",
     "type": "winner",
@@ -3000,6 +2989,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61IKhum3RrL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQP96D6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK7LCFV1",
+    "title": "160LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
+    "type": "winner",
+    "score": 80.25,
+    "price": 56.99,
+    "bsr": 28211,
+    "image_url": "https://m.media-amazon.com/images/I/71k8rHdzGuL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK7LCFV1",
     "walmart_url": null
   },
   {
@@ -4884,6 +4884,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ52TG3B",
+    "title": "RV Insulated Door Cover, Magnetic Thermal Door Curtain, Black",
+    "type": "should_test",
+    "score": 76.0,
+    "price": 39.99,
+    "bsr": 19614,
+    "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKG7BXY5",
     "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
     "type": "should_test",
@@ -5321,17 +5332,6 @@
     "bsr": 10036,
     "image_url": "https://m.media-amazon.com/images/I/71bfpz8rCRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H1MZPMTD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK7LCFV1",
-    "title": "160LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
-    "type": "should_test",
-    "score": 75.15,
-    "price": 56.99,
-    "bsr": 32006,
-    "image_url": "https://m.media-amazon.com/images/I/71k8rHdzGuL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK7LCFV1",
     "walmart_url": null
   },
   {
