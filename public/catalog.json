@@ -2398,6 +2398,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC6K52WC",
+    "title": "AP1000 1800W Portable Power Station, 1024Wh LiFePO4 Battery",
+    "type": "winner",
+    "score": 81.75,
+    "price": 399.99,
+    "bsr": 18121,
+    "image_url": "https://m.media-amazon.com/images/I/41w6c1Xl83L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC6K52WC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGKL8DLL",
     "title": "350W Pure Sine Wave Inverter for Ryobi 18V Battery, 4-Bay",
     "type": "winner",
@@ -2439,17 +2450,6 @@
     "bsr": 50454,
     "image_url": "https://m.media-amazon.com/images/I/71EHE6TenDL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCQHYJJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC6K52WC",
-    "title": "AP1000 1800W Portable Power Station, 1024Wh LiFePO4 Battery",
-    "type": "winner",
-    "score": 81.6,
-    "price": 399.99,
-    "bsr": 19604,
-    "image_url": "https://m.media-amazon.com/images/I/41w6c1Xl83L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC6K52WC",
     "walmart_url": null
   },
   {
@@ -4565,17 +4565,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF4JKGMC",
-    "title": "Jackery Solar Generator 1000 Plus v2 200W Solar Panel",
-    "type": "should_test",
-    "score": 76.95,
-    "price": 949.0,
-    "bsr": 12186,
-    "image_url": "https://m.media-amazon.com/images/I/61MICgKkURL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF4JKGMC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H45LF1S8",
     "title": "Frezon DC 24V RV Air Conditioner 13000btu Truck Air Conditioner Split AC for Camping Vehicles Trucks RVs Trailers Excavators",
     "type": "should_test",
@@ -4617,6 +4606,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71xy+6uFcSL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GYDCH27K",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF4JKGMC",
+    "title": "Jackery Solar Generator 1000 Plus v2 200W Solar Panel",
+    "type": "should_test",
+    "score": 76.75,
+    "price": 949.0,
+    "bsr": 13230,
+    "image_url": "https://m.media-amazon.com/images/I/61MICgKkURL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF4JKGMC",
     "walmart_url": null
   },
   {
@@ -14663,6 +14663,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQ3MXK4Z",
+    "title": "8 Gallon Electric Tank Water Heater, 120V 1500W Under Sink Instant Hot Tank Water Heater for RV, Camper, Kitchen, Food Truck, Wall or Floor Mounted, White",
+    "type": "should_test",
+    "score": 58.75,
+    "price": 179.99,
+    "bsr": 175201,
+    "image_url": "https://m.media-amazon.com/images/I/51l1XuLRlTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ3MXK4Z",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8ZBVY5K",
     "title": "SHOPCORP RV Black Tank Flush Kit, 3&quot; Gate Valve, 45 Degree Reverse Flush",
     "type": "should_test",
@@ -15452,17 +15463,6 @@
     "bsr": 1432921,
     "image_url": "https://m.media-amazon.com/images/I/71SsMHj4TzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HL4XRPDM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HQ3MXK4Z",
-    "title": "Feelrogast 8 Gallon Electric Tank Water Heater, 120V 1500W Under Sink Instant Hot Tank Water Heater for RV, Camper, Kitchen,",
-    "type": "should_test",
-    "score": 57.0,
-    "price": 179.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51l1XuLRlTL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ3MXK4Z",
     "walmart_url": null
   },
   {
@@ -19184,17 +19184,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC6KR24X",
-    "title": "2 in 1 RV Gravity Water Fill Inlet Funnel,Hands-Free Water Tank Fill Funnel",
-    "type": "candidate",
-    "score": 61.2,
-    "price": 19.99,
-    "bsr": 139805,
-    "image_url": "https://m.media-amazon.com/images/I/51vT2VFG2DL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC6KR24X",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H36R4D2C",
     "title": "3 Pack RV Shower Corner Storage Bar, Camper Bathroom Organizer Accessories | Keeps Shower Essentials Secure and Organization,",
     "type": "candidate",
@@ -19423,6 +19412,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71PuB9e5ZYL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H33C8TZ6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC6KR24X",
+    "title": "2 in 1 RV Gravity Water Fill Inlet Funnel,Hands-Free Water Tank Fill Funnel",
+    "type": "candidate",
+    "score": 60.05,
+    "price": 19.99,
+    "bsr": 162032,
+    "image_url": "https://m.media-amazon.com/images/I/51vT2VFG2DL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC6KR24X",
     "walmart_url": null
   },
   {
@@ -23867,17 +23867,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51jOG1sDnoL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDFY2VV",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0GVY5VPY6",
-    "title": "30 Amp to 110V 20 Amp RV Power Adapter, NEMA TT-30P to 3x5-15R/20R with LED",
-    "type": "candidate",
-    "score": 52.0,
-    "price": 16.99,
-    "bsr": 24487,
-    "image_url": "https://m.media-amazon.com/images/I/71fLsYeU-jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GVY5VPY6",
     "walmart_url": null
   },
   {
@@ -31020,6 +31009,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0GVY5VPY6",
+    "title": "30 Amp to 110V 20 Amp RV Power Adapter, NEMA TT-30P to 3x5-15R/20R with LED",
+    "type": "candidate",
+    "score": 46.5,
+    "price": 16.99,
+    "bsr": 17026,
+    "image_url": "https://m.media-amazon.com/images/I/71fLsYeU-jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GVY5VPY6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HNVLBZ78",
     "title": "MAXSA 2-Step RV Steps with Dual Handrails, Heavy-Duty 660 Lbs Max Load",
     "type": "candidate",
@@ -34243,6 +34243,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBP3F6DL",
+    "title": "T1028 RV Sewer Hose Adapter, 3 inch Rotating Rigid Pipe Adapter with Bayonet Hooks",
+    "type": "candidate",
+    "score": 43.95,
+    "price": 12.99,
+    "bsr": 179931,
+    "image_url": "https://m.media-amazon.com/images/I/61ntO3HxJkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBP3F6DL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGXT5D5W",
     "title": "8 Pack Trailer Roof Vent Mounting Kit Replacement",
     "type": "candidate",
@@ -34845,17 +34856,6 @@
     "bsr": 36549,
     "image_url": "https://m.media-amazon.com/images/I/71CnbEVM7pL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCB9PTGG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBP3F6DL",
-    "title": "T1028 RV Sewer Hose Adapter, 3 inch Rotating Rigid Pipe Adapter with Bayonet Hooks",
-    "type": "candidate",
-    "score": 43.45,
-    "price": 12.99,
-    "bsr": 165840,
-    "image_url": "https://m.media-amazon.com/images/I/61ntO3HxJkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBP3F6DL",
     "walmart_url": null
   },
   {
@@ -36212,6 +36212,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBR6Z12T",
+    "title": "650W Boat Engine Compartment Heater HMA650 Boat Bilge Heater, Yellow",
+    "type": "candidate",
+    "score": 42.25,
+    "price": 168.89,
+    "bsr": 161398,
+    "image_url": "https://m.media-amazon.com/images/I/61i5Upo3vPL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBR6Z12T",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHNQ58SS",
     "title": "4 PCS 1/4&quot; Trailer Coupler Pin with Anti-Loss Cable",
     "type": "candidate",
@@ -37265,17 +37276,6 @@
     "bsr": 144087,
     "image_url": "https://m.media-amazon.com/images/I/61U4zHnkn8L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6BLRL2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKWF55WH",
-    "title": "1.25&quot; Fresh Water Tank Hose Connection Kit for RV Camper Travel Trailer",
-    "type": "candidate",
-    "score": 40.9,
-    "price": 37.59,
-    "bsr": 185754,
-    "image_url": "https://m.media-amazon.com/images/I/813r2ZdvfvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKWF55WH",
     "walmart_url": null
   },
   {
@@ -40469,6 +40469,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9XRXDSB",
+    "title": "Alocs T1003-6MN RV Sewer Valve Handle Replacement for Waste Water Tank",
+    "type": "candidate",
+    "score": 36.25,
+    "price": 9.99,
+    "bsr": 160662,
+    "image_url": "https://m.media-amazon.com/images/I/61zR4+0474L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9XRXDSB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMFT4Q1G",
     "title": "F100091840 Pop-Up Hybrid Camper Bed Pole Connector Base for Forest River | 2 Pack F100091840 Pop-Up Hybrid Camper Bed Pole Co",
     "type": "candidate",
@@ -41709,6 +41720,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71dy-ak7CyL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFVXHBR7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKWF55WH",
+    "title": "1.25&quot; Fresh Water Tank Hose Connection Kit for RV Camper Travel Trailer",
+    "type": "candidate",
+    "score": 33.75,
+    "price": 37.79,
+    "bsr": 165993,
+    "image_url": "https://m.media-amazon.com/images/I/813r2ZdvfvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKWF55WH",
     "walmart_url": null
   },
   {
@@ -43373,17 +43395,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSMHHC2",
-    "title": "1-1/2&#x27;&#x27; Fill Hose for RV Concession Fresh Water Tank - With Two Clamps 3 FT",
-    "type": "candidate",
-    "score": 31.65,
-    "price": 16.99,
-    "bsr": 167304,
-    "image_url": "https://m.media-amazon.com/images/I/71LPcRF0p6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSMHHC2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HG4L1MR6",
     "title": "5.8 in RV Roof Vent Garnish Trim Ring for 14 x 14 in Vents, White",
     "type": "candidate",
@@ -43637,17 +43648,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9XRXDSB",
-    "title": "T1003-6MN RV Sewer Valve Handle Replacement for Waste Water Tank",
-    "type": "candidate",
-    "score": 31.25,
-    "price": 9.99,
-    "bsr": 142753,
-    "image_url": "https://m.media-amazon.com/images/I/61zR4+0474L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9XRXDSB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF83G56S",
     "title": "50&quot; RV Awning Inner Drive Arm Fit for Solera Regal 69&quot; Awning Arm Assembly Fit 50&quot;x1.75&quot; Black Aluminum Rail Anti-Rust Powder-Coated 383152 Awning Replacement Arm",
     "type": "candidate",
@@ -43898,6 +43898,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51lJqolTYbL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4PLYV3T",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDSMHHC2",
+    "title": "1-1/2&#x27;&#x27; Fill Hose for RV Concession Fresh Water Tank - With Two Clamps 3 FT",
+    "type": "candidate",
+    "score": 30.9,
+    "price": 16.99,
+    "bsr": 175321,
+    "image_url": "https://m.media-amazon.com/images/I/71LPcRF0p6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSMHHC2",
     "walmart_url": null
   },
   {
@@ -44814,6 +44825,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFHLSPL6",
+    "title": "DF-SA155-WT Chrome RV Shower Hose Guide Ring",
+    "type": "candidate",
+    "score": 29.45,
+    "price": 6.69,
+    "bsr": 182846,
+    "image_url": "https://m.media-amazon.com/images/I/51M30m8VMqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFHLSPL6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HC3631MS",
     "title": "OLIXIS Foldable Step Stool, 330lbs Capacity Sturdy Metal Foldable Stool",
     "type": "candidate",
@@ -44822,17 +44844,6 @@
     "bsr": 249702,
     "image_url": "https://m.media-amazon.com/images/I/610s7VE55dL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC3631MS",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFHLSPL6",
-    "title": "DF-SA155-WT Chrome RV Shower Hose Guide Ring",
-    "type": "candidate",
-    "score": 29.25,
-    "price": 6.69,
-    "bsr": 174215,
-    "image_url": "https://m.media-amazon.com/images/I/51M30m8VMqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFHLSPL6",
     "walmart_url": null
   },
   {
