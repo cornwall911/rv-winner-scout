@@ -1837,6 +1837,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRFBJFP8",
+    "title": "Jackery Explorer 3000 v2 Portable Power Station, 3072Wh Capacity, 3600W (7200W Surge) AC Output, 120V LiFePO4 Solar Generator",
+    "type": "winner",
+    "score": 83.0,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VZN7os4YL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRFBJFP8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GZW6T12W",
     "title": "Starlink Wall Pass Through Kit, IP68 Waterproof Aluminum RJ45 CAT6 Bulkhead Socket, Hidden Cable Style for Starlink Gen3/4/4X / Mini Only, Ideal for RV Camper Boat Trailer &amp; Off-Grid Users",
     "type": "winner",
@@ -4518,17 +4529,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71dce3xPcSL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ4RGBPR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRFBJFP8",
-    "title": "Jackery Explorer 3000 v2 Portable Power Station, 3072Wh Capacity, 3600W (7200W Surge) AC Output, 120V LiFePO4 Solar Generator",
-    "type": "should_test",
-    "score": 77.0,
-    "price": 999.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VZN7os4YL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRFBJFP8",
     "walmart_url": null
   },
   {
