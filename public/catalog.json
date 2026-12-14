@@ -2073,7 +2073,7 @@
     "type": "winner",
     "score": 82.5,
     "price": 239.99,
-    "bsr": 147261,
+    "bsr": 79959,
     "image_url": "https://m.media-amazon.com/images/I/71o8mXbmDeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDYPV2HV",
     "walmart_url": null
@@ -9460,17 +9460,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HN4RP6QX",
-    "title": "Purewell V03 RV Water Filter System, 5-Stage Camper Filter, 0.01 Micron UF",
-    "type": "should_test",
-    "score": 65.25,
-    "price": 239.99,
-    "bsr": 183278,
-    "image_url": "https://m.media-amazon.com/images/I/81gmlp2nN4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN4RP6QX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6SBBX4Y",
     "title": "2-Pack RV Awning Support Poles, 44-116 in Fiberglass Telescoping Tarp Poles",
     "type": "should_test",
@@ -9545,6 +9534,17 @@
     "bsr": 60264,
     "image_url": "https://m.media-amazon.com/images/I/619-y2mHzkL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNSCV221",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HN4RP6QX",
+    "title": "Purewell V03 RV Water Filter System, 5-Stage Camper Filter, 0.01 Micron UF",
+    "type": "should_test",
+    "score": 65.1,
+    "price": 239.99,
+    "bsr": 78724,
+    "image_url": "https://m.media-amazon.com/images/I/81gmlp2nN4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN4RP6QX",
     "walmart_url": null
   },
   {
@@ -20185,17 +20185,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQHMZWPB",
-    "title": "3-Gallon Mountable Off-Road Water Tank with Mounting Bracket.1PC-lock",
-    "type": "candidate",
-    "score": 57.7,
-    "price": 85.99,
-    "bsr": 74937,
-    "image_url": "https://m.media-amazon.com/images/I/619BbtKyxTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQHMZWPB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDP8KJ9S",
     "title": "SXMMXS Car Camping Mattress for Honda HR-V, Non-Inflatable Foam Bed | Vehicle-Specific Fit, No Inflation, 30-Sec Setup, Zips",
     "type": "candidate",
@@ -29180,6 +29169,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/51g+D61H+YL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGFQVJM5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQHMZWPB",
+    "title": "3-Gallon Mountable Off-Road Water Tank with Mounting Bracket.1PC-lock",
+    "type": "candidate",
+    "score": 47.75,
+    "price": 85.99,
+    "bsr": 78136,
+    "image_url": "https://m.media-amazon.com/images/I/619BbtKyxTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQHMZWPB",
     "walmart_url": null
   },
   {
