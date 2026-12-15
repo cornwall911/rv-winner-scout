@@ -5,7 +5,7 @@
     "type": "winner",
     "score": 90.75,
     "price": 149.99,
-    "bsr": 21364,
+    "bsr": 32320,
     "image_url": "https://m.media-amazon.com/images/I/711LpS7xzVL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5QBNVRR",
     "walmart_url": null
@@ -319,17 +319,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7XD1XC",
-    "title": "1296P HD 7.2&#x27;&#x27; Magnetic Wireless Backup Camera for Trucks Clear Day &amp; Night",
-    "type": "winner",
-    "score": 89.85,
-    "price": 109.98,
-    "bsr": 15727,
-    "image_url": "https://m.media-amazon.com/images/I/81T7qlyeXoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7XD1XC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDYCVWFW",
     "title": "AUTO-VOX 2 Solar Wireless Backup Cameras: 6&quot; Split Screen for Wider View | 1-Min No-Drill Setup, Smooth Real-time View with D",
     "type": "winner",
@@ -415,6 +404,17 @@
     "bsr": 74228,
     "image_url": "https://m.media-amazon.com/images/I/71w5RkZikfL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HB952XS2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7XD1XC",
+    "title": "1296P HD 7.2&#x27;&#x27; Magnetic Wireless Backup Camera for Trucks Clear Day &amp; Night",
+    "type": "winner",
+    "score": 89.6,
+    "price": 109.98,
+    "bsr": 15822,
+    "image_url": "https://m.media-amazon.com/images/I/81T7qlyeXoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7XD1XC",
     "walmart_url": null
   },
   {
@@ -1210,17 +1210,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH8G5N4Q",
-    "title": "AUTO-VOX Wireless RV Backup Camera System,Dual Lens Rear and Side Coverage",
-    "type": "winner",
-    "score": 85.5,
-    "price": 319.98,
-    "bsr": 20029,
-    "image_url": "https://m.media-amazon.com/images/I/71t-DUyO6cL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH8G5N4Q",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFCVVZ21",
     "title": "350W Pure Sine Wave Power Inverter for Ryobi 18V Battery, 2-Bay",
     "type": "winner",
@@ -1328,6 +1317,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51FhXyxFjxL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQMPND1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH8G5N4Q",
+    "title": "AUTO-VOX Wireless RV Backup Camera System,Dual Lens Rear and Side Coverage",
+    "type": "winner",
+    "score": 84.75,
+    "price": 319.98,
+    "bsr": 17372,
+    "image_url": "https://m.media-amazon.com/images/I/71t-DUyO6cL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH8G5N4Q",
     "walmart_url": null
   },
   {
@@ -4147,6 +4147,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQBQVN3M",
+    "title": "Jackery HomePower 3000 3072Wh 3600W (Renewed) (Renewed)",
+    "type": "should_test",
+    "score": 78.0,
+    "price": 1099.0,
+    "bsr": 55790,
+    "image_url": "https://m.media-amazon.com/images/I/61KFDBzsy1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQBQVN3M",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHDY7NKW",
     "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Rain Shield (5) | Backup Camera Rain Hood Cover with Curved Black PVC C",
     "type": "should_test",
@@ -5742,17 +5753,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGQWCQ1T",
-    "title": "5PCS Solar Cab Lights, RGB Neon Strobe Roof Lights, Solar LED Marker Lights",
-    "type": "should_test",
-    "score": 74.25,
-    "price": 57.99,
-    "bsr": 65317,
-    "image_url": "https://m.media-amazon.com/images/I/71j5b-YyiFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGQWCQ1T",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC81QFGD",
     "title": "KNOX 5th Wheel RV Skirt with Twist Fasteners, Zippered Panels, 5.5x19.6 ft, Black",
     "type": "should_test",
@@ -6113,6 +6113,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/81ImZI0FfgL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4VCJJ4W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGQWCQ1T",
+    "title": "5PCS Solar Cab Lights, RGB Neon Strobe Roof Lights, Solar LED Marker Lights",
+    "type": "should_test",
+    "score": 73.0,
+    "price": 59.99,
+    "bsr": 70683,
+    "image_url": "https://m.media-amazon.com/images/I/71j5b-YyiFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGQWCQ1T",
     "walmart_url": null
   },
   {
@@ -7133,7 +7144,7 @@
     "type": "should_test",
     "score": 70.15,
     "price": 69.99,
-    "bsr": 80261,
+    "bsr": 65261,
     "image_url": "https://m.media-amazon.com/images/I/61lJWMbRTrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ5YMPCC",
     "walmart_url": null
@@ -18535,6 +18546,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJZ2P3XQ",
+    "title": "Rain &amp; Sun-Resistant Backup Camera Rain Shield,Reverse Camera Protection",
+    "type": "candidate",
+    "score": 67.4,
+    "price": 7.29,
+    "bsr": 21981,
+    "image_url": "https://m.media-amazon.com/images/I/61ifwJAmYqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJZ2P3XQ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBB9KKYK",
     "title": "4 Pack Heavy Duty Suction Cup Anchors with Hooks for Camping, RVs and Car Awnings",
     "type": "candidate",
@@ -18543,17 +18565,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71qJW9gSX0L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBB9KKYK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJZ2P3XQ",
-    "title": "Rain &amp; Sun-Resistant Backup Camera Rain Shield,Reverse Camera Protection",
-    "type": "candidate",
-    "score": 66.4,
-    "price": 6.99,
-    "bsr": 14719,
-    "image_url": "https://m.media-amazon.com/images/I/61ifwJAmYqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJZ2P3XQ",
     "walmart_url": null
   },
   {
@@ -19041,14 +19052,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HL8CD5KF",
-    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
+    "asin": "B0HHHWGJSC",
+    "title": "4Pcs Backup Camera Rain Shield Curved Black PVC Canopy,Reversing Camera Rain Cover,Adhesive-Backed Rear Guard,Waterproof Rear-View Camera Rain Cover,Suitable for Reversing Cameras,Reversing Lens Hood",
     "type": "candidate",
     "score": 62.75,
-    "price": 7.99,
-    "bsr": 13304,
-    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
+    "price": 8.99,
+    "bsr": 16203,
+    "image_url": "https://m.media-amazon.com/images/I/71G3NTTOswL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHHWGJSC",
     "walmart_url": null
   },
   {
@@ -19206,6 +19217,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HL8CD5KF",
+    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
+    "type": "candidate",
+    "score": 61.95,
+    "price": 7.99,
+    "bsr": 10592,
+    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H86SFMB6",
     "title": "Thumok 160LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor | 2Pack, 800LM, 6000K Cool White, Strong Magnetic",
     "type": "candidate",
@@ -19302,17 +19324,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CHiuBEOGL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCPPYGTT",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHHWGJSC",
-    "title": "4Pcs Backup Camera Rain Shield Curved Black PVC Canopy,Reversing Camera Rain Cover,Adhesive-Backed Rear Guard,Waterproof Rear-View Camera Rain Cover,Suitable for Reversing Cameras,Reversing Lens Hood",
-    "type": "candidate",
-    "score": 61.5,
-    "price": 8.99,
-    "bsr": 13392,
-    "image_url": "https://m.media-amazon.com/images/I/71G3NTTOswL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHHWGJSC",
     "walmart_url": null
   },
   {
@@ -19478,17 +19489,6 @@
     "bsr": 407586,
     "image_url": "https://m.media-amazon.com/images/I/61yitABHDmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ87RYNH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJNMFBS8",
-    "title": "Car reversing Camera Protective Cover, high Transparency, Waterproof, Scratch Resistant, car Rearview Mirror Protective Cover (2)",
-    "type": "candidate",
-    "score": 60.65,
-    "price": 9.96,
-    "bsr": 32842,
-    "image_url": "https://m.media-amazon.com/images/I/61AltqKqSaL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJNMFBS8",
     "walmart_url": null
   },
   {
@@ -19712,6 +19712,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJNMFBS8",
+    "title": "Car reversing Camera Protective Cover, high Transparency, Waterproof, Scratch Resistant, car Rearview Mirror Protective Cover (2)",
+    "type": "candidate",
+    "score": 59.65,
+    "price": 9.96,
+    "bsr": 18610,
+    "image_url": "https://m.media-amazon.com/images/I/61AltqKqSaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJNMFBS8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF7CSL83",
     "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
     "type": "candidate",
@@ -19907,6 +19918,17 @@
     "bsr": 45304,
     "image_url": "https://m.media-amazon.com/images/I/71FCS5HZm9L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNJVKNS3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9R9DYZH",
+    "title": "8PCS Universal Master RV Key Set with Wire Ring CH751 MK9901 G391 R001",
+    "type": "candidate",
+    "score": 59.0,
+    "price": 8.99,
+    "bsr": 30250,
+    "image_url": "https://m.media-amazon.com/images/I/71oKFTTErXL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9R9DYZH",
     "walmart_url": null
   },
   {
@@ -20801,17 +20823,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRKX9JWH",
-    "title": "Portable Hand Crank Generator and Hand Crank Charger, Emergency Power, USB Phone Charger, 1000mAh Battery, FM/Shortwave Radio, Dual LED Flashlight &amp; Electric Coil Lighter for Camping, Hiking, Outages",
-    "type": "candidate",
-    "score": 56.45,
-    "price": 29.9,
-    "bsr": 11427,
-    "image_url": "https://m.media-amazon.com/images/I/61NZ7XiFoFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRKX9JWH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H74TPQX9",
     "title": "2 Pack Awning Mount Brackets for Roof Rack, Foldable Steel Awning Brackets",
     "type": "candidate",
@@ -21260,6 +21271,17 @@
     "bsr": 198231,
     "image_url": "https://m.media-amazon.com/images/I/71DwkK8ZLTL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC5ZYK5J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRKX9JWH",
+    "title": "Portable Hand Crank Generator and Hand Crank Charger, Emergency Power, USB Phone Charger, 1000mAh Battery, FM/Shortwave Radio, Dual LED Flashlight &amp; Electric Coil Lighter for Camping, Hiking, Outages",
+    "type": "candidate",
+    "score": 55.5,
+    "price": 29.9,
+    "bsr": 57333,
+    "image_url": "https://m.media-amazon.com/images/I/61NZ7XiFoFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRKX9JWH",
     "walmart_url": null
   },
   {
@@ -23441,17 +23463,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH76TJDF",
-    "title": "50 Amp RV EV Extension Cord 35 FT 14-50P to 14-50R Heavy Duty Outdoor ETL",
-    "type": "candidate",
-    "score": 53.0,
-    "price": 159.99,
-    "bsr": 72663,
-    "image_url": "https://m.media-amazon.com/images/I/71lRFOOS3IL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH76TJDF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNDPQ233",
     "title": "RV Steps with Dual Anti-Slip Handrails, 5-Step Heavy Duty Portable Outdoor Stairs for Camper, Travel Trailer, Mobile Home, Ho",
     "type": "candidate",
@@ -24065,6 +24076,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51jOG1sDnoL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDFY2VV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH76TJDF",
+    "title": "50 Amp RV EV Extension Cord 35 FT 14-50P to 14-50R Heavy Duty Outdoor ETL",
+    "type": "candidate",
+    "score": 52.0,
+    "price": 159.99,
+    "bsr": 73570,
+    "image_url": "https://m.media-amazon.com/images/I/71lRFOOS3IL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH76TJDF",
     "walmart_url": null
   },
   {
@@ -28677,6 +28699,28 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H9PT9KMC",
+    "title": "1156 1141 1003 7506 BA15S 1383 LED Light (White)",
+    "type": "candidate",
+    "score": 48.5,
+    "price": 5.99,
+    "bsr": 68945,
+    "image_url": "https://m.media-amazon.com/images/I/712pIlUKxUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9PT9KMC",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFNFR1Y8",
+    "title": "300W Car Power Inverter 12V DC to 110V AC",
+    "type": "candidate",
+    "score": 48.5,
+    "price": 16.95,
+    "bsr": 67174,
+    "image_url": "https://m.media-amazon.com/images/I/81LGhNJ++lL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFNFR1Y8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H32F9DJ5",
     "title": "CREA Touch On Kitchen Faucet with Pull Down Sprayer,Touch Activated Kitchen Sink Faucet Single Handle RV Uitility Laundry Mixer Tap Stainless Steel Brushed Nickel",
     "type": "candidate",
@@ -29557,17 +29601,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9PT9KMC",
-    "title": "1156 1141 1003 7506 BA15S 1383 LED Light (White)",
-    "type": "candidate",
-    "score": 47.75,
-    "price": 6.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/712pIlUKxUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9PT9KMC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB31HQ5L",
     "title": "3.94&quot; x 36 FT Flexible Solar Panel Mounting Tape, Weather-Resistant Butyl Rubber Tape for RV, Boat, Roof Flexible Solar Panel Installation",
     "type": "candidate",
@@ -30357,17 +30390,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61vO+GzyscL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0CM8Z2DXW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9R9DYZH",
-    "title": "8PCS Universal Master RV Key Set with Wire Ring CH751 MK9001 G391 R001",
-    "type": "candidate",
-    "score": 47.25,
-    "price": 8.99,
-    "bsr": 28814,
-    "image_url": "https://m.media-amazon.com/images/I/71oKFTTErXL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9R9DYZH",
     "walmart_url": null
   },
   {
@@ -34518,17 +34540,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFNFR1Y8",
-    "title": "150W Power Inverters for Vehicles 12V DC to 110V AC Car Power Inverter",
-    "type": "candidate",
-    "score": 43.75,
-    "price": 16.35,
-    "bsr": 50503,
-    "image_url": "https://m.media-amazon.com/images/I/71seOPc6aKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFNFR1Y8",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H83CF2BM",
     "title": "TV Antenna Outdoor Omni 360° Amplified 4K 1080P for All TVs, 10m Cable",
     "type": "candidate",
@@ -35318,6 +35329,17 @@
     "bsr": 304058,
     "image_url": "https://m.media-amazon.com/images/I/71qt7X8s6sL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9S59BVS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HN1NH841",
+    "title": "50A RV Female Replacement Connector,NEMA SS2-50R Twist-Lock Power Plug",
+    "type": "candidate",
+    "score": 43.25,
+    "price": 29.79,
+    "bsr": 75504,
+    "image_url": "https://m.media-amazon.com/images/I/71LFgX4rHVL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN1NH841",
     "walmart_url": null
   },
   {
@@ -36492,7 +36514,7 @@
     "type": "candidate",
     "score": 42.0,
     "price": 8.99,
-    "bsr": 24247,
+    "bsr": 34759,
     "image_url": "https://m.media-amazon.com/images/I/61mTZdKySlL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKTCSKLL",
     "walmart_url": null
@@ -36880,6 +36902,17 @@
     "bsr": 54043,
     "image_url": "https://m.media-amazon.com/images/I/51d1hnwkhJL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPPBWNZ6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKZBVHKT",
+    "title": "4 Pack Car Camera Protective Cover, Universal Backup Camera Lens Cap",
+    "type": "candidate",
+    "score": 41.75,
+    "price": 6.99,
+    "bsr": 31289,
+    "image_url": "https://m.media-amazon.com/images/I/517svYodDsL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKZBVHKT",
     "walmart_url": null
   },
   {
@@ -40700,6 +40733,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H6LMBTRB",
+    "title": "Tailgate Handle Backup Camera &amp;Bezel Trim Fit for Silverado 1500 2007-2014",
+    "type": "candidate",
+    "score": 36.25,
+    "price": 45.99,
+    "bsr": 30041,
+    "image_url": "https://m.media-amazon.com/images/I/71CorYpESCL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6LMBTRB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMFT4Q1G",
     "title": "F100091840 Pop-Up Hybrid Camper Bed Pole Connector Base for Forest River | 2 Pack F100091840 Pop-Up Hybrid Camper Bed Pole Co",
     "type": "candidate",
@@ -41302,6 +41346,17 @@
     "bsr": 49467,
     "image_url": "https://m.media-amazon.com/images/I/61uYiwYFAQL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDH7PL55",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKNBLHL7",
+    "title": "50 Amp RV Replacement Female Connector, SS2-50R, Angled ETL Listed",
+    "type": "candidate",
+    "score": 35.0,
+    "price": 28.79,
+    "bsr": 75769,
+    "image_url": "https://m.media-amazon.com/images/I/71-8fOcTbeL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKNBLHL7",
     "walmart_url": null
   },
   {
@@ -42116,17 +42171,6 @@
     "bsr": 608224,
     "image_url": "https://m.media-amazon.com/images/I/71vnCEmm0eL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC7CCB7S",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKNBLHL7",
-    "title": "50 Amp RV Replacement Female Connector, SS2-50R, Angled ETL Listed",
-    "type": "candidate",
-    "score": 33.75,
-    "price": 39.59,
-    "bsr": 67147,
-    "image_url": "https://m.media-amazon.com/images/I/71-8fOcTbeL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKNBLHL7",
     "walmart_url": null
   },
   {
@@ -46868,6 +46912,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jiddx8jQL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6Q1ZWN2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HD5TZ3S2",
+    "title": "FL3Z-19G490-D Rear View Backup Camera Fit for Ford F150 2015-17 Lobo 18-19",
+    "type": "candidate",
+    "score": 23.75,
+    "price": 24.99,
+    "bsr": 12929,
+    "image_url": "https://m.media-amazon.com/images/I/71x2csjTdZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD5TZ3S2",
     "walmart_url": null
   },
   {
