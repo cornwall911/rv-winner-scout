@@ -11,17 +11,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HN4RPB58",
-    "title": "65000BTU RV Tankless Propane Water Heater with 15x15in White Door",
-    "type": "winner",
-    "score": 90.45,
-    "price": 269.99,
-    "bsr": 152596,
-    "image_url": "https://m.media-amazon.com/images/I/61zXaGcbDpL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN4RPB58",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNXQVFDC",
     "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
     "type": "winner",
@@ -107,6 +96,17 @@
     "bsr": 31574,
     "image_url": "https://m.media-amazon.com/images/I/81zTxWcdB1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGG2P8PV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HN4RPB58",
+    "title": "65000BTU RV Tankless Propane Water Heater with 15x15in White Door",
+    "type": "winner",
+    "score": 90.2,
+    "price": 269.99,
+    "bsr": 158265,
+    "image_url": "https://m.media-amazon.com/images/I/61zXaGcbDpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN4RPB58",
     "walmart_url": null
   },
   {
@@ -12155,6 +12155,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQ3MXK4Z",
+    "title": "8 Gallon Electric Tank Water Heater, 120V 1500W Under Sink Instant Hot Tank Water Heater for RV, Camper, Kitchen, Food Truck, Wall or Floor Mounted, White",
+    "type": "should_test",
+    "score": 62.25,
+    "price": 199.99,
+    "bsr": 144086,
+    "image_url": "https://m.media-amazon.com/images/I/51l1XuLRlTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ3MXK4Z",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBVDYXZT",
     "title": "2-Panel RV Screen Door Protector, Adjustable 16.5-31.1 Inch",
     "type": "should_test",
@@ -14715,17 +14726,6 @@
     "bsr": 5352127,
     "image_url": "https://m.media-amazon.com/images/I/615avRFG6YL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHDQZ8Y8",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HQ3MXK4Z",
-    "title": "8 Gallon Electric Tank Water Heater, 120V 1500W Under Sink Instant Hot Tank Water Heater for RV, Camper, Kitchen, Food Truck, Wall or Floor Mounted, White",
-    "type": "should_test",
-    "score": 58.75,
-    "price": 179.99,
-    "bsr": 175201,
-    "image_url": "https://m.media-amazon.com/images/I/51l1XuLRlTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ3MXK4Z",
     "walmart_url": null
   },
   {
@@ -17784,17 +17784,6 @@
     "bsr": 722000,
     "image_url": "https://m.media-amazon.com/images/I/81kFoTwoVCL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9SQ6N6J",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC3LHCFJ",
-    "title": "RV Tank Rinser with Gate Valve, 45 Degree Clear Sewer Adapter",
-    "type": "should_test",
-    "score": 53.25,
-    "price": 35.99,
-    "bsr": 142488,
-    "image_url": "https://m.media-amazon.com/images/I/71TV-CN98CL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC3LHCFJ",
     "walmart_url": null
   },
   {
@@ -24252,6 +24241,17 @@
     "bsr": 32394,
     "image_url": "https://m.media-amazon.com/images/I/61aDoIUvuRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFR6DDG3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC3LHCFJ",
+    "title": "RV Tank Rinser with Gate Valve, 45 Degree Clear Sewer Adapter",
+    "type": "candidate",
+    "score": 51.75,
+    "price": 35.99,
+    "bsr": 150525,
+    "image_url": "https://m.media-amazon.com/images/I/71TV-CN98CL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC3LHCFJ",
     "walmart_url": null
   },
   {
