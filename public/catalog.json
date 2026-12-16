@@ -407,6 +407,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC5V3KLK",
+    "title": "AUTO-VOX 2 Solar Wireless Backup Camera, 7.2&quot; Split Screen for Dual Views",
+    "type": "winner",
+    "score": 89.6,
+    "price": 152.99,
+    "bsr": 4365,
+    "image_url": "https://m.media-amazon.com/images/I/710nzG257dL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC5V3KLK",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HN4WJF7N",
     "title": "65000BTU RV Tankless Propane Water Heater with 18 x 18 Inches RV Water Heater Door",
     "type": "winner",
@@ -437,17 +448,6 @@
     "bsr": 55184,
     "image_url": "https://m.media-amazon.com/images/I/61eBApXyDeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCNZ34D1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC5V3KLK",
-    "title": "AUTO-VOX 2 Solar Wireless Backup Camera, 7.2&quot; Split Screen for Dual Views | 3 Min Install, 1080P Dual View, Dual Antenna Sign",
-    "type": "winner",
-    "score": 89.5,
-    "price": 169.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/710nzG257dL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC5V3KLK",
     "walmart_url": null
   },
   {
@@ -4939,17 +4939,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9RWG765",
-    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
-    "type": "should_test",
-    "score": 76.4,
-    "price": 227.99,
-    "bsr": 2078,
-    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8P9PY9N",
     "title": "LXYIUTRW 12V DC RV Air Conditioner, Heating and Cooling Rooftop Air Conditioner with Remote &amp; Panel Control Universal for RVs",
     "type": "should_test",
@@ -5673,6 +5662,17 @@
     "bsr": 63377,
     "image_url": "https://m.media-amazon.com/images/I/61D-xH-pAqL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCFPTRT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9RWG765",
+    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
+    "type": "should_test",
+    "score": 74.45,
+    "price": 227.99,
+    "bsr": 2033,
+    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
     "walmart_url": null
   },
   {
