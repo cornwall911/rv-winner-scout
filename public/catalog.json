@@ -396,17 +396,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC5V3KLK",
-    "title": "AUTO-VOX 2 Solar Wireless Backup Camera, 7.2&quot; Split Screen for Dual Views",
-    "type": "winner",
-    "score": 89.6,
-    "price": 152.99,
-    "bsr": 4365,
-    "image_url": "https://m.media-amazon.com/images/I/710nzG257dL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC5V3KLK",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H36H3XG5",
     "title": "HEECOOMI 3 Magnetic Solar Wireless Backup Camera, 360° Rotating Lens + 10.1&quot; HD Touchscreen DVR, 3x10000mAh Rechargeable IR R",
     "type": "winner",
@@ -657,6 +646,17 @@
     "bsr": 248322,
     "image_url": "https://m.media-amazon.com/images/I/71gPPAche+L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCDXLSM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC5V3KLK",
+    "title": "AUTO-VOX 2 Solar Wireless Backup Camera, 7.2&quot; Split Screen for Dual Views",
+    "type": "winner",
+    "score": 89.05,
+    "price": 152.99,
+    "bsr": 4538,
+    "image_url": "https://m.media-amazon.com/images/I/710nzG257dL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC5V3KLK",
     "walmart_url": null
   },
   {
@@ -1515,17 +1515,6 @@
     "bsr": 417496,
     "image_url": "https://m.media-amazon.com/images/I/51iZGrPJXZL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJN8FCP8",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "winner",
-    "score": 84.1,
-    "price": 229.0,
-    "bsr": 1753,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
   },
   {
@@ -4092,6 +4081,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "should_test",
+    "score": 78.05,
+    "price": 229.0,
+    "bsr": 1780,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HLCPWKSH",
     "title": "Upgraded 2-in-1 RV Screen Door Handle Grab Bar with Automatic Closer",
     "type": "should_test",
@@ -5629,17 +5629,6 @@
     "bsr": 63377,
     "image_url": "https://m.media-amazon.com/images/I/61D-xH-pAqL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCFPTRT",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H9RWG765",
-    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
-    "type": "should_test",
-    "score": 74.45,
-    "price": 227.99,
-    "bsr": 2033,
-    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
     "walmart_url": null
   },
   {
@@ -7345,6 +7334,17 @@
     "bsr": 40273,
     "image_url": "https://m.media-amazon.com/images/I/71KsQ+Jc5KL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNX5NQP6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9RWG765",
+    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
+    "type": "should_test",
+    "score": 69.55,
+    "price": 227.99,
+    "bsr": 2138,
+    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
     "walmart_url": null
   },
   {
