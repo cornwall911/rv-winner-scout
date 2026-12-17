@@ -1474,17 +1474,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH93SRHK",
-    "title": "12V DC RV Air Conditioner,10000 BTU Low Profile Rooftop AC for Vans Campers",
-    "type": "winner",
-    "score": 84.15,
-    "price": 513.75,
-    "bsr": 363152,
-    "image_url": "https://m.media-amazon.com/images/I/71A2WYswhnL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH93SRHK",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC3J97LL",
     "title": "AUTOXBERT Solar RV Vent Fan - White | No-Wire Solar Powered Roof Vent for Camper, Quiet Odor Moisture Removal, 7&quot; Heavy-Duty Low-Profile Design",
     "type": "winner",
@@ -2956,6 +2945,17 @@
     "bsr": 64353,
     "image_url": "https://m.media-amazon.com/images/I/717b3Bxo8zL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HP1ZB9KX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH93SRHK",
+    "title": "12V DC RV Air Conditioner,10000 BTU Low Profile Rooftop AC for Vans Campers",
+    "type": "winner",
+    "score": 80.4,
+    "price": 513.75,
+    "bsr": 325306,
+    "image_url": "https://m.media-amazon.com/images/I/71A2WYswhnL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH93SRHK",
     "walmart_url": null
   },
   {
@@ -4481,8 +4481,8 @@
     "title": "12V 12000 BTU Universal Under Dash Air Conditioner w/Heating and Cooling",
     "type": "should_test",
     "score": 77.25,
-    "price": 442.95,
-    "bsr": 523822,
+    "price": 447.95,
+    "bsr": 319698,
     "image_url": "https://m.media-amazon.com/images/I/81JZ+kF-V7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRDYLG8K",
     "walmart_url": null
@@ -10073,17 +10073,6 @@
     "bsr": 3348826,
     "image_url": "https://m.media-amazon.com/images/I/61K5at5IloL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H73ZJRT9",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMCBFX4Z",
-    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Yellow",
-    "type": "should_test",
-    "score": 64.5,
-    "price": 149.99,
-    "bsr": 389430,
-    "image_url": "https://m.media-amazon.com/images/I/61VJCN7-vlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMCBFX4Z",
     "walmart_url": null
   },
   {
@@ -17468,6 +17457,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMCBFX4Z",
+    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Yellow",
+    "type": "should_test",
+    "score": 54.7,
+    "price": 149.99,
+    "bsr": 292175,
+    "image_url": "https://m.media-amazon.com/images/I/61VJCN7-vlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCBFX4Z",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHD29W7R",
     "title": "2-in-1\nRV\nUniversal\nDetector,\nWhite",
     "type": "should_test",
@@ -17974,6 +17974,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK4VBV2B",
+    "title": "DFMDH35111 RV Propane Furnace 35000 BTU 12V Camper Trailer Motorhome",
+    "type": "should_test",
+    "score": 52.75,
+    "price": 729.95,
+    "bsr": 293258,
+    "image_url": "https://m.media-amazon.com/images/I/71KPiWPRSWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK4VBV2B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJQW2DGF",
     "title": "Rv Black Tank Flush Kit，Swivel Toilet Wand Stick Rinser，Powerful Cleaning",
     "type": "should_test",
@@ -18433,17 +18444,6 @@
     "bsr": 183376,
     "image_url": "https://m.media-amazon.com/images/I/71tpa5RbiRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJZLGG6L",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK4VBV2B",
-    "title": "DFMDH35111 RV Propane Furnace 35000 BTU 12V Camper Trailer Motorhome",
-    "type": "should_test",
-    "score": 50.4,
-    "price": 729.95,
-    "bsr": 393096,
-    "image_url": "https://m.media-amazon.com/images/I/71KPiWPRSWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK4VBV2B",
     "walmart_url": null
   },
   {
@@ -35145,6 +35145,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLW7R38C",
+    "title": "Aluminum RV Camper Floor Vent Cover Register, 2&quot; x 10&quot;, Beige",
+    "type": "candidate",
+    "score": 43.5,
+    "price": 18.85,
+    "bsr": 295163,
+    "image_url": "https://m.media-amazon.com/images/I/61nSbdyVZxL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLW7R38C",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H94G7P3K",
     "title": "RV Gate Valve, 3-Inch RV Waste Valve, RV Dump Valve with Bayonet Adapter | RV Black Tank Valve Fits 3 inch RV Sewer Hose Fitt",
     "type": "candidate",
@@ -35989,17 +36000,6 @@
     "bsr": 155650,
     "image_url": "https://m.media-amazon.com/images/I/61fCMN27KfL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDNC8N41",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLW7R38C",
-    "title": "Aluminum RV Camper Floor Vent Cover Register, 2&quot; x 10&quot;, Beige",
-    "type": "candidate",
-    "score": 42.5,
-    "price": 18.99,
-    "bsr": 293918,
-    "image_url": "https://m.media-amazon.com/images/I/61nSbdyVZxL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLW7R38C",
     "walmart_url": null
   },
   {
@@ -37386,6 +37386,17 @@
     "bsr": 5452,
     "image_url": "https://m.media-amazon.com/images/I/61UTCfHgyxL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6Y5RFMK",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHHR83NK",
+    "title": "Calvana 2 Pack RV Roof Vent Operator Kit with Knobs and Screws, 6.5 Inch",
+    "type": "candidate",
+    "score": 41.25,
+    "price": 19.99,
+    "bsr": 304163,
+    "image_url": "https://m.media-amazon.com/images/I/6110VQi7THL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHHR83NK",
     "walmart_url": null
   },
   {
@@ -40689,17 +40700,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF76WBHN",
-    "title": "RV Furnace Lgniter Electrode 231933 Fit for Suburban NT Series",
-    "type": "candidate",
-    "score": 36.75,
-    "price": 18.99,
-    "bsr": 95036,
-    "image_url": "https://m.media-amazon.com/images/I/51yMDeVz7kL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF76WBHN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLKF7XJN",
     "title": "RV Roof Vent Operator Assembly with 1 Knob and 3 Screw, Gray",
     "type": "candidate",
@@ -42270,6 +42270,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71dy-ak7CyL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFVXHBR7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF76WBHN",
+    "title": "LANDSIN RV Furnace Lgniter Electrode 231933 Fit for Suburban NT Series | Campervan Heaters Part, Quick Response, Easy Install",
+    "type": "candidate",
+    "score": 33.75,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51yMDeVz7kL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF76WBHN",
     "walmart_url": null
   },
   {
@@ -43909,17 +43920,6 @@
     "bsr": 329160,
     "image_url": "https://m.media-amazon.com/images/I/612Rsqfn6tL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNJCQHM2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHHR83NK",
-    "title": "Calvana 2 Pack RV Roof Vent Operator Kit with Knobs and Screws, 6.5 Inch",
-    "type": "candidate",
-    "score": 31.5,
-    "price": 19.99,
-    "bsr": 425190,
-    "image_url": "https://m.media-amazon.com/images/I/6110VQi7THL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHHR83NK",
     "walmart_url": null
   },
   {
