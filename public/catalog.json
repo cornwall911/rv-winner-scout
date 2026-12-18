@@ -682,17 +682,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCT3PC3K",
-    "title": "5kW Diesel Air Heater, 12V/24V Split Parking Heater with Dual Brushless Motors, Low-Noise and Fuel-Efficient Heating, 10L Fuel Tank, Remote Control for Semi Trucks, RVs and Camper Vans",
-    "type": "winner",
-    "score": 89.1,
-    "price": 159.99,
-    "bsr": 325844,
-    "image_url": "https://m.media-amazon.com/images/I/51lKz5qMyIL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCT3PC3K",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ5GTZLY",
     "title": "10L Large Diesel Heater, 8KW 240V/110V/12V/24V All in One Diesel Air Heater with LCD Switch, Remote Control, Suitable for Truck, RV, Home, Car, Campers, Boat, White",
     "type": "winner",
@@ -803,17 +792,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HSRL5MW5",
-    "title": "12 kw Large Diesel Heater with Stand, 240V/110V/12V/24V All in One Diesel Heater with Plateau Mod, LCD Switch, Remote Controller, 8-32H Runtime, Ideal for Truck, RV, Tent, Car, Boat, Warehouse, White",
-    "type": "winner",
-    "score": 88.9,
-    "price": 119.59,
-    "bsr": 397303,
-    "image_url": "https://m.media-amazon.com/images/I/71Xqk2BqzqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HSRL5MW5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HPCZ3371",
     "title": "Satellite Dish Compact Dual-Band AC Wi-Fi Router and Satellite Dish System – High-Speed Portable Internet for Remote and Mobile Use – White",
     "type": "winner",
@@ -822,6 +800,17 @@
     "bsr": 1286495,
     "image_url": "https://m.media-amazon.com/images/I/61bwi2LOMxL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPCZ3371",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HSRL5MW5",
+    "title": "12 kw Large Diesel Heater with Stand, 240V/110V/12V/24V All in One Diesel Heater with Plateau Mod, LCD Switch, Remote Controller, 8-32H Runtime, Ideal for Truck, RV, Tent, Car, Boat, Warehouse, White",
+    "type": "winner",
+    "score": 88.85,
+    "price": 119.59,
+    "bsr": 244493,
+    "image_url": "https://m.media-amazon.com/images/I/71Xqk2BqzqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HSRL5MW5",
     "walmart_url": null
   },
   {
@@ -1056,6 +1045,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKZ19QB3",
+    "title": "8KW Diesel Parking Heater 12V/24V",
+    "type": "winner",
+    "score": 87.75,
+    "price": 103.99,
+    "bsr": 247711,
+    "image_url": "https://m.media-amazon.com/images/I/61aG5bLRxyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKZ19QB3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H3N8TK46",
     "title": "AUTO-VOX 2 Solar Wireless Backup Camera,16:9 1080P HD 6&quot; Monitor",
     "type": "winner",
@@ -1105,7 +1105,7 @@
     "type": "winner",
     "score": 87.35,
     "price": 150.99,
-    "bsr": 102225,
+    "bsr": 47296,
     "image_url": "https://m.media-amazon.com/images/I/71qbX2hzDpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCLPJ1RN",
     "walmart_url": null
@@ -1207,17 +1207,6 @@
     "bsr": 505928,
     "image_url": "https://m.media-amazon.com/images/I/6191LRYbfEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H98QYNMZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKZ19QB3",
-    "title": "8KW Diesel Parking Heater 12V/24V with App Control and LCD Display",
-    "type": "winner",
-    "score": 85.7,
-    "price": 103.99,
-    "bsr": 84346,
-    "image_url": "https://m.media-amazon.com/images/I/61aG5bLRxyL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKZ19QB3",
     "walmart_url": null
   },
   {
@@ -2230,6 +2219,17 @@
     "bsr": 16560,
     "image_url": "https://m.media-amazon.com/images/I/71EV2yOARhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJDBKJWL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCT3PC3K",
+    "title": "5kW Diesel Air Heater, 12V/24V Split Parking Heater with Dual Brushless Motors, Low-Noise and Fuel-Efficient Heating, 10L Fuel Tank, Remote Control for Semi Trucks, RVs and Camper Vans",
+    "type": "winner",
+    "score": 82.25,
+    "price": 159.99,
+    "bsr": 260730,
+    "image_url": "https://m.media-amazon.com/images/I/51lKz5qMyIL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCT3PC3K",
     "walmart_url": null
   },
   {
@@ -3349,7 +3349,7 @@
     "type": "should_test",
     "score": 79.5,
     "price": 359.99,
-    "bsr": 63006,
+    "bsr": 120589,
     "image_url": "https://m.media-amazon.com/images/I/71QVYiGXDoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC5SLZHZ",
     "walmart_url": null
@@ -10400,7 +10400,7 @@
     "type": "should_test",
     "score": 64.0,
     "price": 29.99,
-    "bsr": 79136,
+    "bsr": 108970,
     "image_url": "https://m.media-amazon.com/images/I/61BJtVbp-CL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGF73NJ3",
     "walmart_url": null
@@ -40216,17 +40216,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMGHRPLZ",
-    "title": "RV Roof Vent Operator Assembly Compatible with Ventline Ventadome V2119, V2092, V2094 and V2128, Replacement Part for 14&quot; x 14&quot; Standard RV Roof Vents with Wedge Shaped Covers, w/ Knob &amp; Screws",
-    "type": "candidate",
-    "score": 38.25,
-    "price": 16.99,
-    "bsr": 283558,
-    "image_url": "https://m.media-amazon.com/images/I/61QlJLYjruL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMGHRPLZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKJMXQCQ",
     "title": "Trailer Hitch Ball Mount with 1-7/8&quot; Ball, 2&quot; Tow Receiver, 2&quot; Drop",
     "type": "candidate",
@@ -40656,6 +40645,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMGHRPLZ",
+    "title": "RV Roof Vent Operator Assembly Compatible with Ventline Ventadome V2119, V2092, V2094 and V2128, Replacement Part for 14&quot; x 14&quot; Standard RV Roof Vents with Wedge Shaped Covers, w/ Knob &amp; Screws",
+    "type": "candidate",
+    "score": 37.25,
+    "price": 16.99,
+    "bsr": 257148,
+    "image_url": "https://m.media-amazon.com/images/I/61QlJLYjruL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMGHRPLZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCTQP43G",
     "title": "7&quot; RV AC Vent Cover, Ceiling Vent Replacement, Adjustable airflow louvers",
     "type": "candidate",
@@ -40961,17 +40961,6 @@
     "bsr": 66890,
     "image_url": "https://m.media-amazon.com/images/I/71t2Jcx4dsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPDSLJNC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG4L1MR6",
-    "title": "5.8 in RV Roof Vent Garnish Trim Ring for 14 x 14 in Vents, White",
-    "type": "candidate",
-    "score": 37.0,
-    "price": 29.99,
-    "bsr": 93354,
-    "image_url": "https://m.media-amazon.com/images/I/41J3+LZaJIL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG4L1MR6",
     "walmart_url": null
   },
   {
@@ -42834,6 +42823,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKWJGD3",
+    "title": "RV Roof Vent Operator Assembly with Knob and Screw, Gray",
+    "type": "candidate",
+    "score": 33.75,
+    "price": 13.99,
+    "bsr": 241551,
+    "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5L3D3GR",
     "title": "G363 RV Keys, 3 Pack Precut Replacement Keys",
     "type": "candidate",
@@ -43040,17 +43040,6 @@
     "bsr": 574126,
     "image_url": "https://m.media-amazon.com/images/I/41jHixijByL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF54DC6N",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGKWJGD3",
-    "title": "RV Roof Vent Operator Assembly with Knob and Screw, Gray",
-    "type": "candidate",
-    "score": 33.25,
-    "price": 13.99,
-    "bsr": 117005,
-    "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
     "walmart_url": null
   },
   {
@@ -44327,6 +44316,17 @@
     "bsr": 329160,
     "image_url": "https://m.media-amazon.com/images/I/612Rsqfn6tL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNJCQHM2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HG4L1MR6",
+    "title": "5.8 in RV Roof Vent Garnish Trim Ring for 14 x 14 in Vents, White",
+    "type": "candidate",
+    "score": 31.5,
+    "price": 29.99,
+    "bsr": 116355,
+    "image_url": "https://m.media-amazon.com/images/I/41J3+LZaJIL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG4L1MR6",
     "walmart_url": null
   },
   {
