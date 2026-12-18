@@ -1001,17 +1001,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HN52B8LJ",
-    "title": "65000BTU RV Tankless Propane Water Heater Front Outlet with 15x15in Door | Propane RV Hot Water Heater with Remote Controller",
-    "type": "winner",
-    "score": 88.15,
-    "price": 303.64,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61w9bH3WXLL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN52B8LJ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBQG8J4Z",
     "title": "MROACE Magnetic Solar Wireless Backup Camera for Car, 7&quot; 1080P Monitor | 9600mAh Battery, BSD Alerts, DVR Recording, 170° Vie",
     "type": "winner",
@@ -1471,6 +1460,17 @@
     "bsr": 36788,
     "image_url": "https://m.media-amazon.com/images/I/61T+PKtXYhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGGJBFYN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HN52B8LJ",
+    "title": "65000BTU RV Tankless Propane Water Heater Front Outlet with 15x15in Door",
+    "type": "winner",
+    "score": 84.0,
+    "price": 254.99,
+    "bsr": 69553,
+    "image_url": "https://m.media-amazon.com/images/I/61w9bH3WXLL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN52B8LJ",
     "walmart_url": null
   },
   {
@@ -13871,17 +13871,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDHLM5G9",
-    "title": "Dual-Purpose RV Winterizing Blowout Adapter with Pressure Gauge",
-    "type": "should_test",
-    "score": 60.25,
-    "price": 22.99,
-    "bsr": 58205,
-    "image_url": "https://m.media-amazon.com/images/I/71YM4Wt5PYL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDHLM5G9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN21P5NM",
     "title": "3 FT Propane Refill Adapter Hose for 1lb. Tanks with 1 Cap",
     "type": "should_test",
@@ -14289,17 +14278,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMWJZKND",
-    "title": "Purewell 3 Stage RV Water Filter System, Reduces Chlorine Odor for Campers",
-    "type": "should_test",
-    "score": 59.7,
-    "price": 199.99,
-    "bsr": 180077,
-    "image_url": "https://m.media-amazon.com/images/I/81Yy8rOi3SL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMWJZKND",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLDCLBPT",
     "title": "RV Skirting for Winter, Insulated Skirt for Travel Trailers &amp; 5th Wheels, Heavy-Duty All-Weather RV Skirt, Windproof &amp; UV-Res",
     "type": "should_test",
@@ -14506,6 +14484,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/817loRTxGpL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRDJ3YP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMWJZKND",
+    "title": "Purewell 3 Stage RV Water Filter System, Reduces Chlorine Odor for Campers | Multi-Stage Sediment and Carbon Filtration Helps",
+    "type": "should_test",
+    "score": 59.25,
+    "price": 199.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81tde0cZ+sL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMWJZKND",
     "walmart_url": null
   },
   {
@@ -24937,6 +24926,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDHLM5G9",
+    "title": "TianPtion Dual-Purpose RV Winterizing Blowout Adapter with Pressure Gauge | 60psi Brass Water Blow Out Winterize Plug, 3/4&quot; G",
+    "type": "candidate",
+    "score": 51.5,
+    "price": 22.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71YM4Wt5PYL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDHLM5G9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJC4PKSM",
     "title": "Universal Backup Camera, AHD 1080P/CVBS, RCA Rear View Camera",
     "type": "candidate",
@@ -28809,17 +28809,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLJZRBC5",
-    "title": "RV Sewer Hose P-Trap Support, Helps Create a Water Seal",
-    "type": "candidate",
-    "score": 48.5,
-    "price": 27.99,
-    "bsr": 70850,
-    "image_url": "https://m.media-amazon.com/images/I/81wZTbNxKHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLJZRBC5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCZDK7VH",
     "title": "2PCS 12V RV Side Air Vent Fan Cooling Exhaust for Trailer Boat Marine Yacht",
     "type": "candidate",
@@ -31229,6 +31218,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNS8LF13",
+    "title": "Altyostar RV Sewer Hose Storage Tube, 50-94 Inch Adjustable with End Caps | PVC RV Sewer Hose Holder, 4.45 in Minimum ID, 3 S",
+    "type": "candidate",
+    "score": 47.0,
+    "price": 59.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rPergj4mL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNS8LF13",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HG4FZ6DN",
     "title": "BBTO RV Water Inlet Funnel 4.72 Inch Wide Mouth Fresh Water Filler, White | Travel Trailer Essentials Accessories, Quick Fill",
     "type": "candidate",
@@ -32678,6 +32678,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61IDXPG3D5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9496C1F",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLJZRBC5",
+    "title": "Safoner RV Sewer Hose P-Trap Support, Helps Create a Water Seal | P-Trap helps block sewer gas, odors and flies, gray tank va",
+    "type": "candidate",
+    "score": 45.75,
+    "price": 27.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81wZTbNxKHL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLJZRBC5",
     "walmart_url": null
   },
   {
@@ -35076,17 +35087,6 @@
     "bsr": 139631,
     "image_url": "https://m.media-amazon.com/images/I/61ntO3HxJkL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBP3F6DL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNS8LF13",
-    "title": "RV Sewer Hose Storage Tube, 50-94 Inch Adjustable with End Caps",
-    "type": "candidate",
-    "score": 43.75,
-    "price": 59.99,
-    "bsr": 51227,
-    "image_url": "https://m.media-amazon.com/images/I/71rPergj4mL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNS8LF13",
     "walmart_url": null
   },
   {
