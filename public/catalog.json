@@ -2299,17 +2299,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0GZGF2SWX",
-    "title": "Agrieyes T312C Wireless Trailer Lights w/Receiver, Magnetic Tow Light",
-    "type": "winner",
-    "score": 82.0,
-    "price": 95.99,
-    "bsr": 1551,
-    "image_url": "https://m.media-amazon.com/images/I/71Mpk7eqTRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GZGF2SWX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H9D79QKV",
     "title": "Banrterd 65,000 BTU RV Tankless Water Heater, 12V DC, 18x18 inches Black | with Dual Water Outlet, On Demand Instant Hot Wate",
     "type": "winner",
@@ -2725,6 +2714,17 @@
     "bsr": 239561,
     "image_url": "https://m.media-amazon.com/images/I/71uy0zCQZ7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQJZB3MY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0GZGF2SWX",
+    "title": "Agrieyes T312C Wireless Trailer Lights w/Receiver, Magnetic Tow Light",
+    "type": "winner",
+    "score": 81.0,
+    "price": 95.99,
+    "bsr": 1559,
+    "image_url": "https://m.media-amazon.com/images/I/71Mpk7eqTRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GZGF2SWX",
     "walmart_url": null
   },
   {
@@ -22885,7 +22885,7 @@
     "type": "candidate",
     "score": 54.0,
     "price": 109.99,
-    "bsr": 25028,
+    "bsr": 18540,
     "image_url": "https://m.media-amazon.com/images/I/61AFT1Tsg7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGKY6SXM",
     "walmart_url": null
