@@ -2849,6 +2849,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "winner",
+    "score": 80.7,
+    "price": 229.0,
+    "bsr": 1669,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GZSMCDPJ",
     "title": "Wireless RV Leveling System, Bluetooth App Leveler for Camper and Trailer | 6-Axis Precise Inclination Angle Indicator for Tr",
     "type": "winner",
@@ -4034,17 +4045,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/6163eIPc4TL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H11L2M7H",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "should_test",
-    "score": 78.05,
-    "price": 229.0,
-    "bsr": 1780,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
   },
   {
