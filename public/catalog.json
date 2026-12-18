@@ -759,17 +759,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC5VTXFB",
-    "title": "AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor",
-    "type": "winner",
-    "score": 88.95,
-    "price": 110.49,
-    "bsr": 4279,
-    "image_url": "https://m.media-amazon.com/images/I/71+idK5laDL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC5VTXFB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDDRJQT9",
     "title": "8KW Diesel Heater, DC12-24V Fast Heating, All-in-one Diesel Air Heater with APP Remote Control and LCD Display Screen for RV,",
     "type": "winner",
@@ -877,6 +866,17 @@
     "bsr": 11317,
     "image_url": "https://m.media-amazon.com/images/I/71FQfqPCsbL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H38KLG52",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC5VTXFB",
+    "title": "AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor",
+    "type": "winner",
+    "score": 88.65,
+    "price": 110.49,
+    "bsr": 4492,
+    "image_url": "https://m.media-amazon.com/images/I/71+idK5laDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC5VTXFB",
     "walmart_url": null
   },
   {
@@ -7238,17 +7238,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H9RWG765",
-    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
-    "type": "should_test",
-    "score": 69.55,
-    "price": 227.99,
-    "bsr": 2138,
-    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HK7LCFV1",
     "title": "160LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
     "type": "should_test",
@@ -7719,6 +7708,17 @@
     "bsr": 299789,
     "image_url": "https://m.media-amazon.com/images/I/61bBy-QD+FL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ86MHML",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H9RWG765",
+    "title": "LIBRIDS Portable Power Station C600, 640Wh Solar Generator 600W 4 AC Output",
+    "type": "should_test",
+    "score": 68.5,
+    "price": 227.9,
+    "bsr": 1977,
+    "image_url": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H9RWG765",
     "walmart_url": null
   },
   {
