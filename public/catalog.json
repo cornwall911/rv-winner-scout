@@ -1991,17 +1991,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRYFFJ2R",
-    "title": "BLUETTI Elite 200 mini Portable Power Station 2009.6Wh Solar Generator | 4 1500W AC Ports, 3000W Surge, Fast Charge, 12V 30A",
-    "type": "winner",
-    "score": 82.75,
-    "price": 849.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/7123yvSMGzL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRYFFJ2R",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB4NXXZ3",
     "title": "Treeligo 12V Truck Air Conditioner, Mini Split AC Unit, 8000 BTU Fast Cooling DC Air Conditioner for Semi Truck, Camper, Cons",
     "type": "winner",
@@ -2120,6 +2109,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61GYLdtZr6L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9D4PRLN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRYFFJ2R",
+    "title": "BLUETTI Elite 200 mini Portable Power Station 2009.6Wh Solar Generator | 4 1500W AC Ports, 3000W Surge, Fast Charge, 12V 30A",
+    "type": "winner",
+    "score": 82.45,
+    "price": 849.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/7123yvSMGzL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRYFFJ2R",
     "walmart_url": null
   },
   {
@@ -8327,17 +8327,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNV5HQVL",
-    "title": "2000W Portable Inverter Generator, Quiet Gas Generator for Home Use/Camping",
-    "type": "should_test",
-    "score": 67.75,
-    "price": 218.0,
-    "bsr": 24750,
-    "image_url": "https://m.media-amazon.com/images/I/71JBv7cy2nL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNV5HQVL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHFJ7JTH",
     "title": "Power Loveseat Recliner, Wall Hugger RV Recliner Sofa with Massage &amp; Heat",
     "type": "should_test",
@@ -8390,6 +8379,17 @@
     "bsr": 65295,
     "image_url": "https://m.media-amazon.com/images/I/71tn7xP8emL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFRSY45Y",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNV5HQVL",
+    "title": "2000W Portable Inverter Generator, Quiet Gas Generator for Home Use/Camping | Ultra Lightweight Generator, Long Runtime, Low",
+    "type": "should_test",
+    "score": 67.5,
+    "price": 218.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71JBv7cy2nL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNV5HQVL",
     "walmart_url": null
   },
   {
@@ -33539,6 +33539,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHDKYK4R",
+    "title": "MECMO 30A 125V NEMA TT-30P RV Replacement Male Plug with Handle, 3750 Watts | Heavy Duty, 3 Prong Straight Blade, Yellow, 30",
+    "type": "candidate",
+    "score": 45.25,
+    "price": 12.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61e4KVQNkOL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHDKYK4R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHMXGSSL",
     "title": "R001832 060744-001 RV Awning Motor - Compatible with Carefree of Colorado | Replaces 060744001 Compatible with Compass/Longit",
     "type": "candidate",
@@ -41951,17 +41962,6 @@
     "bsr": 55675,
     "image_url": "https://m.media-amazon.com/images/I/81nkqcGGmEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKS7JJRX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHDKYK4R",
-    "title": "30A 125V NEMA TT-30P RV Replacement Male Plug with Handle, 3750 Watts",
-    "type": "candidate",
-    "score": 35.25,
-    "price": 12.99,
-    "bsr": 50083,
-    "image_url": "https://m.media-amazon.com/images/I/6175aVqBgHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHDKYK4R",
     "walmart_url": null
   },
   {
