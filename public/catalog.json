@@ -1336,7 +1336,7 @@
     "type": "winner",
     "score": 84.75,
     "price": 209.99,
-    "bsr": 357692,
+    "bsr": 262404,
     "image_url": "https://m.media-amazon.com/images/I/61svrBJGrTL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBB8DNJN",
     "walmart_url": null
@@ -3245,17 +3245,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQKBL63J",
-    "title": "Type G Heater Kit, Diesel Heater Through-Wall Duct Pass-Through",
-    "type": "should_test",
-    "score": 79.95,
-    "price": 89.99,
-    "bsr": 302758,
-    "image_url": "https://m.media-amazon.com/images/I/813jXtUx-3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQKBL63J",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDYNWXTL",
     "title": "12V RV Air Conditioner 13700 BTU: 12 Volt A/C Kit System, Electric 12V DC Underdash AC Unit for Truck Camper Van, Fast Cooling &amp; Heating for Car, Semi Truck, Bus, Tractor Sleeper Cab",
     "type": "should_test",
@@ -4408,6 +4397,17 @@
     "bsr": 22062,
     "image_url": "https://m.media-amazon.com/images/I/710ZXi8pelL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6NW8H7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQKBL63J",
+    "title": "Type G Heater Kit, Diesel Heater Through-Wall Duct Pass-Through",
+    "type": "should_test",
+    "score": 77.25,
+    "price": 89.99,
+    "bsr": 261211,
+    "image_url": "https://m.media-amazon.com/images/I/813jXtUx-3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQKBL63J",
     "walmart_url": null
   },
   {
@@ -17644,6 +17644,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMCC7SXM",
+    "title": "Haoguo 900W Boat Engine Compartment Heater with Thermostat, Grey",
+    "type": "should_test",
+    "score": 54.75,
+    "price": 199.99,
+    "bsr": 244211,
+    "image_url": "https://m.media-amazon.com/images/I/61drtEtUGHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCC7SXM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMCBFX4Z",
     "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Yellow",
     "type": "should_test",
@@ -25608,6 +25619,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H7WG7K3C",
+    "title": "RV Plumbing Vent Cap Stainless Steel with Filter Screen",
+    "type": "candidate",
+    "score": 51.25,
+    "price": 14.99,
+    "bsr": 233298,
+    "image_url": "https://m.media-amazon.com/images/I/71B09ttKRjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H7WG7K3C",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7HMMM91",
     "title": "Boat Engine Compartment Heater 700W，Boat Engine Compartment Heater with Dual Components，Multi-Use Bilge Heater Provide Freeze Protection in Harsh Winter Conditions",
     "type": "candidate",
@@ -26925,17 +26947,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71o02QVFgNL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFWXZ9JX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H7WG7K3C",
-    "title": "RV Plumbing Vent Cap Stainless Steel with Filter Screen",
-    "type": "candidate",
-    "score": 50.0,
-    "price": 14.99,
-    "bsr": 89765,
-    "image_url": "https://m.media-amazon.com/images/I/71B09ttKRjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H7WG7K3C",
     "walmart_url": null
   },
   {
@@ -39182,6 +39193,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HF76WBHN",
+    "title": "LANDSIN RV Furnace Lgniter Electrode 231933 Fit for Suburban NT Series | Campervan Heaters Part, Quick Response, Easy Install",
+    "type": "candidate",
+    "score": 40.0,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51yMDeVz7kL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF76WBHN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9NZNYXZ",
     "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
     "type": "candidate",
@@ -42482,6 +42504,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKWJGD3",
+    "title": "RV Roof Vent Operator Assembly with Knob and Screw, Gray",
+    "type": "candidate",
+    "score": 34.65,
+    "price": 13.99,
+    "bsr": 221002,
+    "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDNY1HHF",
     "title": "Swivel Winch Hook with Safety Latch &amp; Pull Strap, Black",
     "type": "candidate",
@@ -42933,17 +42966,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF76WBHN",
-    "title": "LANDSIN RV Furnace Lgniter Electrode 231933 Fit for Suburban NT Series | Campervan Heaters Part, Quick Response, Easy Install",
-    "type": "candidate",
-    "score": 33.75,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51yMDeVz7kL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF76WBHN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKWF55WH",
     "title": "1.25&quot; Fresh Water Tank Hose Connection Kit for RV Camper Travel Trailer",
     "type": "candidate",
@@ -43106,17 +43128,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61XBcN3SHjL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN6RWJ2L",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGKWJGD3",
-    "title": "RV Roof Vent Operator Assembly with Knob and Screw, Gray",
-    "type": "candidate",
-    "score": 33.75,
-    "price": 13.99,
-    "bsr": 241551,
-    "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
     "walmart_url": null
   },
   {
