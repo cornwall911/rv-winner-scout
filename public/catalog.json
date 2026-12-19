@@ -1210,17 +1210,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFCVVZ21",
-    "title": "350W Pure Sine Wave Power Inverter for Ryobi 18V Battery, 2-Bay",
-    "type": "winner",
-    "score": 85.35,
-    "price": 85.99,
-    "bsr": 72154,
-    "image_url": "https://m.media-amazon.com/images/I/71AY5l8VN7L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFCVVZ21",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNG5T722",
     "title": "Ductless Wall Mounted Air Conditioner for RV, 2000W White,55cm | 2-in-1 Portable AC Heater Combo, Aire Acondicionado de Pared",
     "type": "winner",
@@ -2409,6 +2398,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK862C8P",
+    "title": "3600W Portable Power Station PowerMax 3600PE with 200W Solar Panel",
+    "type": "winner",
+    "score": 82.0,
+    "price": 1099.0,
+    "bsr": 37875,
+    "image_url": "https://m.media-amazon.com/images/I/81Pm-MwA0KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK862C8P",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFWPS5JM",
     "title": "BQDRTMZ 12V RV Air Conditioner with PTC Heating,Remote Control | Clear Display Screen,Adjustable Wind Outlets,Low Power Draw",
     "type": "winner",
@@ -2538,6 +2538,17 @@
     "bsr": 25187,
     "image_url": "https://m.media-amazon.com/images/I/81u7hbFa03L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFJJJ4J2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFCVVZ21",
+    "title": "350W Pure Sine Wave Power Inverter for Ryobi 18V Battery, 2-Bay",
+    "type": "winner",
+    "score": 81.55,
+    "price": 85.99,
+    "bsr": 46642,
+    "image_url": "https://m.media-amazon.com/images/I/71AY5l8VN7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFCVVZ21",
     "walmart_url": null
   },
   {
@@ -6050,17 +6061,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HK862C8P",
-    "title": "3600W Portable Power Station PowerMax 3600PE with 200W Solar Panel | 2016Wh LiFePO4 Battery, 1 Hr Fast Charge, 4 AC Outlets &amp;",
-    "type": "should_test",
-    "score": 73.4,
-    "price": 1099.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Pm-MwA0KL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK862C8P",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GY8P9K4L",
     "title": "DaranEner Portable Power Station 300W (600W Surge), 192Wh LiFePO4 Lightweight Battery Backup, Solar Generator with 110V AC Ou",
     "type": "should_test",
@@ -8393,17 +8393,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNV5HQVL",
-    "title": "2000W Portable Inverter Generator, Quiet Gas Generator for Home Use/Camping | Ultra Lightweight Generator, Long Runtime, Low",
-    "type": "should_test",
-    "score": 67.5,
-    "price": 218.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71JBv7cy2nL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNV5HQVL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8WW7V2K",
     "title": "VEVOR Motorized RV Awning Complete Kit &amp; Sunshade Screen, 18.06FT Electric Retractable RV Awning with Aluminum Alloy Frame &amp; Waterproof Fabric, Outdoor Camping Trailer Awnings Fit Most RVs (18FT Type)",
     "type": "should_test",
@@ -9930,6 +9919,17 @@
     "bsr": 55691,
     "image_url": "https://m.media-amazon.com/images/I/618NQnpgqZL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMC9CLTW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNV5HQVL",
+    "title": "2000W Portable Inverter Generator, Quiet Gas Generator for Home Use/Camping",
+    "type": "should_test",
+    "score": 64.75,
+    "price": 218.0,
+    "bsr": 26243,
+    "image_url": "https://m.media-amazon.com/images/I/71JBv7cy2nL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNV5HQVL",
     "walmart_url": null
   },
   {
