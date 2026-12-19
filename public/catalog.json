@@ -770,17 +770,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HSRL5MW5",
-    "title": "12 kw Large Diesel Heater with Stand, 240V/110V/12V/24V All in One Diesel Heater with Plateau Mod, LCD Switch, Remote Controller, 8-32H Runtime, Ideal for Truck, RV, Tent, Car, Boat, Warehouse, White",
-    "type": "winner",
-    "score": 88.85,
-    "price": 119.59,
-    "bsr": 244493,
-    "image_url": "https://m.media-amazon.com/images/I/71Xqk2BqzqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HSRL5MW5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKYXJH9L",
     "title": "8KW Diesel Heater, 12V/24V Parking Heater with App Control and LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
     "type": "winner",
@@ -979,17 +968,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMVYBJJ8",
-    "title": "10KW Diesel Air Heater 110V AC &amp; 12V 24V with Bluetooth APP Control, Green",
-    "type": "winner",
-    "score": 88.15,
-    "price": 195.99,
-    "bsr": 329079,
-    "image_url": "https://m.media-amazon.com/images/I/714UN78v-5L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMVYBJJ8",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF84G17D",
     "title": "WIPPRO 12KW Diesel Heater, 8L All in One App Control 12/24/110V",
     "type": "winner",
@@ -1031,6 +1009,17 @@
     "bsr": 247711,
     "image_url": "https://m.media-amazon.com/images/I/61aG5bLRxyL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKZ19QB3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HSRL5MW5",
+    "title": "12 kw Large Diesel Heater with Stand, 240V/110V/12V/24V All in One Diesel Heater with Plateau Mod, LCD Switch, Remote Controller, 8-32H Runtime, Ideal for Truck, RV, Tent, Car, Boat, Warehouse, White",
+    "type": "winner",
+    "score": 87.65,
+    "price": 119.59,
+    "bsr": 383417,
+    "image_url": "https://m.media-amazon.com/images/I/71Xqk2BqzqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HSRL5MW5",
     "walmart_url": null
   },
   {
@@ -2101,6 +2090,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMVYBJJ8",
+    "title": "10KW Diesel Air Heater 110V AC &amp; 12V 24V with Bluetooth APP Control, Green",
+    "type": "winner",
+    "score": 82.5,
+    "price": 195.99,
+    "bsr": 389566,
+    "image_url": "https://m.media-amazon.com/images/I/714UN78v-5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVYBJJ8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GZLGTZWJ",
     "title": "for Starlink Mini Power Supply Cable 12V 24V to 30V 3.5A DC Step Up Converter,10FT/3M 9V–28V Input IP68 Waterproof Adapter Cable for RV Camping Battery Pack Boat (DC Power Cord for Starlink Mini)",
     "type": "winner",
@@ -2887,7 +2887,7 @@
     "type": "winner",
     "score": 80.75,
     "price": 40.99,
-    "bsr": 322949,
+    "bsr": 491430,
     "image_url": "https://m.media-amazon.com/images/I/71L-MFiJ2rL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRV3R6SK",
     "walmart_url": null
@@ -16808,6 +16808,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HN4C1N45",
+    "title": "FOGATTI RV Furnace Core 35,000 BTU for SF-xxFQ/Q Series",
+    "type": "should_test",
+    "score": 56.0,
+    "price": 699.99,
+    "bsr": 464045,
+    "image_url": "https://m.media-amazon.com/images/I/71myUWo6-mL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN4C1N45",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HK7PJZRQ",
     "title": "RV Step Stool with Handle for Elderly, 2 Step Stool with Handrail",
     "type": "should_test",
@@ -19899,17 +19910,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDNXGCL3",
-    "title": "Window Vent Duct Adapter Compatible with EcoFlow Wave 2 Wave 3",
-    "type": "candidate",
-    "score": 60.3,
-    "price": 54.99,
-    "bsr": 481328,
-    "image_url": "https://m.media-amazon.com/images/I/61AKRx-k5pL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDNXGCL3",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HG16DSLY",
     "title": "Garvee Vehicle Awning 6.6x10ft Roof Rack Pull-Out Sun Shade UV50+ PU3000mm Waterproof 600D Oxford Ripstop 4x4 Side Awning for",
     "type": "candidate",
@@ -21953,6 +21953,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/917L71KdezL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0FP2Z9S94",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDNXGCL3",
+    "title": "Window Vent Duct Adapter Compatible with EcoFlow Wave 2 Wave 3",
+    "type": "candidate",
+    "score": 55.0,
+    "price": 54.99,
+    "bsr": 374720,
+    "image_url": "https://m.media-amazon.com/images/I/61AKRx-k5pL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDNXGCL3",
     "walmart_url": null
   },
   {
@@ -27896,6 +27907,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMBL423T",
+    "title": "Aluminum RV Floor Vent Cover 2&quot;x10&quot;, Magnetic Removable Cover",
+    "type": "candidate",
+    "score": 49.5,
+    "price": 26.99,
+    "bsr": 302210,
+    "image_url": "https://m.media-amazon.com/images/I/61OFj82+ebL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMBL423T",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMC3CZM5",
     "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Grey",
     "type": "candidate",
@@ -29312,17 +29334,6 @@
     "bsr": 61076,
     "image_url": "https://m.media-amazon.com/images/I/61kJb6-aTGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNW8Q1RH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMBL423T",
-    "title": "Aluminum RV Floor Vent Cover 2&quot;x10&quot;, Magnetic Removable Cover",
-    "type": "candidate",
-    "score": 48.5,
-    "price": 26.99,
-    "bsr": 480186,
-    "image_url": "https://m.media-amazon.com/images/I/61OFj82+ebL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMBL423T",
     "walmart_url": null
   },
   {
@@ -31413,6 +31424,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rPergj4mL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNS8LF13",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMVVNYCX",
+    "title": "6&quot; RV Vent Fan Blade &amp; 12V D-Shaft Motor Replacement, White Blades",
+    "type": "candidate",
+    "score": 47.0,
+    "price": 12.99,
+    "bsr": 285453,
+    "image_url": "https://m.media-amazon.com/images/I/71XTxeCEK0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVVNYCX",
     "walmart_url": null
   },
   {
@@ -37026,17 +37048,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMVVNYCX",
-    "title": "6&quot; RV Vent Fan Blade &amp; 12V D-Shaft Motor Replacement, White Blades",
-    "type": "candidate",
-    "score": 42.25,
-    "price": 12.99,
-    "bsr": 212746,
-    "image_url": "https://m.media-amazon.com/images/I/71XTxeCEK0L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMVVNYCX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB41WFKR",
     "title": "SolYehom 4&quot; RV Shower Faucet with Hose Kit for RV, Camper, Motorhome | Camper Shower Faucet Replacement Kit,ABS RV Tub Faucet",
     "type": "candidate",
@@ -37917,6 +37928,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDXXX1LD",
+    "title": "7&quot; White Round RV AC Vent Cover 360° Air Dispersion(1 Pack)",
+    "type": "candidate",
+    "score": 41.5,
+    "price": 13.99,
+    "bsr": 449907,
+    "image_url": "https://m.media-amazon.com/images/I/61Us7lE0wuL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDXXX1LD",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCNP52ZB",
     "title": "Car Backup Camera, Rear View Reverse Camera, 12 Lights",
     "type": "candidate",
@@ -38335,17 +38357,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHD23BRG",
-    "title": "51 Inch RV Roof Vent Seal BVD0455-01 Seal for Camco",
-    "type": "candidate",
-    "score": 40.9,
-    "price": 7.98,
-    "bsr": 330271,
-    "image_url": "https://m.media-amazon.com/images/I/618KdyWcMRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHD23BRG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJZH89XB",
     "title": "Gas Can Spout Replacement Kit, Gas Can Nozzle Replacement (2 Kits-Yellow)",
     "type": "candidate",
@@ -38563,6 +38574,17 @@
     "bsr": 320393,
     "image_url": "https://m.media-amazon.com/images/I/71aZtT05htL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HTQ5RSZ6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMGHRPLZ",
+    "title": "RV Roof Vent Operator Assembly Compatible with Ventline Ventadome V2119, V2092, V2094 and V2128, Replacement Part for 14&quot; x 14&quot; Standard RV Roof Vents with Wedge Shaped Covers, w/ Knob &amp; Screws",
+    "type": "candidate",
+    "score": 40.75,
+    "price": 16.99,
+    "bsr": 424071,
+    "image_url": "https://m.media-amazon.com/images/I/61QlJLYjruL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMGHRPLZ",
     "walmart_url": null
   },
   {
@@ -38794,6 +38816,17 @@
     "bsr": 60794,
     "image_url": "https://m.media-amazon.com/images/I/61fKsHv1boL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HR5HMZ6J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHD23BRG",
+    "title": "51 Inch RV Roof Vent Seal BVD0455-01 Seal for Camco",
+    "type": "candidate",
+    "score": 40.25,
+    "price": 7.98,
+    "bsr": 407526,
+    "image_url": "https://m.media-amazon.com/images/I/618KdyWcMRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHD23BRG",
     "walmart_url": null
   },
   {
@@ -40348,17 +40381,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDXXX1LD",
-    "title": "7&quot; White Round RV AC Vent Cover 360° Air Dispersion(1 Pack)",
-    "type": "candidate",
-    "score": 38.25,
-    "price": 13.99,
-    "bsr": 433114,
-    "image_url": "https://m.media-amazon.com/images/I/61Us7lE0wuL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDXXX1LD",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6RZ7BXJ",
     "title": "YQSIYU 3-Pack 6.5&quot; RV Ceiling Vent Covers, Fits 4-5/8&quot; Ducts, White | Durable vent covers for RV air conditioning. Fit 4-5/8&quot;",
     "type": "candidate",
@@ -40986,17 +41008,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMGHRPLZ",
-    "title": "RV Roof Vent Operator Assembly Compatible with Ventline Ventadome V2119, V2092, V2094 and V2128, Replacement Part for 14&quot; x 14&quot; Standard RV Roof Vents with Wedge Shaped Covers, w/ Knob &amp; Screws",
-    "type": "candidate",
-    "score": 37.25,
-    "price": 16.99,
-    "bsr": 257148,
-    "image_url": "https://m.media-amazon.com/images/I/61QlJLYjruL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMGHRPLZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCTQP43G",
     "title": "7&quot; RV AC Vent Cover, Ceiling Vent Replacement, Adjustable airflow louvers",
     "type": "candidate",
@@ -41459,6 +41470,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKM13X42",
+    "title": "MDEOOSKY 1320399A Heater Fuel Tank Standpipe Kit, Fit for Webasto HL/Top",
+    "type": "candidate",
+    "score": 36.75,
+    "price": 18.19,
+    "bsr": 272868,
+    "image_url": "https://m.media-amazon.com/images/I/71mz9yJhZML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKM13X42",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HPRYPV3C",
     "title": "100LB Propane Tank Cover for Winter,1200D Fleece-lined Cover,Black",
     "type": "candidate",
@@ -41863,6 +41885,17 @@
     "bsr": 70941,
     "image_url": "https://m.media-amazon.com/images/I/71186OkicmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGZHMXJ9",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJCN5RRP",
+    "title": "2 Pcs K2035-81 RV Roof Vent Screen Compatible with Dometic 6600/8000",
+    "type": "candidate",
+    "score": 36.0,
+    "price": 26.99,
+    "bsr": 433235,
+    "image_url": "https://m.media-amazon.com/images/I/81cpisMCL5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJCN5RRP",
     "walmart_url": null
   },
   {
@@ -43912,17 +43945,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBWTTGBK",
-    "title": "White 5-1/2&quot; Round Air Register with Damper, Fits 4&quot; Duct, 2&quot; Side, RV Vent | Fits 4&quot; duct, 5-1/2&quot; face, 2&quot; collar; worm-driv",
-    "type": "candidate",
-    "score": 32.5,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61j4+KYkkAL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBWTTGBK",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCJRSFNW",
     "title": "G383 Universal RV Replacement Key Set Compatible with Global Link Trailer Camper Locks, Include G301-G390 Series G391 CH751 R001 Pre Cut Keys",
     "type": "candidate",
@@ -44165,6 +44187,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLGFDBWR",
+    "title": "RV Camper Roof Vent Operator Vents Crank Replacement Part  with Knob 1PCS",
+    "type": "candidate",
+    "score": 32.25,
+    "price": 16.98,
+    "bsr": 319635,
+    "image_url": "https://m.media-amazon.com/images/I/518bqUrwPaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLGFDBWR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8NBW4MG",
     "title": "2PCS RV Sewer Valve Handle Replacement, Metal Waste Valve Handle Kit",
     "type": "candidate",
@@ -44228,17 +44261,6 @@
     "bsr": 587396,
     "image_url": "https://m.media-amazon.com/images/I/61xDWmG6e8L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFYRWZB1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLGFDBWR",
-    "title": "RV Camper Roof Vent Operator Vents Crank Replacement Part  with Knob 1PCS",
-    "type": "candidate",
-    "score": 32.05,
-    "price": 16.98,
-    "bsr": 358076,
-    "image_url": "https://m.media-amazon.com/images/I/518bqUrwPaL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLGFDBWR",
     "walmart_url": null
   },
   {
@@ -44459,17 +44481,6 @@
     "bsr": 466144,
     "image_url": "https://m.media-amazon.com/images/I/71ZDpdVTZkL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC3Y3C4B",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJCN5RRP",
-    "title": "2 Pcs K2035-81 RV Roof Vent Screen Compatible with Dometic 6600/8000",
-    "type": "candidate",
-    "score": 31.75,
-    "price": 28.99,
-    "bsr": 436926,
-    "image_url": "https://m.media-amazon.com/images/I/81cpisMCL5L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJCN5RRP",
     "walmart_url": null
   },
   {
@@ -45199,17 +45210,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKM13X42",
-    "title": "MDEOOSKY 1320399A Heater Fuel Tank Standpipe Kit, Fit for Webasto HL/Top",
-    "type": "candidate",
-    "score": 30.75,
-    "price": 18.19,
-    "bsr": 421297,
-    "image_url": "https://m.media-amazon.com/images/I/71mz9yJhZML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKM13X42",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5JGSD87",
     "title": "RV Water Heater Door 15&quot; x 15&quot;, White Replacement Door Kit for OEVANT Tankless RV Water Heaters, Door Only",
     "type": "candidate",
@@ -45383,6 +45383,17 @@
     "bsr": 410561,
     "image_url": "https://m.media-amazon.com/images/I/41TyfXVwAsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQK4M5CX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBWTTGBK",
+    "title": "White 5-1/2&quot; Round Air Register with Damper, Fits 4&quot; Duct, 2&quot; Side, RV Vent | Fits 4&quot; duct, 5-1/2&quot; face, 2&quot; collar; worm-driv",
+    "type": "candidate",
+    "score": 30.5,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61j4+KYkkAL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBWTTGBK",
     "walmart_url": null
   },
   {
