@@ -2057,6 +2057,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMJ527CS",
+    "title": "BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator",
+    "type": "winner",
+    "score": 82.7,
+    "price": 249.99,
+    "bsr": 3673,
+    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBVG98GD",
     "title": "12V RV Air Conditioner 10000 BTU w/o Duct, 12V DC Rooftop AC Unit for Camper Van, 40dB Off-Grid Battery Powered RV AC Unit",
     "type": "winner",
@@ -6061,17 +6072,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMJ527CS",
-    "title": "BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator",
-    "type": "should_test",
-    "score": 73.5,
-    "price": 239.97,
-    "bsr": 6052,
-    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN5NRFL7",
     "title": "RV Skirting for Winter - Heavy Duty Insulated Camper Skirt for Travel Trailer,5th Wheel,Motorhome &amp; Class A/B/C, Windproof Waterproof Snowproof Bottom Cover with Lock Cable (3.2ft High, 50ft Length)",
     "type": "should_test",
@@ -6542,6 +6542,17 @@
     "bsr": 20169,
     "image_url": "https://m.media-amazon.com/images/I/71VpHWj5NKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK7NL6LL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGBJSWVB",
+    "title": "300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2",
+    "type": "should_test",
+    "score": 72.0,
+    "price": 119.99,
+    "bsr": 3460,
+    "image_url": "https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGBJSWVB",
     "walmart_url": null
   },
   {
