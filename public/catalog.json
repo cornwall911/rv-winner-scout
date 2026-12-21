@@ -429,17 +429,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBQG8J4Z",
-    "title": "MROACE Magnetic Solar Wireless Backup Camera for Car, 7&quot; 1080P Monitor | 9600mAh Battery, BSD Alerts, DVR Recording, 170° Vie",
-    "type": "winner",
-    "score": 89.6,
-    "price": 169.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Y5HtahcML._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBQG8J4Z",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF84G17D",
     "title": "WIPPRO 12KW Diesel Heater, 8L All in One App Control 12/24/110V",
     "type": "winner",
@@ -591,6 +580,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81uvHnbnJ2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H45FXY1V",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBQG8J4Z",
+    "title": "MROACE Magnetic Solar Wireless Backup Camera for Car, 7&quot; 1080P Monitor | 9600mAh Battery, BSD Alerts, DVR Recording, 170° Vie",
+    "type": "winner",
+    "score": 89.25,
+    "price": 149.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Y5HtahcML._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBQG8J4Z",
     "walmart_url": null
   },
   {
@@ -1793,6 +1793,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLF7D3NL",
+    "title": "Kohree Upgraded 4-in-1 RV Door Lock Keyless Entry | 4in1 with Fingerprint, APP, Keypad &amp; Keys, USB-C Rechargeable, Auto-Open",
+    "type": "winner",
+    "score": 83.1,
+    "price": 147.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hRxddo3iL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLF7D3NL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H14QBS6X",
     "title": "8&#x27; x 13&#x27;3&quot; RV Awning Privacy Shade with Zipper, 90% UV Block, Shadow Black | 8&#x27; x 13&#x27;3&quot;, Shadow Black; breathable zipper mesh",
     "type": "winner",
@@ -1845,17 +1856,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ZGjkRMgOL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H38G5KX1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HN1K7V6L",
-    "title": "WOOCARTY 1080P 7&quot; Wireless Backup Camera System for Furrion Pre-Wired RV Truck, DVR Split Screen Monitor &amp; Magnetic IR Night",
-    "type": "winner",
-    "score": 83.0,
-    "price": 139.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61JF4B-tpwL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN1K7V6L",
     "walmart_url": null
   },
   {
@@ -2307,6 +2307,17 @@
     "bsr": 16560,
     "image_url": "https://m.media-amazon.com/images/I/71EV2yOARhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJDBKJWL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HN1K7V6L",
+    "title": "WOOCARTY 1080P 7&quot; Wireless Backup Camera System for Furrion Pre-Wired RV Truck, DVR Split Screen Monitor &amp; Magnetic IR Night",
+    "type": "winner",
+    "score": 82.25,
+    "price": 139.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61JF4B-tpwL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN1K7V6L",
     "walmart_url": null
   },
   {
@@ -3099,17 +3110,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/91t8MiQcqAL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H39MXNGC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLF7D3NL",
-    "title": "Kohree Upgraded 4-in-1 RV Door Lock Keyless Entry | 4in1 with Fingerprint, APP, Keypad &amp; Keys, USB-C Rechargeable, Auto-Open",
-    "type": "winner",
-    "score": 80.4,
-    "price": 128.18,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hRxddo3iL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLF7D3NL",
     "walmart_url": null
   },
   {
@@ -7381,17 +7381,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HK326Z24",
-    "title": "Backup Camera Rain Shield,Rear View Camera Rain Shield-Waterproof PVC | Rear Camera Rain Guard-Curved Black PVC Canopy,Adhesi",
-    "type": "should_test",
-    "score": 70.0,
-    "price": 6.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71DDL0h2LrL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK326Z24",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFNR9TJW",
     "title": "CRAFTZONE Heated RV Water Hose, 25 FT, 5/8&quot; ID, 45F Freeze Protection | Auto Thermostat Controlled, NSF61 Certified Drinking",
     "type": "should_test",
@@ -7961,6 +7950,17 @@
     "bsr": 55002,
     "image_url": "https://m.media-amazon.com/images/I/81dk2ls65CL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN1J9W6J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK326Z24",
+    "title": "Backup Camera Rain Shield,Rear View Camera Rain Shield-Waterproof PVC | Rear Camera Rain Guard-Curved Black PVC Canopy,Adhesi",
+    "type": "should_test",
+    "score": 68.5,
+    "price": 6.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71DDL0h2LrL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK326Z24",
     "walmart_url": null
   },
   {
@@ -9394,6 +9394,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ2D5GBP",
+    "title": "Backup Camera Rain Shield Car Rear View Camera Anti-rain Cover，1-PC | Flexible PVC Curved Hood for Universal Car Backup Camer",
+    "type": "should_test",
+    "score": 66.1,
+    "price": 4.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61HbjIIqqRL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ2D5GBP",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H83XF9GN",
     "title": "Car Camera Lens Protector - 360° All-Round Protection, Anti-Scratch &amp; Waterproof, Sleek Original Design, No Drill Easy Install,Compatible with Most Vehicle Cameras (4PCS)",
     "type": "should_test",
@@ -9666,6 +9677,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+Nq9CwbBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8MX6JCT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HP1CGNV6",
+    "title": "8PCS Carbon Fiber Car Backup Camera Rain Shield &amp; Car Camera Lens Protector | Full Rain &amp; Dust Protection,Clear Rearview Imag",
+    "type": "should_test",
+    "score": 65.55,
+    "price": 6.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vJkxMxo8L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
     "walmart_url": null
   },
   {
@@ -19283,6 +19305,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMVMNCFV",
+    "title": "4 Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Le",
+    "type": "candidate",
+    "score": 66.0,
+    "price": 12.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71So726tFrL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVMNCFV",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2H45CBS",
     "title": "Xiqaler 3 PCS Motion Activated RV Step Lights, 10 LED Battery Operated Light Strip with Motion Sensor, Magnetic Night Light B",
     "type": "candidate",
@@ -19338,17 +19371,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HP1CGNV6",
-    "title": "8PCS Carbon Fiber Car Backup Camera Rain Shield &amp; Car Camera Lens Protector",
-    "type": "candidate",
-    "score": 65.1,
-    "price": 6.99,
-    "bsr": 36179,
-    "image_url": "https://m.media-amazon.com/images/I/71vJkxMxo8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF7CSL83",
     "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
     "type": "candidate",
@@ -19357,17 +19379,6 @@
     "bsr": 167318,
     "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ2D5GBP",
-    "title": "Backup Camera Rain Shield Car Rear View Camera Anti-rain Cover，1-PC",
-    "type": "candidate",
-    "score": 64.8,
-    "price": 4.99,
-    "bsr": 10939,
-    "image_url": "https://m.media-amazon.com/images/I/61HbjIIqqRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ2D5GBP",
     "walmart_url": null
   },
   {
@@ -19492,6 +19503,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HN4M3XBM",
+    "title": "2PCS Silicone Backup Camera Rain Shield,Dual Protection for Outdoor Parking | Soft Curved Rear View Camera Rain Shield,Blocks",
+    "type": "candidate",
+    "score": 64.25,
+    "price": 5.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71XqXuMIEsL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN4M3XBM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJ2DZ376",
     "title": "Backup Camera Rain Shield Car Rear View Camera Anti-rain Cover，3-PC",
     "type": "candidate",
@@ -19544,17 +19566,6 @@
     "bsr": 41394,
     "image_url": "https://m.media-amazon.com/images/I/71Ft6r7IWcL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQDFLKJ3",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMVMNCFV",
-    "title": "4 Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Le",
-    "type": "candidate",
-    "score": 63.95,
-    "price": 13.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71So726tFrL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMVMNCFV",
     "walmart_url": null
   },
   {
@@ -19643,17 +19654,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ZtZdDSDsL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ2L7H12",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHDXR7Z1",
-    "title": "4PCS Backup Camera Rain Shield &amp; Lens Guard, Rear View Car Protector | Rearview Curved Black PVC Canopy Adhesive Sun Shade Pr",
-    "type": "candidate",
-    "score": 63.2,
-    "price": 10.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71um-K7JecL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHDXR7Z1",
     "walmart_url": null
   },
   {
@@ -19899,6 +19899,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHDXR7Z1",
+    "title": "4PCS Backup Camera Rain Shield &amp; Lens Guard, Rear View Car Protector | Rearview Curved Black PVC Canopy Adhesive Sun Shade Pr",
+    "type": "candidate",
+    "score": 61.95,
+    "price": 10.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71um-K7JecL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHDXR7Z1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHRX8M19",
     "title": "Johorn 2.5&quot; Hitch Holder for 2019-2027 Dodge Ram 2500 3500 Truck Bed",
     "type": "candidate",
@@ -20141,17 +20152,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HN4M3XBM",
-    "title": "2PCS Silicone Backup Camera Rain Shield,Dual Protection for Outdoor Parking | Soft Curved Rear View Camera Rain Shield,Blocks",
-    "type": "candidate",
-    "score": 60.75,
-    "price": 5.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71XqXuMIEsL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN4M3XBM",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H9NP3TVR",
     "title": "Truck Balls Nuts Decorative Ornaments Trailer Hitch Ball Cover (Beige)",
     "type": "candidate",
@@ -20193,17 +20193,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71G3NTTOswL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHHWGJSC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHSC7N3R",
-    "title": "Backup Camera Rain Hood Cover，Waterproof Rear View Camera Rain Shield Cover | Rear View Rearview Camera Rain Guard ，Curved Bl",
-    "type": "candidate",
-    "score": 60.6,
-    "price": 7.98,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71B5jFQNwcL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHSC7N3R",
     "walmart_url": null
   },
   {
@@ -22206,17 +22195,6 @@
     "bsr": 198231,
     "image_url": "https://m.media-amazon.com/images/I/71DwkK8ZLTL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC5ZYK5J",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJM1K1Q9",
-    "title": "4Pcs Backup Camera Rain Hood Cover with Curved | Waterproof Rear View Camera Rain Shield Cover, Adhesive-Backed Rear Cover, C",
-    "type": "candidate",
-    "score": 55.5,
-    "price": 9.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81LCs1G9VyL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJM1K1Q9",
     "walmart_url": null
   },
   {
@@ -24761,6 +24739,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHSC7N3R",
+    "title": "Backup Camera Rain Hood Cover，Waterproof Rear View Camera Rain Shield Cover | Rear View Rearview Camera Rain Guard ，Curved Bl",
+    "type": "candidate",
+    "score": 52.6,
+    "price": 7.98,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71B5jFQNwcL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHSC7N3R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHPFZKYP",
     "title": "No-Drill Snap Fasteners Kit (100 Count)",
     "type": "candidate",
@@ -25550,6 +25539,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/615-BcM+OmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPK6D535",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJM1K1Q9",
+    "title": "4Pcs Backup Camera Rain Hood Cover with Curved | Waterproof Rear View Camera Rain Shield Cover, Adhesive-Backed Rear Cover, C",
+    "type": "candidate",
+    "score": 51.9,
+    "price": 9.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81LCs1G9VyL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJM1K1Q9",
     "walmart_url": null
   },
   {
@@ -32978,6 +32978,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRZ56HQM",
+    "title": "MILBOPAX Trailer Door Lock – Keyed Alike Puck Locks for Trailers, Vans &amp; Sheds, Push-to-Lock Mechanism, Hidden Shackle Design",
+    "type": "candidate",
+    "score": 46.5,
+    "price": 57.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71185vYJFXL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRZ56HQM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HS6ZCDGC",
     "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable with Three Modes",
     "type": "candidate",
@@ -33316,17 +33327,6 @@
     "bsr": 30806,
     "image_url": "https://m.media-amazon.com/images/I/71v3dR3IpKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HG5P2P1Q",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRZ56HQM",
-    "title": "Trailer Door Lock – Keyed Alike Puck Locks for Trailers, Vans &amp; Sheds, Push-to-Lock Mechanism, Hidden Shackle Design (Silver, 3 Pack, 9 Keys)",
-    "type": "candidate",
-    "score": 46.25,
-    "price": 57.99,
-    "bsr": 11061,
-    "image_url": "https://m.media-amazon.com/images/I/71185vYJFXL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRZ56HQM",
     "walmart_url": null
   },
   {
@@ -38786,17 +38786,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HD6LLV2S",
-    "title": "CH751 RV Camper Door Key Replacement for Travel Trailers Locks 4Pack | Replacement for Original RV Locks,Compatible with Camp",
-    "type": "candidate",
-    "score": 41.45,
-    "price": 4.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61vW4RhTfzL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD6LLV2S",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCNP52ZB",
     "title": "Car Backup Camera, Rear View Reverse Camera, 12 Lights",
     "type": "candidate",
@@ -42413,6 +42402,17 @@
     "bsr": 370519,
     "image_url": "https://m.media-amazon.com/images/I/41jHixijByL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF54DC6N",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HD6LLV2S",
+    "title": "CH751 RV Camper Door Key Replacement for Travel Trailers Locks 4Pack | Replacement for Original RV Locks,Compatible with Camp",
+    "type": "candidate",
+    "score": 37.0,
+    "price": 4.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61vW4RhTfzL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD6LLV2S",
     "walmart_url": null
   },
   {
