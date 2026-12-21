@@ -1,16 +1,5 @@
 [
   {
-    "asin": "B0HNXQVFDC",
-    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
-    "type": "winner",
-    "score": 90.75,
-    "price": 279.95,
-    "bsr": 622582,
-    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6Q61W9P",
     "title": "Magnetic RV Backup Camera Wireless Clear Picture: Install-Free Super Strong | Magnet Stays Firm on Roads &amp; Scratch Proof Stab",
     "type": "winner",
@@ -965,6 +954,17 @@
     "bsr": 87423,
     "image_url": "https://m.media-amazon.com/images/I/71N8UtushvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF84G17D",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNXQVFDC",
+    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
+    "type": "winner",
+    "score": 87.75,
+    "price": 279.95,
+    "bsr": 902095,
+    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
   },
   {
@@ -19250,6 +19250,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 65.0,
+    "price": 269.0,
+    "bsr": 167318,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJ2D5GBP",
     "title": "Backup Camera Rain Shield Car Rear View Camera Anti-rain Cover，1-PC",
     "type": "candidate",
@@ -19808,17 +19819,6 @@
     "bsr": 631960,
     "image_url": "https://m.media-amazon.com/images/I/61EywNqSG+L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQNFZ1K1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 62.05,
-    "price": 269.0,
-    "bsr": 280375,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
@@ -24230,6 +24230,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61OZR-NzEJL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNK3BB34",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H6CBVR1T",
+    "title": "Rockford Fosgate A0-65B Prime 6.5&quot; RV Adventure Speakers - Black (Pair)",
+    "type": "candidate",
+    "score": 53.25,
+    "price": 149.99,
+    "bsr": 456105,
+    "image_url": "https://m.media-amazon.com/images/I/71FFqm93VFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6CBVR1T",
     "walmart_url": null
   },
   {
