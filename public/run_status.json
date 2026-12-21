@@ -1,20 +1,20 @@
 {
-  "started_at": "2026-12-20T07:29:01.972802+00:00",
-  "finished_at": "2026-12-20T07:29:12.968149+00:00",
+  "started_at": "2026-12-21T08:16:51.192475+00:00",
+  "finished_at": "2026-12-21T11:02:08.530479+00:00",
   "amazon": {
-    "ok": false,
-    "products_seen": 0,
-    "error": "Zero products discovered from Amazon New Releases"
-  },
-  "walmart": {
     "ok": true,
-    "blocked": false,
-    "searched": 0,
-    "matched_high": 0,
-    "no_match": 0,
+    "products_seen": 4455,
     "error": null
   },
+  "walmart": {
+    "ok": false,
+    "blocked": true,
+    "searched": 1,
+    "matched_high": 0,
+    "no_match": 0,
+    "error": "Blocked by Walmart anti-bot barrier (PerimeterX)"
+  },
   "errors": [
-    "Zero products discovered from Amazon New Releases"
+    "Blocked by Walmart anti-bot barrier (PerimeterX)"
   ]
 }
