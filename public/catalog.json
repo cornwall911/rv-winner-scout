@@ -891,17 +891,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC5VTXFB",
-    "title": "AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor",
-    "type": "winner",
-    "score": 88.5,
-    "price": 110.49,
-    "bsr": 4148,
-    "image_url": "https://m.media-amazon.com/images/I/71+idK5laDL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC5VTXFB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H5QRZSY7",
     "title": "Magnetic Wireless Backup Camera, LASTBUS 5&quot; 1080P Monitor + Solar Portable IP69K Waterproof Night Vision Reverse Camera, 3 Mins Easy Install Backup Camera System for Car Truck RV Camper Trailer Pickup",
     "type": "winner",
@@ -921,6 +910,17 @@
     "bsr": 4219,
     "image_url": "https://m.media-amazon.com/images/I/811Y7L70bQL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9QN93RY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC5VTXFB",
+    "title": "AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor",
+    "type": "winner",
+    "score": 88.35,
+    "price": 110.49,
+    "bsr": 3813,
+    "image_url": "https://m.media-amazon.com/images/I/71+idK5laDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC5VTXFB",
     "walmart_url": null
   },
   {
@@ -3014,17 +3014,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "winner",
-    "score": 80.45,
-    "price": 229.0,
-    "bsr": 1774,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH93SRHK",
     "title": "12V DC RV Air Conditioner,10000 BTU Low Profile Rooftop AC for Vans Campers",
     "type": "winner",
@@ -5002,6 +4991,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81udknamjuL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GSVYK7MG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "should_test",
+    "score": 76.0,
+    "price": 229.0,
+    "bsr": 2864,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
   },
   {
