@@ -1386,17 +1386,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJPZLFY2",
-    "title": "1080P AHD Wired Magnetic Backup Camera for Skid Steer with 7.2&quot; IPS Screen Monitor, IP69K Water/Dust Proof Magnetic Camera, Vibration-Proof 20G for Truck, RV, Trailer, Tractor, Farm Work, AX1",
-    "type": "winner",
-    "score": 84.35,
-    "price": 129.99,
-    "bsr": 32673,
-    "image_url": "https://m.media-amazon.com/images/I/813JnHXxhRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJPZLFY2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H456V16B",
     "title": "ZEROXCLUB 4 CAM 10&quot; Touchscreen Magentic Solar Wireless Backup Camera | 2 Rear View Camera 2 Side View Cameras Wireless Solar",
     "type": "winner",
@@ -2233,17 +2222,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRFBJFP8",
-    "title": "Jackery Explorer 3000 v2 Portable Power Station, 3072Wh Capacity, 3600W (7200W Surge) AC Output, 120V LiFePO4 Solar Generator",
-    "type": "winner",
-    "score": 82.45,
-    "price": 999.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VZN7os4YL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRFBJFP8",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGPNJLK8",
     "title": "XIHIRCD Magnetic RV Insulated Door Cover, 33x75in/84x190cm Thermal Curtain | Oxford Fabric Fast Magnetic Closure with No-Dril",
     "type": "winner",
@@ -2541,6 +2519,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRYFFJ2R",
+    "title": "BLUETTI Elite 200 mini Portable Power Station 2009.6Wh Solar Generator | 4 1500W AC Ports, 3000W Surge, Fast Charge, 12V 30A",
+    "type": "winner",
+    "score": 81.8,
+    "price": 849.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/7123yvSMGzL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRYFFJ2R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8YX58XY",
     "title": "Starlink Mini Car Adapter with 10FT Cable, Dual PD 45w+30W&amp;USB 18W, 12V-24V",
     "type": "winner",
@@ -2772,6 +2761,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJPZLFY2",
+    "title": "HEECOOMI 1080P AHD Wired Magnetic Backup Camera for Skid Steer with 7.2&quot; IPS Screen Monitor, IP69K Water/Dust Proof Magnetic",
+    "type": "winner",
+    "score": 81.45,
+    "price": 129.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/813JnHXxhRL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJPZLFY2",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF7Z18Y3",
     "title": "12V RV Macerator Pump, 20.5 Ft Extended Cables, 12 GPM, Storage Box",
     "type": "winner",
@@ -2791,17 +2791,6 @@
     "bsr": 36686,
     "image_url": "https://m.media-amazon.com/images/I/71k8rHdzGuL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK7LCFV1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRYFFJ2R",
-    "title": "BLUETTI Elite 200 mini Portable Power Station 2009.6Wh Solar Generator | 4 1500W AC Ports, 3000W Surge, Fast Charge, 12V 30A",
-    "type": "winner",
-    "score": 81.3,
-    "price": 849.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/7123yvSMGzL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRYFFJ2R",
     "walmart_url": null
   },
   {
@@ -2923,6 +2912,17 @@
     "bsr": 239561,
     "image_url": "https://m.media-amazon.com/images/I/71uy0zCQZ7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQJZB3MY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRFBJFP8",
+    "title": "Jackery Explorer 3000 v2 Portable Power Station, 3072Wh Capacity, 3600W (7200W Surge) AC Output, 120V LiFePO4 Solar Generator",
+    "type": "winner",
+    "score": 81.0,
+    "price": 999.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VZN7os4YL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRFBJFP8",
     "walmart_url": null
   },
   {
@@ -3916,6 +3916,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJCYZQTB",
+    "title": "CTOLITY XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel | LiFePO4 Battery, 2400W AC Output, Fast Recharge",
+    "type": "should_test",
+    "score": 78.75,
+    "price": 1099.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810kfQ8kkYL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H94VKD5F",
     "title": "DaranEner Portable Power Station 576Wh, 600W AC Output (1200W Peak) | 100W PD USB-C Charge, 1.5Hr Fast Recharge, 3 AC Outlets",
     "type": "should_test",
@@ -4727,17 +4738,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+d7C4fWRL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQ3KKKS",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJCYZQTB",
-    "title": "CTOLITY XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel | LiFePO4 Battery, 2400W AC Output, Fast Recharge",
-    "type": "should_test",
-    "score": 77.0,
-    "price": 1099.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810kfQ8kkYL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
     "walmart_url": null
   },
   {
@@ -8316,6 +8316,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HP1CGNV6",
+    "title": "8PCS Carbon Fiber Car Backup Camera Rain Shield &amp; Car Camera Lens Protector | Full Rain &amp; Dust Protection,Clear Rearview Imag",
+    "type": "should_test",
+    "score": 68.0,
+    "price": 6.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vJkxMxo8L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H3Z9CG8D",
     "title": "RV I-Beam Stabilizer Heavy-Duty Aluminum Adjustable for 17&quot;-35&quot; Frames | Universal Carbon Steel I-beams, Reduces RV Shaking &amp;",
     "type": "should_test",
@@ -9688,17 +9699,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+Nq9CwbBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8MX6JCT",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HP1CGNV6",
-    "title": "8PCS Carbon Fiber Car Backup Camera Rain Shield &amp; Car Camera Lens Protector | Full Rain &amp; Dust Protection,Clear Rearview Imag",
-    "type": "should_test",
-    "score": 65.55,
-    "price": 6.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vJkxMxo8L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
     "walmart_url": null
   },
   {
@@ -18953,6 +18953,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJPJH3GB",
+    "title": "Ficstar Surge Protector 30 Amp to 15amp 110V RV Adapter Cord, 4200 Joules | NEMA 5-15P to TT-30R, 15A Overload Protection, Re",
+    "type": "should_test",
+    "score": 52.25,
+    "price": 34.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71DXKRASlML._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJPJH3GB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHHHBYDW",
     "title": "115V RV Water Pump 4008-171-A65/E65 Replacement, 5.5 GPM 70 PSI Self-Priming Quiet Diaphragm Pump with Pressure Switch for RV Camper Marine Boat Garden Irrigation Home 110V Water Pumps AC",
     "type": "should_test",
@@ -26939,6 +26950,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJR84BR5",
+    "title": "Portable High Power Hand Crank Generator, Aluminum Survival Gear | Aviation Aluminum Build, Plasma Arc Igniter, FM/SW Radio &amp;",
+    "type": "candidate",
+    "score": 50.9,
+    "price": 32.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61h5Wf1fQHL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJR84BR5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H941GS9J",
     "title": "3 Inch Diesel Heater Hose Kit for Most 5KW &amp; 8KW Diesel Heaters",
     "type": "candidate",
@@ -27959,6 +27981,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71za85e9tXL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHJ3VLM6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH78GX25",
+    "title": "50 Amp RV EV Extension Cord 25 FT 14-50P to 14-50R Heavy Duty Outdoor ETL | 25 Foot 50A 125/250V NEMA 14-50 Power Cord Waterp",
+    "type": "candidate",
+    "score": 50.25,
+    "price": 99.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ddtLL8v4L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH78GX25",
     "walmart_url": null
   },
   {
@@ -30060,17 +30093,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61LjyiNvH9L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9L6JKM3",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH78GX25",
-    "title": "50 Amp RV EV Extension Cord 25 FT 14-50P to 14-50R Heavy Duty Outdoor ETL | 25 Foot 50A 125/250V NEMA 14-50 Power Cord Waterp",
-    "type": "candidate",
-    "score": 48.75,
-    "price": 99.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ddtLL8v4L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH78GX25",
     "walmart_url": null
   },
   {
@@ -39710,17 +39732,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJR84BR5",
-    "title": "Portable High Power Hand Crank Generator, Aluminum Survival Gear",
-    "type": "candidate",
-    "score": 40.75,
-    "price": 32.99,
-    "bsr": 24783,
-    "image_url": "https://m.media-amazon.com/images/I/61h5Wf1fQHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJR84BR5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBP3V3JX",
     "title": "BBTO Bow Trailer Hitch Cover for 2&quot; Receivers 3D Printed Plastic, Pink",
     "type": "candidate",
@@ -40279,17 +40290,6 @@
     "bsr": 141939,
     "image_url": "https://m.media-amazon.com/images/I/61pRT6b8FVL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HND3QR7J",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHDKYK4R",
-    "title": "MECMO 30A 125V NEMA TT-30P RV Replacement Male Plug with Handle, 3750 Watts | Heavy Duty, 3 Prong Straight Blade, Yellow, 30",
-    "type": "candidate",
-    "score": 40.25,
-    "price": 15.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61sUlBD61VL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHDKYK4R",
     "walmart_url": null
   },
   {
@@ -41610,6 +41610,17 @@
     "bsr": 459947,
     "image_url": "https://m.media-amazon.com/images/I/81GDod7nFxL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNJZ4LNL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHDKYK4R",
+    "title": "MECMO 30A 125V NEMA TT-30P RV Replacement Male Plug with Handle, 3750 Watts | Heavy Duty, 3 Prong Straight Blade, Yellow, 30",
+    "type": "candidate",
+    "score": 38.5,
+    "price": 15.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61sUlBD61VL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHDKYK4R",
     "walmart_url": null
   },
   {
