@@ -1760,6 +1760,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBB5FYFR",
+    "title": "KEIKI 65&quot; 3-in-1 Corduroy RV Sleeper Sofa with Swivel Table",
+    "type": "winner",
+    "score": 83.25,
+    "price": 359.98,
+    "bsr": 133511,
+    "image_url": "https://m.media-amazon.com/images/I/91OYPKzI5NL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBB5FYFR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H1L4BNN3",
     "title": "12V Rooftop RV Air Conditioner with Cooling and Heating, 12000BTU 12 Volt AC Unit, Ultra Thin Low Profile Ultra Quiet Easy In",
     "type": "winner",
@@ -6226,17 +6237,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBB5FYFR",
-    "title": "KEIKI 65&quot; 3-in-1 Corduroy RV Sleeper Sofa with Swivel Table",
-    "type": "should_test",
-    "score": 73.1,
-    "price": 359.98,
-    "bsr": 149949,
-    "image_url": "https://m.media-amazon.com/images/I/91OYPKzI5NL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBB5FYFR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H4VCJJ4W",
     "title": "RV Screen Door Protector Adjustable 21.5&quot;-35&quot; Heavy Duty Metal",
     "type": "should_test",
@@ -9020,17 +9020,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCLM7W2H",
-    "title": "Apexlife 2 Piece RV Couch Covers for Jackknife Sofa Bed, Dark Brown",
-    "type": "should_test",
-    "score": 66.6,
-    "price": 32.98,
-    "bsr": 44377,
-    "image_url": "https://m.media-amazon.com/images/I/81npIPC-B9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCLM7W2H",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HP1S6511",
     "title": "RV Slide-Out Mouse Guard Compatible with Lippert Slide-Outs, 2 Pack (black)",
     "type": "should_test",
@@ -10898,6 +10887,17 @@
     "bsr": 54815,
     "image_url": "https://m.media-amazon.com/images/I/71gLkko9YPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H859G391",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCLM7W2H",
+    "title": "Apexlife 2 Piece RV Couch Covers for Jackknife Sofa Bed, Dark Brown",
+    "type": "should_test",
+    "score": 63.75,
+    "price": 32.98,
+    "bsr": 89250,
+    "image_url": "https://m.media-amazon.com/images/I/81npIPC-B9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCLM7W2H",
     "walmart_url": null
   },
   {
@@ -14850,17 +14850,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFFM6T2W",
-    "title": "Upgrade XL Portable Toilet,Camping Toilet Have Small Foldable Size. It is Compact Portable Toilet for Adults. Suitable for Cars, Hiking, travel, Beaches and Camping",
-    "type": "should_test",
-    "score": 59.25,
-    "price": 29.99,
-    "bsr": 89043,
-    "image_url": "https://m.media-amazon.com/images/I/71sNfICdkBL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFFM6T2W",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFVLMRF5",
     "title": "FIRINER Collapsible Portable Toilet for Camping Large Travel Camping Toilet | Lightweight Camping Potty with Paper Holder Sta",
     "type": "should_test",
@@ -15155,6 +15144,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/81hGFnzZSlL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HR5DBZ22",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFFM6T2W",
+    "title": "Upgrade XL Portable Toilet,Camping Toilet Have Small Foldable Size. It is Compact Portable Toilet for Adults. Suitable for Cars, Hiking, travel, Beaches and Camping",
+    "type": "should_test",
+    "score": 58.75,
+    "price": 29.99,
+    "bsr": 66370,
+    "image_url": "https://m.media-amazon.com/images/I/71sNfICdkBL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFFM6T2W",
     "walmart_url": null
   },
   {
@@ -19294,6 +19294,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0FJ1WDR4T",
+    "title": "31653 31687 31667 31671 RV Toilet Water Valve Kit for Thetford Aqua-Magic V, High &amp; Low Profile, Hand &amp; Foot Flush | Anti-Crack &amp; Watertight Sealing Camper Toilet Flush Valve",
+    "type": "should_test",
+    "score": 46.75,
+    "price": 16.47,
+    "bsr": 83355,
+    "image_url": "https://m.media-amazon.com/images/I/61DV570ju6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0FJ1WDR4T",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GYRLXZY5",
     "title": "33126 Furnace Blower Wheel Clamp Kit fit for Atwood Dometic 8500 RV | 40-blade counter clockwise squirrel cage wheel restores",
     "type": "should_test",
@@ -20240,6 +20251,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMW9TWBV",
+    "title": "2 Pack RV Refrigerator Bars, Adjustable Fridge Tension Rods for Travel",
+    "type": "candidate",
+    "score": 60.75,
+    "price": 12.99,
+    "bsr": 130088,
+    "image_url": "https://m.media-amazon.com/images/I/71Ag556FBuL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMW9TWBV",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H25G3LDV",
     "title": "MIQIDUO Suction Cup Blackout Curtains 2-Pack, No Drill Window Shade for RV | Temporary blackout shades for windows, DIY cut t",
     "type": "candidate",
@@ -20380,17 +20402,6 @@
     "bsr": 13341,
     "image_url": "https://m.media-amazon.com/images/I/71v2MkvC6BL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7C349DW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMW9TWBV",
-    "title": "2 Pack RV Refrigerator Bars, Adjustable Fridge Tension Rods for Travel",
-    "type": "candidate",
-    "score": 60.2,
-    "price": 12.99,
-    "bsr": 149497,
-    "image_url": "https://m.media-amazon.com/images/I/71Ag556FBuL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMW9TWBV",
     "walmart_url": null
   },
   {
@@ -28259,17 +28270,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJW5HW16",
-    "title": "RV Screen Door Handle Grab Bar with L-Shaped End,Camper Accessories",
-    "type": "candidate",
-    "score": 49.9,
-    "price": 24.99,
-    "bsr": 70915,
-    "image_url": "https://m.media-amazon.com/images/I/81SN8Nfl8RL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJW5HW16",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH8TLMNY",
     "title": "RV Dinette Cushion Set with PU Leather Covers, Black, 42&quot; | Replacement Camper Booth Cushions with Memory Foam, Includes 2 Ba",
     "type": "candidate",
@@ -29634,17 +29634,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HH65NXRK",
-    "title": "Journey Custom Van &amp; RV Mattress, Made to Order, Order Cut to Size Gel Memory Foam Mattress for RV and Camper Trailer, Medium-Firm Made in USA",
-    "type": "candidate",
-    "score": 48.75,
-    "price": 74.89,
-    "bsr": 69248,
-    "image_url": "https://m.media-amazon.com/images/I/41RgZwUoWFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH65NXRK",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHDZS36S",
     "title": "5FT RV Propane Regulator with Gauge, Stainless SteelHose, POL, 3/8&quot; NPT",
     "type": "candidate",
@@ -29972,6 +29961,17 @@
     "bsr": 56363,
     "image_url": "https://m.media-amazon.com/images/I/81HuDQy2p8L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNZCMVFD",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCZKHZSG",
+    "title": "2 Pack Collapsible Wash Basin Foldable Medium Small Laundry Tub with 2 Hook Space-Saving Portable Folding Sink for Camping Dishwashing Bottles RV Travel",
+    "type": "candidate",
+    "score": 48.65,
+    "price": 12.95,
+    "bsr": 80827,
+    "image_url": "https://m.media-amazon.com/images/I/51aEMg8A95L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCZKHZSG",
     "walmart_url": null
   },
   {
@@ -30371,6 +30371,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQ39NM3R",
+    "title": "Truck Bed Rail Scene Light Compatible with 2024-2026 Toyota Tacoma",
+    "type": "candidate",
+    "score": 48.4,
+    "price": 86.99,
+    "bsr": 127956,
+    "image_url": "https://m.media-amazon.com/images/I/71YlOYQSrEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ39NM3R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDPB9LH3",
     "title": "Foldable Semi Truck Sleeper Mattress",
     "type": "candidate",
@@ -30390,6 +30401,17 @@
     "bsr": 177982,
     "image_url": "https://m.media-amazon.com/images/I/61i5Upo3vPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBR6Z12T",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJW5HW16",
+    "title": "RV Screen Door Handle Grab Bar with L-Shaped End,Camper Accessories",
+    "type": "candidate",
+    "score": 48.25,
+    "price": 24.99,
+    "bsr": 64957,
+    "image_url": "https://m.media-amazon.com/images/I/81SN8Nfl8RL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJW5HW16",
     "walmart_url": null
   },
   {
@@ -30690,17 +30712,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCZKHZSG",
-    "title": "2 Pack Collapsible Wash Basin Foldable Medium Small Laundry Tub with 2 Hook Space-Saving Portable Folding Sink for Camping Dishwashing Bottles RV Travel",
-    "type": "candidate",
-    "score": 48.25,
-    "price": 12.95,
-    "bsr": 143986,
-    "image_url": "https://m.media-amazon.com/images/I/51aEMg8A95L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCZKHZSG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLDT21YD",
     "title": "Extra Wide RV Roof Cover Fit 21ft-23ft RVs Camper Travel Trailer Motorhomes",
     "type": "candidate",
@@ -30709,6 +30720,17 @@
     "bsr": 19965,
     "image_url": "https://m.media-amazon.com/images/I/71u1YLuBDVL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDT21YD",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKF7FYW3",
+    "title": "2&quot;x10&quot; RV Floor Vent Cover, Aluminum Magnetic Removable Cover Vent Register",
+    "type": "candidate",
+    "score": 48.25,
+    "price": 31.99,
+    "bsr": 87569,
+    "image_url": "https://m.media-amazon.com/images/I/61UyCaq5g8L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKF7FYW3",
     "walmart_url": null
   },
   {
@@ -32095,17 +32117,6 @@
     "bsr": 380949,
     "image_url": "https://m.media-amazon.com/images/I/713BeWSWe4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJYNLVR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKF7FYW3",
-    "title": "Aluminum RV Floor Vent Cover,Magnetic Removable Cover Vent Register 2&quot;x10&quot;",
-    "type": "candidate",
-    "score": 47.0,
-    "price": 29.99,
-    "bsr": 86223,
-    "image_url": "https://m.media-amazon.com/images/I/61UyCaq5g8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKF7FYW3",
     "walmart_url": null
   },
   {
@@ -35131,17 +35142,6 @@
     "bsr": 268368,
     "image_url": "https://m.media-amazon.com/images/I/81hNSGuiwML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HSSGQQ3C",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJYTC8NT",
-    "title": "Recliner Chair, Oversized Reclining Chair RV Couch (Velvet Blue)",
-    "type": "candidate",
-    "score": 44.75,
-    "price": 369.99,
-    "bsr": 60394,
-    "image_url": "https://m.media-amazon.com/images/I/71Xzi3U4woL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJYTC8NT",
     "walmart_url": null
   },
   {
@@ -39149,6 +39149,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HH65NXRK",
+    "title": "Journey Custom Van &amp; RV Mattress, Made to Order, Order Cut to Size Gel Memory Foam Mattress for RV and Camper Trailer, Medium-Firm Made in USA",
+    "type": "candidate",
+    "score": 41.0,
+    "price": 74.89,
+    "bsr": 89021,
+    "image_url": "https://m.media-amazon.com/images/I/41RgZwUoWFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH65NXRK",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHJ8S99N",
     "title": "RV Awning Adjustable Pitch Arm 30&quot; for Dometic 9100/9200 Power W/Fasteners | Fits Dometic 9100/9200 Power Awning Main Hardwar",
     "type": "candidate",
@@ -40840,6 +40851,17 @@
     "bsr": 426807,
     "image_url": "https://m.media-amazon.com/images/I/61UVfSehh2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8B1HDM4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJYTC8NT",
+    "title": "Recliner Chair, Oversized Reclining Chair RV Couch (Velvet Blue)",
+    "type": "candidate",
+    "score": 39.25,
+    "price": 369.99,
+    "bsr": 66483,
+    "image_url": "https://m.media-amazon.com/images/I/71Xzi3U4woL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJYTC8NT",
     "walmart_url": null
   },
   {
@@ -43249,6 +43271,17 @@
     "bsr": 30041,
     "image_url": "https://m.media-amazon.com/images/I/71CorYpESCL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6LMBTRB",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFRGVLC4",
+    "title": "13 x 15 Inch Drop In Mini Kitchen Sink 18 Gauge 304 Stainless Steel",
+    "type": "candidate",
+    "score": 36.25,
+    "price": 65.59,
+    "bsr": 130270,
+    "image_url": "https://m.media-amazon.com/images/I/31A0k8OBtlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFRGVLC4",
     "walmart_url": null
   },
   {
@@ -50182,17 +50215,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGLN5G3S",
-    "title": "W10515057 W10515058 Refrigerator Light WPW10515058 WPW10515057 for Whirlpool Refrigerator WRS322FDAM04 WRS325FDAM02 WRS322FDAB03 WRS322FNAH01 WRS322FDAT01 WRS322FNAE03 WRS322FDAM03",
-    "type": "candidate",
-    "score": 17.95,
-    "price": 31.99,
-    "bsr": 59628,
-    "image_url": "https://m.media-amazon.com/images/I/81OgODmkw8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGLN5G3S",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHRFZ6CJ",
     "title": "Red and blue Rubber Fuel Nozzle Protective Sleeve, 2‑Pack Universal Gas Pump Housing Guard for Fuel Station, Easy‑to‑Clean Ergonomic Handle Cover for Diesel &amp; Gasoline Dispenser",
     "type": "candidate",
@@ -50476,6 +50498,17 @@
     "bsr": 11999,
     "image_url": "https://m.media-amazon.com/images/I/614WgBV5wEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQ9TQ3B",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGLN5G3S",
+    "title": "W10515057 W10515058 Refrigerator Light WPW10515058 WPW10515057 for Whirlpool Refrigerator WRS322FDAM04 WRS325FDAM02 WRS322FDAB03 WRS322FNAH01 WRS322FDAT01 WRS322FNAE03 WRS322FDAM03",
+    "type": "candidate",
+    "score": 16.75,
+    "price": 31.99,
+    "bsr": 73826,
+    "image_url": "https://m.media-amazon.com/images/I/81OgODmkw8L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGLN5G3S",
     "walmart_url": null
   },
   {
