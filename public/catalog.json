@@ -885,7 +885,7 @@
     "type": "winner",
     "score": 88.6,
     "price": 169.9,
-    "bsr": 295100,
+    "bsr": 348623,
     "image_url": "https://m.media-amazon.com/images/I/718boxrmhsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6MSXG6",
     "walmart_url": null
@@ -1001,17 +1001,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HSRL5MW5",
-    "title": "12 kw Large Diesel Heater with Stand, 240V/110V/12V/24V All in One Diesel Heater with Plateau Mod, LCD Switch, Remote Controller, 8-32H Runtime, Ideal for Truck, RV, Tent, Car, Boat, Warehouse, White",
-    "type": "winner",
-    "score": 87.65,
-    "price": 119.59,
-    "bsr": 383417,
-    "image_url": "https://m.media-amazon.com/images/I/71Xqk2BqzqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HSRL5MW5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H3N8TK46",
     "title": "AUTO-VOX 2 Solar Wireless Backup Camera,16:9 1080P HD 6&quot; Monitor",
     "type": "winner",
@@ -1067,17 +1056,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCLPJ1RN",
-    "title": "JEABONG12V8KW Diesel Heater All in One with App control Automatic",
-    "type": "winner",
-    "score": 87.35,
-    "price": 150.99,
-    "bsr": 47296,
-    "image_url": "https://m.media-amazon.com/images/I/71qbX2hzDpL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCLPJ1RN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ4Y7GZB",
     "title": "VEVOR Diesel Heater 12V 8KW Fast Heating Portable Diesel Parking Heater",
     "type": "winner",
@@ -1108,6 +1086,17 @@
     "bsr": 7140,
     "image_url": "https://m.media-amazon.com/images/I/71HzGNDVcRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJNCF1J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HSXXJLWG",
+    "title": "8KW Diesel Heater, 12V/24V/110V/240V All-in-One 10L Portable Diesel Air Heater with LCD Screen&amp; Remote Control, Wireless Temperature Sensing and Altitude Mode for Truck, RV, Home, Car, Campers, Boat",
+    "type": "winner",
+    "score": 87.2,
+    "price": 199.99,
+    "bsr": 283377,
+    "image_url": "https://m.media-amazon.com/images/I/71grpeITD1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HSXXJLWG",
     "walmart_url": null
   },
   {
@@ -1309,6 +1298,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDSFWNN1",
+    "title": "Starlink Mini&amp;V5 Clamp Mount, Widen‑Jaw Design, for RV Boat Rail Pole Mount",
+    "type": "winner",
+    "score": 84.85,
+    "price": 33.99,
+    "bsr": 64337,
+    "image_url": "https://m.media-amazon.com/images/I/61BLYGlZcHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBQMPND1",
     "title": "RV Water Heater, 65,000 BTU Tankless Water Heater for All Trailers | CSA Certified, Anti-Freeze High Altitude, Instant Shower",
     "type": "winner",
@@ -1328,6 +1328,17 @@
     "bsr": 330796,
     "image_url": "https://m.media-amazon.com/images/I/71vfFCvat6L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8RHH69H",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCLPJ1RN",
+    "title": "JEABONG12V8KW Diesel Heater All in One with App control Automatic",
+    "type": "winner",
+    "score": 84.7,
+    "price": 150.99,
+    "bsr": 83745,
+    "image_url": "https://m.media-amazon.com/images/I/71qbX2hzDpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCLPJ1RN",
     "walmart_url": null
   },
   {
@@ -1405,17 +1416,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71M-mwaapTL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJBRVRZ4",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDSFWNN1",
-    "title": "Starlink Mini&amp;V5 Clamp Mount, Widen‑Jaw Design, for RV Boat Rail Pole Mount",
-    "type": "winner",
-    "score": 84.25,
-    "price": 33.99,
-    "bsr": 59572,
-    "image_url": "https://m.media-amazon.com/images/I/61BLYGlZcHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
     "walmart_url": null
   },
   {
@@ -1823,6 +1823,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81l2tO4aIxL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H14QBS6X",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HSRL5MW5",
+    "title": "12 kw Large Diesel Heater with Stand, 240V/110V/12V/24V All in One Diesel Heater with Plateau Mod, LCD Switch, Remote Controller, 8-32H Runtime, Ideal for Truck, RV, Tent, Car, Boat, Warehouse, White",
+    "type": "winner",
+    "score": 83.0,
+    "price": 119.59,
+    "bsr": 371122,
+    "image_url": "https://m.media-amazon.com/images/I/71Xqk2BqzqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HSRL5MW5",
     "walmart_url": null
   },
   {
@@ -2387,17 +2398,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBQZXB3G",
-    "title": "Suction Cup Mount for Starlink Mini V5 for RV, Car Roof, Window,Boat",
-    "type": "winner",
-    "score": 82.15,
-    "price": 39.9,
-    "bsr": 72628,
-    "image_url": "https://m.media-amazon.com/images/I/51JzrO2JcyL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBQZXB3G",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HK4D3SCX",
     "title": "12V RV Air Conditioner, DC RV AC Unit 10,000 BTU Cooling and 3,500 BTU Heating, 12V AC Unit with Heat, Rooftop Camper Air Conditioner for RVs, Vans, Trucks, Trailers, Boats",
     "type": "winner",
@@ -2494,6 +2494,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61sh8XuJ3JL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFWPS5JM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBQZXB3G",
+    "title": "Suction Cup Mount for Starlink Mini V5 for RV, Car Roof, Window,Boat",
+    "type": "winner",
+    "score": 81.85,
+    "price": 39.9,
+    "bsr": 62339,
+    "image_url": "https://m.media-amazon.com/images/I/51JzrO2JcyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBQZXB3G",
     "walmart_url": null
   },
   {
@@ -3322,6 +3333,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC5SLZHZ",
+    "title": "LF Bros 12V/110V 5KW Diesel Heater with Plateau Mode with Timer Controller",
+    "type": "winner",
+    "score": 80.0,
+    "price": 359.99,
+    "bsr": 282422,
+    "image_url": "https://m.media-amazon.com/images/I/71QVYiGXDoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC5SLZHZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H14V9K8L",
     "title": "8&#x27; x 14&#x27;3&quot; RV Awning Privacy Shade with Zipper, 90% UV Block, Shadow Black | 8&#x27; x 14&#x27;3&quot;, Shadow Black; breathable zipper mesh",
     "type": "should_test",
@@ -3473,17 +3495,6 @@
     "bsr": 69328,
     "image_url": "https://m.media-amazon.com/images/I/712Q4h69k2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDVPQKW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC5SLZHZ",
-    "title": "LF Bros 12V/110V 5KW Diesel Heater with Plateau Mode with Timer Controller",
-    "type": "should_test",
-    "score": 79.5,
-    "price": 359.99,
-    "bsr": 120589,
-    "image_url": "https://m.media-amazon.com/images/I/71QVYiGXDoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC5SLZHZ",
     "walmart_url": null
   },
   {
@@ -3982,6 +3993,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJYWMHSX",
+    "title": "EROMMY 12V DC RV Air Conditioner, 10000 BTU RV AC Unit with LED Light &amp; Auto Swing Airflow, Ultra Quiet, Low Power Consumption, Non-Ducted RV Air Conditioners for RVs, Campers, and Trucks",
+    "type": "should_test",
+    "score": 78.5,
+    "price": 449.99,
+    "bsr": 265949,
+    "image_url": "https://m.media-amazon.com/images/I/716PKInLVIL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJYWMHSX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJT6MYCR",
     "title": "Electric Trailer Dolly, 9000Lbs Max Trailer Weight 1200Lbs Tongue Weight, 48V 800W Motorized Trailers Dolly with 2 &amp; 2-5/16 in Hitch Balls Trailer Dolly for RV Campers, Utility, Cargo, Boat,Car,Blue",
     "type": "should_test",
@@ -3990,6 +4012,17 @@
     "bsr": 64843,
     "image_url": "https://m.media-amazon.com/images/I/71+FKRMqYXL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJT6MYCR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDSKLY74",
+    "title": "LUHLEE Rechargeable Ceiling Light, Motion Sensor Magnetic Interior RV Light",
+    "type": "should_test",
+    "score": 78.4,
+    "price": 39.99,
+    "bsr": 27919,
+    "image_url": "https://m.media-amazon.com/images/I/711WVsGJFlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSKLY74",
     "walmart_url": null
   },
   {
@@ -4367,17 +4400,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSKLY74",
-    "title": "LUHLEE Rechargeable Ceiling Light, Motion Sensor Magnetic Interior RV Light",
-    "type": "should_test",
-    "score": 77.5,
-    "price": 39.99,
-    "bsr": 39853,
-    "image_url": "https://m.media-amazon.com/images/I/711WVsGJFlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSKLY74",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJZ4293P",
     "title": "Daisypower 3 Inch Diesel Heater Car Window Vent Kit,Adjustable Window Vent Seal Panels Fit for 16.5&quot;~31.5&quot; Wide Car Window,Easy Installation for Cars,Vans, RVs &amp; Trucks",
     "type": "should_test",
@@ -4672,17 +4694,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/810kfQ8kkYL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJYWMHSX",
-    "title": "EROMMY 12V DC RV Air Conditioner, 10000 BTU RV AC Unit with LED Light &amp; Auto Swing Airflow, Ultra Quiet, Low Power Consumption, Non-Ducted RV Air Conditioners for RVs, Campers, and Trucks",
-    "type": "should_test",
-    "score": 77.0,
-    "price": 449.99,
-    "bsr": 354921,
-    "image_url": "https://m.media-amazon.com/images/I/716PKInLVIL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJYWMHSX",
     "walmart_url": null
   },
   {
@@ -5995,17 +6006,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HSV468CH",
-    "title": "Kohree 14&quot; RV Vent Fan, Manual Lift",
-    "type": "should_test",
-    "score": 73.85,
-    "price": 110.99,
-    "bsr": 279225,
-    "image_url": "https://m.media-amazon.com/images/I/61GMTbUPcZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HSV468CH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H1PLKC66",
     "title": "RV Magnetic Screen Door with Hook, Screen Door Protector for Camper Door, 31.5 x 78.7 in Total Size; Water-Resistant mesh; pe",
     "type": "should_test",
@@ -6963,6 +6963,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HSV468CH",
+    "title": "Kohree 14&quot; RV Vent Fan, Manual Lift",
+    "type": "should_test",
+    "score": 70.75,
+    "price": 99.89,
+    "bsr": 391895,
+    "image_url": "https://m.media-amazon.com/images/I/61GMTbUPcZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HSV468CH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H6X76JF6",
     "title": "Starlink Wall Pass Through, RJ45 CAT6 Ethernet Socket for Gen3 Gen4/4X | All Aluminum, Waterproof, For RV Camper Boat Trailer",
     "type": "should_test",
@@ -7546,6 +7557,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HN1J9W6J",
+    "title": "Memory Foam Trifold Mattress, Foldable Mattress Twin 4 Inch, Portable Floor Bed with Washable Cover, Handle &amp; Non-Slip Bottom, for RV, Travel, Camping, Yoga, 75&quot;x38&quot;x4&quot;, Grey",
+    "type": "should_test",
+    "score": 69.35,
+    "price": 114.34,
+    "bsr": 60607,
+    "image_url": "https://m.media-amazon.com/images/I/81dk2ls65CL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN1J9W6J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2XHVKWH",
     "title": "ZAPPUP Van Privacy Curtain, 70.8 x78.7in RV Privacy Curtain for Camper | Cab or Rear Light Blocking Cab Divider Curtains, Lar",
     "type": "should_test",
@@ -7898,17 +7920,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HN1J9W6J",
-    "title": "Memory Foam Trifold Mattress, Foldable Mattress Twin 4 Inch, Portable Floor Bed with Washable Cover, Handle &amp; Non-Slip Bottom, for RV, Travel, Camping, Yoga, 75&quot;x38&quot;x4&quot;, Grey",
-    "type": "should_test",
-    "score": 68.55,
-    "price": 127.05,
-    "bsr": 55002,
-    "image_url": "https://m.media-amazon.com/images/I/81dk2ls65CL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN1J9W6J",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HK326Z24",
     "title": "Backup Camera Rain Shield,Rear View Camera Rain Shield-Waterproof PVC | Rear Camera Rain Guard-Curved Black PVC Canopy,Adhesi",
     "type": "should_test",
@@ -7961,17 +7972,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71+T6HixWhL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H45XH1D7",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJT4LR2V",
-    "title": "RV Mattress Underlay Moisture Barrier,Ventilation Pad for RV Boat, 83&quot;x 59&quot;",
-    "type": "should_test",
-    "score": 68.5,
-    "price": 32.99,
-    "bsr": 91781,
-    "image_url": "https://m.media-amazon.com/images/I/91Hc2g5r3nL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJT4LR2V",
     "walmart_url": null
   },
   {
@@ -11693,6 +11693,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK4CGHDK",
+    "title": "12V RV Air Conditioner, Rooftop Parking AC Unit with Remote",
+    "type": "should_test",
+    "score": 63.0,
+    "price": 289.0,
+    "bsr": 361792,
+    "image_url": "https://m.media-amazon.com/images/I/61bmzZjJEnL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK4CGHDK",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF8BZC3J",
     "title": "RUTU RV Water Pressure Regulator Valve with Pressure Gauge | Lead-Free Brass",
     "type": "should_test",
@@ -13164,6 +13175,17 @@
     "bsr": 1013930,
     "image_url": "https://m.media-amazon.com/images/I/61OMIUNCY0L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNMRPLFN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJT4LR2V",
+    "title": "RV Mattress Underlay Moisture Barrier,Ventilation Pad for RV Boat, 83&quot;x 59&quot;",
+    "type": "should_test",
+    "score": 61.7,
+    "price": 32.99,
+    "bsr": 62483,
+    "image_url": "https://m.media-amazon.com/images/I/91Hc2g5r3nL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJT4LR2V",
     "walmart_url": null
   },
   {
@@ -16302,6 +16324,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK4VBV2B",
+    "title": "DFMDH35111 RV Propane Furnace 35000 BTU 12V Camper Trailer Motorhome | Doorless Design, Quiet Operation with Soft Start Techn",
+    "type": "should_test",
+    "score": 56.8,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71KPiWPRSWL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK4VBV2B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HNN3KC7G",
     "title": "RV Skirting for Winter - For insulated RV Skirt Travel Trailers &amp; 5th | Insulated Black Felt with Green Reflective Strip &amp; St",
     "type": "should_test",
@@ -18238,17 +18271,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HG1KLMBW",
-    "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
-    "type": "should_test",
-    "score": 54.35,
-    "price": 139.99,
-    "bsr": 410640,
-    "image_url": "https://m.media-amazon.com/images/I/612wgaBot2L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG1KLMBW",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYS296KK",
     "title": "3316348.900 Upgraded RV Fridge Control Board 3316348.000 For Dometic | Fridge Control Board For Dometic DM2652 DM2852 RM2652,",
     "type": "should_test",
@@ -18568,17 +18590,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMCGXFQB",
-    "title": "Haoguo 900W Boat Engine Compartment Heater with Thermostat, Yellow",
-    "type": "should_test",
-    "score": 53.05,
-    "price": 199.99,
-    "bsr": 338426,
-    "image_url": "https://m.media-amazon.com/images/I/61ccCCbEizL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMCGXFQB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H1HZLGPS",
     "title": "BruyanXuan Upgraded OEM 520820 521099 RV Furnace Control Circuit Module Board 12V DC Compatible with Suburban SF20/25/30/35/4",
     "type": "should_test",
@@ -18606,7 +18617,7 @@
     "type": "should_test",
     "score": 52.95,
     "price": 129.99,
-    "bsr": 365333,
+    "bsr": 519471,
     "image_url": "https://m.media-amazon.com/images/I/710bZ05QtML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRFVP79L",
     "walmart_url": null
@@ -18711,17 +18722,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HK4VBV2B",
-    "title": "DFMDH35111 RV Propane Furnace 35000 BTU 12V Camper Trailer Motorhome",
-    "type": "should_test",
-    "score": 52.75,
-    "price": 729.95,
-    "bsr": 293258,
-    "image_url": "https://m.media-amazon.com/images/I/71KPiWPRSWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK4VBV2B",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDCQFX4D",
     "title": "RV Step Motor Conversion Kit for Kwikee Linkage, Replaces 379160 | Fits Kwikee 22, 23, 28A, 30, 32-40 Series Steps with Curve",
     "type": "should_test",
@@ -18741,6 +18741,17 @@
     "bsr": 153959,
     "image_url": "https://m.media-amazon.com/images/I/71-NW6BD8SL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHHHBYDW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMCGXFQB",
+    "title": "Haoguo 900W Boat Engine Compartment Heater with Thermostat, Yellow",
+    "type": "should_test",
+    "score": 52.6,
+    "price": 199.99,
+    "bsr": 479080,
+    "image_url": "https://m.media-amazon.com/images/I/61ccCCbEizL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCGXFQB",
     "walmart_url": null
   },
   {
@@ -18807,6 +18818,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61otgVq9HsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8BCKSS6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HG1KLMBW",
+    "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
+    "type": "should_test",
+    "score": 52.45,
+    "price": 139.99,
+    "bsr": 260382,
+    "image_url": "https://m.media-amazon.com/images/I/612wgaBot2L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG1KLMBW",
     "walmart_url": null
   },
   {
@@ -21186,17 +21208,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8SLZGNW",
-    "title": "RV Tension Rods, Adjustable Cabinet Rods 16-27.5 in, 6 Pack",
-    "type": "candidate",
-    "score": 57.75,
-    "price": 16.99,
-    "bsr": 46546,
-    "image_url": "https://m.media-amazon.com/images/I/51aXdLYW54L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8SLZGNW",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HM7JSN4H",
     "title": "HVAC YELLOW HAT Magnetic Solar Lights Outdoor RV, Solar Charged RV Accessories with 3 Motion Modes for Outside Camper, Awning",
     "type": "candidate",
@@ -21615,17 +21626,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HP9MK4TR",
-    "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable",
-    "type": "candidate",
-    "score": 57.0,
-    "price": 15.99,
-    "bsr": 75048,
-    "image_url": "https://m.media-amazon.com/images/I/51ZOps8bgcL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP9MK4TR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HQ5SWVBL",
     "title": "4in1 RV Air Quaility Detector,12V DC for RVs with 3 Size Brackets | 2.4&#x27;&#x27; HD Display Screen Audible &amp; Visuable Monitoring CO2",
     "type": "candidate",
@@ -21942,6 +21942,17 @@
     "bsr": 52893,
     "image_url": "https://m.media-amazon.com/images/I/81kWvZZV5EL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ75YZSM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8SLZGNW",
+    "title": "RV Tension Rods, Adjustable Cabinet Rods 16-27.5 in, 6 Pack",
+    "type": "candidate",
+    "score": 56.0,
+    "price": 16.99,
+    "bsr": 52472,
+    "image_url": "https://m.media-amazon.com/images/I/51aXdLYW54L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8SLZGNW",
     "walmart_url": null
   },
   {
@@ -23837,6 +23848,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HP9MK4TR",
+    "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable",
+    "type": "candidate",
+    "score": 53.75,
+    "price": 15.99,
+    "bsr": 52147,
+    "image_url": "https://m.media-amazon.com/images/I/51ZOps8bgcL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP9MK4TR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HNPBVLS2",
     "title": "4 Pack Magnetic Wireless RGB Accent Lights for Vehicles",
     "type": "candidate",
@@ -25583,17 +25605,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/41bWuijmcRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF4F3X5T",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHMXGNW4",
-    "title": "14&quot; x 14&quot; Roof Vent Cover Camper RV Trailer Wedge Style Replacement",
-    "type": "candidate",
-    "score": 52.0,
-    "price": 75.88,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51P6REjhzLL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHMXGNW4",
     "walmart_url": null
   },
   {
@@ -27841,17 +27852,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H5QN71XG",
-    "title": "4 Inch T-Style RV Door Holder, 304 Stainless Steel RV Door Latch",
-    "type": "candidate",
-    "score": 50.25,
-    "price": 6.98,
-    "bsr": 49472,
-    "image_url": "https://m.media-amazon.com/images/I/71eXi1p5cxL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H5QN71XG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH8W4XP9",
     "title": "2Pack RV Fresh Water Fill Adapter Compatible with Travel Trailer and Camper",
     "type": "candidate",
@@ -27882,6 +27882,17 @@
     "bsr": 139053,
     "image_url": "https://m.media-amazon.com/images/I/61BjwkIfAOL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCCQKV1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H5QN71XG",
+    "title": "4 Inch T-Style RV Door Holder, 304 Stainless Steel RV Door Latch",
+    "type": "candidate",
+    "score": 50.0,
+    "price": 6.98,
+    "bsr": 51244,
+    "image_url": "https://m.media-amazon.com/images/I/71eXi1p5cxL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H5QN71XG",
     "walmart_url": null
   },
   {
@@ -29568,6 +29579,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHL82HFW",
+    "title": "VEVOR Boat Engine Compartment Heater 400W Bilge Heater Fit Boats Up to 24FT",
+    "type": "candidate",
+    "score": 48.95,
+    "price": 150.9,
+    "bsr": 463568,
+    "image_url": "https://m.media-amazon.com/images/I/814+IqYMDEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHL82HFW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDNRJWGW",
     "title": "Glooglitter 3 ft RV Heated Sewer Hose Cover, Black | RV Sewer Hose Kit, -20°F RVs Heated Waste Discharge Hosepipe Sleeve, Win",
     "type": "candidate",
@@ -30368,6 +30390,17 @@
     "bsr": 177982,
     "image_url": "https://m.media-amazon.com/images/I/61i5Upo3vPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBR6Z12T",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHMXGNW4",
+    "title": "14&quot; x 14&quot; Roof Vent Cover Camper RV Trailer Wedge Style Replacement",
+    "type": "candidate",
+    "score": 48.25,
+    "price": 75.88,
+    "bsr": 392564,
+    "image_url": "https://m.media-amazon.com/images/I/51P6REjhzLL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHMXGNW4",
     "walmart_url": null
   },
   {
@@ -32428,17 +32461,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H1QS6HN9",
-    "title": "ONETIGRIS CAMPING 4-Season Cot Mattress Pad, Reversible Sleeping Pad",
-    "type": "candidate",
-    "score": 46.9,
-    "price": 59.99,
-    "bsr": 62215,
-    "image_url": "https://m.media-amazon.com/images/I/71uN6fIAOBL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H1QS6HN9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HG4FZ6DN",
     "title": "BBTO RV Water Inlet Funnel 4.72 Inch Wide Mouth Fresh Water Filler, White | Travel Trailer Essentials Accessories, Quick Fill",
     "type": "candidate",
@@ -33129,17 +33151,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KeIVUquoL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HD7K2ZBQ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBN835N5",
-    "title": "Collapsible Wash Basin with Drain Plug, 2.4Gal/9L Foldable Dish Tub",
-    "type": "candidate",
-    "score": 46.5,
-    "price": 12.95,
-    "bsr": 31934,
-    "image_url": "https://m.media-amazon.com/images/I/51gyQi4e37L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBN835N5",
     "walmart_url": null
   },
   {
@@ -34034,6 +34045,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H1QS6HN9",
+    "title": "ONETIGRIS CAMPING 4-Season Cot Mattress Pad, Reversible Sleeping Pad",
+    "type": "candidate",
+    "score": 45.65,
+    "price": 59.99,
+    "bsr": 58843,
+    "image_url": "https://m.media-amazon.com/images/I/71uN6fIAOBL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H1QS6HN9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HG16KDGJ",
     "title": "RUGCEL Electric Winch 12V 3500lb, 12V Electric Winches with Synthetic Winch Rope",
     "type": "candidate",
@@ -34053,6 +34075,17 @@
     "bsr": 376983,
     "image_url": "https://m.media-amazon.com/images/I/71-g7fPLvGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8CY8FVY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBN835N5",
+    "title": "Collapsible Wash Basin with Drain Plug, 2.4Gal/9L Foldable Dish Tub",
+    "type": "candidate",
+    "score": 45.5,
+    "price": 12.95,
+    "bsr": 31196,
+    "image_url": "https://m.media-amazon.com/images/I/51gyQi4e37L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBN835N5",
     "walmart_url": null
   },
   {
@@ -36674,17 +36707,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFVSSF48",
-    "title": "Hot Plate for Cooking,1800W Double Burner Electric, Dual Coil Burners, Electric Stove with Two Burner, Adjustable Temperature Control, Black",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 24.79,
-    "bsr": 14338,
-    "image_url": "https://m.media-amazon.com/images/I/71T7QviLnML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFVSSF48",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJZS6GST",
     "title": "RV Sewer Hose P-Trap Holder for 3-Inch Sewer Hoses, Detachable Drain Hose Support with Storage Bag, Compact RV Sewer Hose Accessory for Gray Water Drainage, Campers and Travel Trailers",
     "type": "candidate",
@@ -37312,6 +37334,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHDX6ZTY",
+    "title": "RV Furnace Burner Head Kit Replacement Fits for 30268 36043",
+    "type": "candidate",
+    "score": 43.0,
+    "price": 17.99,
+    "bsr": 394302,
+    "image_url": "https://m.media-amazon.com/images/I/71Y0OIW-v-L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHDX6ZTY",
+    "walmart_url": null
+  },
+  {
     "asin": "B075XJ11K9",
     "title": "Kohree 320 Lumen LED RV Exterior Porch Light | 12V DC, Clear and Amber Lenses Included, No Switch, Replacement Light for RVs,",
     "type": "candidate",
@@ -37573,17 +37606,6 @@
     "bsr": 155650,
     "image_url": "https://m.media-amazon.com/images/I/61fCMN27KfL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDNC8N41",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHL82HFW",
-    "title": "VEVOR Boat Engine Compartment Heater 400W Bilge Heater Fit Boats Up to 24FT",
-    "type": "candidate",
-    "score": 42.5,
-    "price": 150.9,
-    "bsr": 328569,
-    "image_url": "https://m.media-amazon.com/images/I/814+IqYMDEL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHL82HFW",
     "walmart_url": null
   },
   {
@@ -39099,7 +39121,7 @@
     "type": "candidate",
     "score": 41.25,
     "price": 17.99,
-    "bsr": 345630,
+    "bsr": 507721,
     "image_url": "https://m.media-amazon.com/images/I/61clLwhIhlL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4FJHX34",
     "walmart_url": null
@@ -39820,6 +39842,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H4Q4PFTB",
+    "title": "RV A/C Ducted Air Grille for Dometic 14.1&quot; x 7.7&quot;  with 5Pcs RV AC Filter",
+    "type": "candidate",
+    "score": 40.5,
+    "price": 12.99,
+    "bsr": 490822,
+    "image_url": "https://m.media-amazon.com/images/I/91qWwafxRyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H4Q4PFTB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HR5HMZ6J",
     "title": "Hand Crank Generator Usb Emergency Charger for Mobile Phones，Black",
     "type": "candidate",
@@ -40356,17 +40389,6 @@
     "bsr": 8026,
     "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H4Q4PFTB",
-    "title": "RV A/C Ducted Air Grille for Dometic 14.1&quot; x 7.7&quot;  with 5Pcs RV AC Filter",
-    "type": "candidate",
-    "score": 39.75,
-    "price": 12.99,
-    "bsr": 327667,
-    "image_url": "https://m.media-amazon.com/images/I/91qWwafxRyL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H4Q4PFTB",
     "walmart_url": null
   },
   {
@@ -40953,17 +40975,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGFPYPS2",
-    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Compatible with Ventadome",
-    "type": "candidate",
-    "score": 39.25,
-    "price": 23.98,
-    "bsr": 296036,
-    "image_url": "https://m.media-amazon.com/images/I/61S3NGYfeRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGFPYPS2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCK2GCNM",
     "title": "G372 Universal RV Replacement Key Set Compatible with Global Link Trailer Camper Locks, Include G301-G390 Series G391 CH751 R",
     "type": "candidate",
@@ -40994,6 +41005,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61LrMHf7f2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGF7BQDT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKFY9QRZ",
+    "title": "RV Roof Vent Operator Assembly with Knob &amp; Screws, Gray",
+    "type": "candidate",
+    "score": 39.25,
+    "price": 15.69,
+    "bsr": 510359,
+    "image_url": "https://m.media-amazon.com/images/I/61vxwRtAgqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKFY9QRZ",
     "walmart_url": null
   },
   {
@@ -41184,17 +41206,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H5K5RM8J",
-    "title": "RV Water Heater Door for Suburban 4 &amp; 6 Gallon Flush Mount, 6255AEB",
-    "type": "candidate",
-    "score": 39.0,
-    "price": 56.99,
-    "bsr": 33278,
-    "image_url": "https://m.media-amazon.com/images/I/61jbPLcM3aL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H5K5RM8J",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJD76CDB",
     "title": "RV Awning Idler Head Pin Assembly LC266141 Fits Solera Arm 1 Pc | 304 Stainless Steel Motorized Side Canopy Roller Tube Shear",
     "type": "candidate",
@@ -41316,17 +41327,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHDX6ZTY",
-    "title": "RV Furnace Burner Head Kit Replacement Fits for 30268 36043",
-    "type": "candidate",
-    "score": 38.75,
-    "price": 22.99,
-    "bsr": 369510,
-    "image_url": "https://m.media-amazon.com/images/I/71Y0OIW-v-L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHDX6ZTY",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCJKYQGM",
     "title": "G335 Universal RV Replacement Key Set Compatible with Global Link Trailer Camper Locks, Include G301-G390 Series G391 CH751 R",
     "type": "candidate",
@@ -41412,6 +41412,17 @@
     "bsr": 459947,
     "image_url": "https://m.media-amazon.com/images/I/81GDod7nFxL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNJZ4LNL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGFPYPS2",
+    "title": "BVC0573-31 Roof Vent Frame Screen Replacement Compatible with Ventadome",
+    "type": "candidate",
+    "score": 38.5,
+    "price": 23.98,
+    "bsr": 265164,
+    "image_url": "https://m.media-amazon.com/images/I/61S3NGYfeRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGFPYPS2",
     "walmart_url": null
   },
   {
@@ -41863,17 +41874,6 @@
     "bsr": 64251,
     "image_url": "https://m.media-amazon.com/images/I/617l6RO8YUL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFTPRYST",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKFY9QRZ",
-    "title": "RV Roof Vent Operator Assembly with Knob &amp; Screws, Gray",
-    "type": "candidate",
-    "score": 38.25,
-    "price": 15.69,
-    "bsr": 347906,
-    "image_url": "https://m.media-amazon.com/images/I/61vxwRtAgqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKFY9QRZ",
     "walmart_url": null
   },
   {
@@ -42559,6 +42559,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFVSSF48",
+    "title": "Hot Plate for Cooking,1800W Double Burner Electric, Dual Coil Burners, Electric Stove with Two Burner, Adjustable Temperature Control, Black",
+    "type": "candidate",
+    "score": 37.0,
+    "price": 24.79,
+    "bsr": 13500,
+    "image_url": "https://m.media-amazon.com/images/I/71T7QviLnML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFVSSF48",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HLKGHTWY",
     "title": "Deer Hoist for 2 Inch Truck Pickup Trailer Hitch Receiver Mount",
     "type": "candidate",
@@ -42812,6 +42823,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQ48G3HF",
+    "title": "Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home, 2 Pack",
+    "type": "candidate",
+    "score": 37.0,
+    "price": 31.99,
+    "bsr": 382725,
+    "image_url": "https://m.media-amazon.com/images/I/61nv6krYqYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9NY8237",
     "title": "2&quot; Anti-Rattle Hitch Pin Bolt with Keeper Grip Clip Kit",
     "type": "candidate",
@@ -42908,17 +42930,6 @@
     "bsr": 54753,
     "image_url": "https://m.media-amazon.com/images/I/71oNM5Ze6ML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBXCBBJR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLKF7XJN",
-    "title": "RV Roof Vent Operator Assembly with 1 Knob and 3 Screw, Gray",
-    "type": "candidate",
-    "score": 36.75,
-    "price": 15.99,
-    "bsr": 352694,
-    "image_url": "https://m.media-amazon.com/images/I/6136eIjQ7NL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLKF7XJN",
     "walmart_url": null
   },
   {
@@ -43920,6 +43931,17 @@
     "bsr": 403904,
     "image_url": "https://m.media-amazon.com/images/I/61euzgChUaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HP153311",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLKF7XJN",
+    "title": "RV Roof Vent Operator Assembly w/Black Knob &amp; Screw, Gray",
+    "type": "candidate",
+    "score": 34.75,
+    "price": 15.99,
+    "bsr": 343009,
+    "image_url": "https://m.media-amazon.com/images/I/6136eIjQ7NL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLKF7XJN",
     "walmart_url": null
   },
   {
@@ -44990,6 +45012,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLGFDBWR",
+    "title": "RV Camper Roof Vent Operator Vents Crank Replacement Part  with Knob 1PCS",
+    "type": "candidate",
+    "score": 33.5,
+    "price": 16.98,
+    "bsr": 315818,
+    "image_url": "https://m.media-amazon.com/images/I/518bqUrwPaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLGFDBWR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4QHVDSH",
     "title": "Propane Tank Base Stabilizer Tray 12.6 Inch Gas Cylinder Holder Stand | Black PP Gas Tank Storage Base for Home and RV Use",
     "type": "candidate",
@@ -45815,17 +45848,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLGFDBWR",
-    "title": "RV Camper Roof Vent Operator Vents Crank Replacement Part  with Knob 1PCS",
-    "type": "candidate",
-    "score": 32.25,
-    "price": 16.98,
-    "bsr": 319635,
-    "image_url": "https://m.media-amazon.com/images/I/518bqUrwPaL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLGFDBWR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8NBW4MG",
     "title": "2PCS RV Sewer Valve Handle Replacement, Metal Waste Valve Handle Kit",
     "type": "candidate",
@@ -46362,6 +46384,17 @@
     "bsr": 329160,
     "image_url": "https://m.media-amazon.com/images/I/612Rsqfn6tL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNJCQHM2",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H5K5RM8J",
+    "title": "RV Water Heater Door for Suburban 4 &amp; 6 Gallon Flush Mount, 6255AEB",
+    "type": "candidate",
+    "score": 31.5,
+    "price": 56.99,
+    "bsr": 31556,
+    "image_url": "https://m.media-amazon.com/images/I/61jbPLcM3aL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H5K5RM8J",
     "walmart_url": null
   },
   {
@@ -47000,17 +47033,6 @@
     "bsr": 669465,
     "image_url": "https://m.media-amazon.com/images/I/71VNRndCHSL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8XSY5CN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HQ48G3HF",
-    "title": "RPOMU Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home,",
-    "type": "candidate",
-    "score": 30.7,
-    "price": 48.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61nv6krYqYL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
     "walmart_url": null
   },
   {
@@ -48532,6 +48554,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG24Z6WF",
+    "title": "2-Pack Rear Cab Vent Louvers Compatible with Ram 1500 2500 3500, Replacement for 68323649AB",
+    "type": "candidate",
+    "score": 27.25,
+    "price": 22.99,
+    "bsr": 368556,
+    "image_url": "https://m.media-amazon.com/images/I/61hQ-jhAayL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG24Z6WF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDJ5VBWB",
     "title": "2 PCS Car AC Vent Deflector, ABS Rectangle Car Air Vent Wind Deflector",
     "type": "candidate",
@@ -48881,17 +48914,6 @@
     "bsr": 54907,
     "image_url": "https://m.media-amazon.com/images/I/71xJsbyfcqL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8WRCSNX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG24Z6WF",
-    "title": "2-Pack Rear Cab Vent Louvers Compatible with Ram 1500 2500 3500, Replacement for 68323649AB",
-    "type": "candidate",
-    "score": 26.25,
-    "price": 22.99,
-    "bsr": 312236,
-    "image_url": "https://m.media-amazon.com/images/I/61hQ-jhAayL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG24Z6WF",
     "walmart_url": null
   },
   {
@@ -50193,6 +50215,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCL8QLFR",
+    "title": "2-piece Rear Air Vent Covers for Tesla Model 3 Highland and Model Y Juniper",
+    "type": "candidate",
+    "score": 17.75,
+    "price": 7.99,
+    "bsr": 325220,
+    "image_url": "https://m.media-amazon.com/images/I/91Iy9nkbu7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCL8QLFR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFSKQF5S",
     "title": "2-Inch Fuel Tank Strap Isolator for Most Semi-Trailer Trucks 6 Ft - 2Pack",
     "type": "candidate",
@@ -50410,17 +50443,6 @@
     "bsr": 100832,
     "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCL8QLFR",
-    "title": "2-piece Rear Air Vent Covers for Tesla Model 3 Highland and Model Y Juniper",
-    "type": "candidate",
-    "score": 17.2,
-    "price": 7.99,
-    "bsr": 397919,
-    "image_url": "https://m.media-amazon.com/images/I/91Iy9nkbu7L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCL8QLFR",
     "walmart_url": null
   },
   {
