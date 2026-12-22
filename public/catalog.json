@@ -1320,17 +1320,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFL3Q925",
-    "title": "SmartSense Premium Propane Tank Gas Level Indicator Bluetooth",
-    "type": "winner",
-    "score": 84.75,
-    "price": 113.55,
-    "bsr": 591021,
-    "image_url": "https://m.media-amazon.com/images/I/71nZKarNj5L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFL3Q925",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8RHH69H",
     "title": "14&quot; RV Roof Vent Fan, 12V 24V 48V, Smart Temp Humidity, LED, Voice Control",
     "type": "winner",
@@ -2057,17 +2046,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCYHG4LJ",
-    "title": "Magnetic RV Solar Lights Outdoor with Motion Sensor, IP65 Waterproof , 2PCS",
-    "type": "winner",
-    "score": 82.75,
-    "price": 29.99,
-    "bsr": 58500,
-    "image_url": "https://m.media-amazon.com/images/I/81zCSOjJsML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCYHG4LJ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB4NXXZ3",
     "title": "Treeligo 12V Truck Air Conditioner, Mini Split AC Unit, 8000 BTU Fast Cooling DC Air Conditioner for Semi Truck, Camper, Cons",
     "type": "winner",
@@ -2604,6 +2582,17 @@
     "bsr": 71621,
     "image_url": "https://m.media-amazon.com/images/I/61ynq9BpfLL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCZD134W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFL3Q925",
+    "title": "SmartSense Premium Propane Tank Gas Level Indicator Bluetooth",
+    "type": "winner",
+    "score": 81.65,
+    "price": 113.55,
+    "bsr": 405401,
+    "image_url": "https://m.media-amazon.com/images/I/71nZKarNj5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFL3Q925",
     "walmart_url": null
   },
   {
@@ -3462,6 +3451,17 @@
     "bsr": 444404,
     "image_url": "https://m.media-amazon.com/images/I/61hSXvCt0qL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H73X6X1W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCYHG4LJ",
+    "title": "Magnetic RV Solar Lights Outdoor with Motion Sensor, IP65 Waterproof , 2PCS",
+    "type": "should_test",
+    "score": 79.7,
+    "price": 31.99,
+    "bsr": 72325,
+    "image_url": "https://m.media-amazon.com/images/I/81zCSOjJsML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCYHG4LJ",
     "walmart_url": null
   },
   {
@@ -4565,6 +4565,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ7K2HS7",
+    "title": "Magnetic Solar Lights Outdoor, 470 LED 4000LM Motion Sensor RV Lights",
+    "type": "should_test",
+    "score": 77.25,
+    "price": 41.99,
+    "bsr": 30121,
+    "image_url": "https://m.media-amazon.com/images/I/81lozsfy08L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ7K2HS7",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H88MX35S",
     "title": "MoonMount Oval Heavy Duty Vacuum Anchor for Awnings, Camping Accessories",
     "type": "should_test",
@@ -4661,17 +4672,6 @@
     "bsr": 354921,
     "image_url": "https://m.media-amazon.com/images/I/716PKInLVIL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJYWMHSX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ7K2HS7",
-    "title": "Magnetic Solar Lights Outdoor, 470 LED 4000LM Motion Sensor RV Lights",
-    "type": "should_test",
-    "score": 77.0,
-    "price": 41.99,
-    "bsr": 35484,
-    "image_url": "https://m.media-amazon.com/images/I/81lozsfy08L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ7K2HS7",
     "walmart_url": null
   },
   {
@@ -5423,6 +5423,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG9GGK4B",
+    "title": "RV Insulated Door Cover,33x80&quot; Magnetic Insulated Rv Door Cover for Winter",
+    "type": "should_test",
+    "score": 75.4,
+    "price": 29.98,
+    "bsr": 29635,
+    "image_url": "https://m.media-amazon.com/images/I/81d1TdSGebL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG9GGK4B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7RFYYW7",
     "title": "2‑Inch Hitch Receiver Key Lock Box, 4‑Digit Metal Box with Weather Cover | Secure Car Fob Storage Box for Surfing, Camping, T",
     "type": "should_test",
@@ -6110,7 +6121,7 @@
     "type": "should_test",
     "score": 73.5,
     "price": 29.99,
-    "bsr": 64463,
+    "bsr": 69308,
     "image_url": "https://m.media-amazon.com/images/I/618SAayE52L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKF9GJRY",
     "walmart_url": null
@@ -6201,17 +6212,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Y2CQ61Z-L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8D77TGT",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK7NL6LL",
-    "title": "LUHLEE Clip-On RV Solar Lights – 800LM RV Bumper Cap Light with Digital Display, No-Drill Exterior Lighting for RVs, Campers, Trailers &amp; Awnings (Black，6Pack)",
-    "type": "should_test",
-    "score": 73.25,
-    "price": 46.99,
-    "bsr": 25527,
-    "image_url": "https://m.media-amazon.com/images/I/71VpHWj5NKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK7NL6LL",
     "walmart_url": null
   },
   {
@@ -6476,17 +6476,6 @@
     "bsr": 327449,
     "image_url": "https://m.media-amazon.com/images/I/71WYcSwpVcL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8BX7X5L",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG9GGK4B",
-    "title": "RV Insulated Door Cover,33x80&quot; Magnetic Insulated Rv Door Cover for Winter",
-    "type": "should_test",
-    "score": 72.25,
-    "price": 29.98,
-    "bsr": 30156,
-    "image_url": "https://m.media-amazon.com/images/I/81d1TdSGebL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG9GGK4B",
     "walmart_url": null
   },
   {
@@ -6798,6 +6787,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK7NL6LL",
+    "title": "LUHLEE Clip-On RV Solar Lights – 800LM RV Bumper Cap Light with Digital Display, No-Drill Exterior Lighting for RVs, Campers, Trailers &amp; Awnings (Black，6Pack)",
+    "type": "should_test",
+    "score": 71.1,
+    "price": 46.99,
+    "bsr": 30396,
+    "image_url": "https://m.media-amazon.com/images/I/71VpHWj5NKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK7NL6LL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0F4K8FVD4",
     "title": "DARAN Portable Power Station 300W, 192Wh LiFePO4 Battery, Solar Generator with 110V AC Outlet &amp; 8 Ports,Battery Backup for Ca",
     "type": "should_test",
@@ -7048,6 +7048,17 @@
     "bsr": 575932,
     "image_url": "https://m.media-amazon.com/images/I/514edXDhnML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJV7FT65",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HL5QDG35",
+    "title": "Propane Refill Adapter with Gauge for 1 lb. Tanks, 3FT Hose &amp; Valve",
+    "type": "should_test",
+    "score": 70.7,
+    "price": 24.99,
+    "bsr": 341859,
+    "image_url": "https://m.media-amazon.com/images/I/51QwsiC7NHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL5QDG35",
     "walmart_url": null
   },
   {
@@ -8558,17 +8569,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HD1BFHBN",
-    "title": "1/4 Inch RV Propane Quick Connect Y Splitter Solid Brass",
-    "type": "should_test",
-    "score": 67.45,
-    "price": 17.99,
-    "bsr": 554050,
-    "image_url": "https://m.media-amazon.com/images/I/613IQzJC28L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD1BFHBN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDP83874",
     "title": "2‑in‑1 RV Gravity Fresh Water Fill Funnel, Bayonet Lock Inlet, Blue | Hands‑Free 4 Inch Wide Mouth Funnel with Replaceable Ad",
     "type": "should_test",
@@ -9163,17 +9163,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HTSZ9QL4",
-    "title": "4 in 1 RV CO &amp; Propane Gas Detector, CO/LPG Gas Leak Alarm for RV",
-    "type": "should_test",
-    "score": 66.5,
-    "price": 9.99,
-    "bsr": 53464,
-    "image_url": "https://m.media-amazon.com/images/I/61aNwxd+iFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HTSZ9QL4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFN1KW91",
     "title": "VTOMAN Jump 300 Portable Power Station, 230Wh Solar Generator for Camping",
     "type": "should_test",
@@ -9336,6 +9325,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61HbjIIqqRL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ2D5GBP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HTSZ9QL4",
+    "title": "4 in 1 RV CO &amp; Propane Gas Detector, CO/LPG Gas Leak Alarm for RV",
+    "type": "should_test",
+    "score": 66.0,
+    "price": 9.99,
+    "bsr": 56553,
+    "image_url": "https://m.media-amazon.com/images/I/61aNwxd+iFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HTSZ9QL4",
     "walmart_url": null
   },
   {
@@ -9776,17 +9776,6 @@
     "bsr": 556937,
     "image_url": "https://m.media-amazon.com/images/I/51Syg3gLEoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCLLN2LL",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HQ5SWVBL",
-    "title": "4in1 RV Air Quaility Detector,12V DC for RVs with 3 Size Brackets",
-    "type": "should_test",
-    "score": 65.25,
-    "price": 49.99,
-    "bsr": 65171,
-    "image_url": "https://m.media-amazon.com/images/I/617kCeZC+uL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ5SWVBL",
     "walmart_url": null
   },
   {
@@ -10659,6 +10648,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJV9PKJP",
+    "title": "RV Dual C-O and L-P G-as Sensor, 12V DC for RVs, Hardwired, White | LED Indicator, Audible Siren, Digital Display, Travel Tra",
+    "type": "should_test",
+    "score": 64.15,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kv5Ys3TZL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJV9PKJP",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHCN6HMY",
     "title": "Heated Backup Camera, AHD 1080P 170° Wide Angle, Anti-Fog &amp; Anti-Frost, IP69 Streamlined Waterproof Design, 1/3&quot; Sensor, 6-Glass Lens &amp; Hydrophobic Lens Coating, 2 Power Options",
     "type": "should_test",
@@ -11011,14 +11011,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HT9HRXMW",
-    "title": "Heavy Duty RV Roof Cover - Waterproof Top Only Tarp for Travel Trailer",
+    "asin": "B0HFHQFRGJ",
+    "title": "2-Pack Magnetic Solar Light Outdoor, 176LED Motion Sensor RV Light Exterior",
     "type": "should_test",
-    "score": 63.7,
-    "price": 178.99,
-    "bsr": 21135,
-    "image_url": "https://m.media-amazon.com/images/I/71tO5VgRbOL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HT9HRXMW",
+    "score": 63.75,
+    "price": 28.17,
+    "bsr": 71074,
+    "image_url": "https://m.media-amazon.com/images/I/71O882XECOL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFHQFRGJ",
     "walmart_url": null
   },
   {
@@ -11484,6 +11484,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLDXMT7B",
+    "title": "RV 2-Stage Automatic Changeover LP Propane Gas Regulator with Gauge",
+    "type": "should_test",
+    "score": 63.1,
+    "price": 53.99,
+    "bsr": 292876,
+    "image_url": "https://m.media-amazon.com/images/I/81s6vUBd8JL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLDXMT7B",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFJ6RTQL",
     "title": "RV Refrigerator Door Opener, Keep Fridge Door Open for Caravan Motorhome",
     "type": "should_test",
@@ -11679,17 +11690,6 @@
     "bsr": 127184,
     "image_url": "https://m.media-amazon.com/images/I/81Je7jEIZ0L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRWXRL6",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK7PJZRQ",
-    "title": "DEPSUNNY RV Step Stool with Handle for Elderly, 2 Step Stool with Handrail | Adjustable Height, Wide Non-Slip PP Platform, 66",
-    "type": "should_test",
-    "score": 63.0,
-    "price": 84.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hCkI01YaL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK7PJZRQ",
     "walmart_url": null
   },
   {
@@ -11998,6 +11998,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71WTfAbZXzL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJPFJLJY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HT9HRXMW",
+    "title": "Heavy Duty RV Roof Cover - Waterproof Top Only Tarp for Travel Trailer",
+    "type": "should_test",
+    "score": 62.5,
+    "price": 178.99,
+    "bsr": 16997,
+    "image_url": "https://m.media-amazon.com/images/I/71tO5VgRbOL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HT9HRXMW",
     "walmart_url": null
   },
   {
@@ -12936,14 +12947,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRJRTDYZ",
-    "title": "briidea 2-in-1 RV Accessory, Gas Detector,12V DC for RVs",
+    "asin": "B0HKNYHT7L",
+    "title": "Stainless Braided Y Splitter Dual Propane Tank Converter Hose with Gauge",
     "type": "should_test",
     "score": 62.0,
-    "price": 52.99,
-    "bsr": 29909,
-    "image_url": "https://m.media-amazon.com/images/I/61MDFhUFetL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRJRTDYZ",
+    "price": 31.99,
+    "bsr": 296077,
+    "image_url": "https://m.media-amazon.com/images/I/71zfmaZkYFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKNYHT7L",
     "walmart_url": null
   },
   {
@@ -13167,6 +13178,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRJRTDYZ",
+    "title": "briidea 2-in-1 RV Accessory, Gas Detector,12V DC for RVs",
+    "type": "should_test",
+    "score": 61.65,
+    "price": 52.99,
+    "bsr": 40069,
+    "image_url": "https://m.media-amazon.com/images/I/61MDFhUFetL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRJRTDYZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H3ZVG35V",
     "title": "ARKOVEX RV Side Vent Fan, 12V 2.4W Silent Wind Ventilation Wall Exhaust Fan for Camper, Caravan, Motorhome, Trailer, Black",
     "type": "should_test",
@@ -13263,17 +13285,6 @@
     "bsr": 175500,
     "image_url": "https://m.media-amazon.com/images/I/51-QpFshgrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H96KT78K",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJV9PKJP",
-    "title": "RV Dual C-O and L-P G-as Sensor, 12V DC for RVs, Hardwired, White | LED Indicator, Audible Siren, Digital Display, Travel Tra",
-    "type": "should_test",
-    "score": 61.5,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kv5Ys3TZL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJV9PKJP",
     "walmart_url": null
   },
   {
@@ -13461,17 +13472,6 @@
     "bsr": 139664,
     "image_url": "https://m.media-amazon.com/images/I/71ZvXNHWBPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ6Y9JQJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKNYHT7L",
-    "title": "Stainless Braided Y Splitter Dual Propane Tank Converter Hose with Gauge",
-    "type": "should_test",
-    "score": 61.25,
-    "price": 31.99,
-    "bsr": 187837,
-    "image_url": "https://m.media-amazon.com/images/I/71zfmaZkYFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKNYHT7L",
     "walmart_url": null
   },
   {
@@ -14110,17 +14110,6 @@
     "bsr": 4624611,
     "image_url": "https://m.media-amazon.com/images/I/710gGcKP6eL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0D384SKVG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLDXMT7B",
-    "title": "RV 2-Stage Automatic Switching LP Propane Gas Regulator, 4FT Propane Hose",
-    "type": "should_test",
-    "score": 60.5,
-    "price": 53.99,
-    "bsr": 155010,
-    "image_url": "https://m.media-amazon.com/images/I/81s6vUBd8JL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLDXMT7B",
     "walmart_url": null
   },
   {
@@ -15059,17 +15048,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HL5QDG35",
-    "title": "Propane Refill Adapter with Gauge for 1 lb. Tanks, 3FT Hose &amp; Valve",
-    "type": "should_test",
-    "score": 59.0,
-    "price": 24.99,
-    "bsr": 297789,
-    "image_url": "https://m.media-amazon.com/images/I/51QwsiC7NHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL5QDG35",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H21V8JLL",
     "title": "1&quot; RV Trim Molding Insert, 25 FT Heavy Duty RV TPE Trim Molding Weather Stripping Exterior Replacement, Waterproof Screw Cover Corner for Camper Travel Trailer Boat Channel, White",
     "type": "should_test",
@@ -15378,12 +15356,23 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK7PJZRQ",
+    "title": "RV Step Stool with Handle for Elderly, 2 Step Stool with Handrail",
+    "type": "should_test",
+    "score": 58.6,
+    "price": 84.99,
+    "bsr": 59675,
+    "image_url": "https://m.media-amazon.com/images/I/71hCkI01YaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK7PJZRQ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HT49F7CT",
     "title": "VEVOR Trailer Dolly, 3500 lbs Tongue Weight, Carbon Steel Trailer Mover",
     "type": "should_test",
     "score": 58.5,
     "price": 153.9,
-    "bsr": 36710,
+    "bsr": 29470,
     "image_url": "https://m.media-amazon.com/images/I/61HbSYWAbQL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HT49F7CT",
     "walmart_url": null
@@ -15796,6 +15785,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HH8CNS1F",
+    "title": "2-Stage Automatic Changeover LP Propane RV Gas Regulator 2 tank camper kit",
+    "type": "should_test",
+    "score": 58.0,
+    "price": 29.3,
+    "bsr": 38331,
+    "image_url": "https://m.media-amazon.com/images/I/51QXGOSNJKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH8CNS1F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H418JLC8",
     "title": "Hon&amp;Guan Metal RV Exhaust Vent Cover with Mesh and Noise Reduction Pad",
     "type": "should_test",
@@ -15936,17 +15936,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71jEHB3pf-L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5PR3HWX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMY3HBG9",
-    "title": "Flame King KT12ACR-2POL 2-Stage Auto Changeover LP Regulator Kit with POL",
-    "type": "should_test",
-    "score": 57.5,
-    "price": 49.95,
-    "bsr": 934,
-    "image_url": "https://m.media-amazon.com/images/I/61W9xAd1KQL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMY3HBG9",
     "walmart_url": null
   },
   {
@@ -17963,6 +17952,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ5Q2R79",
+    "title": "600D Heavy-Duty RV Roof Cover for 37-40ft Travel Trailer Motorhome Camper",
+    "type": "should_test",
+    "score": 55.0,
+    "price": 119.55,
+    "bsr": 17574,
+    "image_url": "https://m.media-amazon.com/images/I/71GHcvZbAML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ5Q2R79",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HPTCVMR9",
     "title": "400W Bilge Heater for Boats, RVs &amp; Campers, Automatic Freeze Protection",
     "type": "should_test",
@@ -17993,6 +17993,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/61iYHylYOWL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7R169T6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0FS6Q91HM",
+    "title": "RENO Trailer Hitch, Only Fits 3&quot; Receiver Hitch Shank - 21,000lbs GTW",
+    "type": "should_test",
+    "score": 54.9,
+    "price": 161.99,
+    "bsr": 62959,
+    "image_url": "https://m.media-amazon.com/images/I/71WuAaJ9tJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0FS6Q91HM",
     "walmart_url": null
   },
   {
@@ -18260,17 +18271,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRK2YWPQ",
-    "title": "briidea RV Accessories 12V DC Replacement kit, Black",
-    "type": "should_test",
-    "score": 54.25,
-    "price": 39.99,
-    "bsr": 108516,
-    "image_url": "https://m.media-amazon.com/images/I/617XC060vtL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRK2YWPQ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYS296KK",
     "title": "3316348.900 Upgraded RV Fridge Control Board 3316348.000 For Dometic | Fridge Control Board For Dometic DM2652 DM2852 RM2652,",
     "type": "should_test",
@@ -18433,6 +18433,17 @@
     "bsr": 1011559,
     "image_url": "https://m.media-amazon.com/images/I/814XK55jz7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPBHQN1R",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRK2YWPQ",
+    "title": "briidea RV Accessories 12V DC Replacement kit, Black",
+    "type": "should_test",
+    "score": 53.5,
+    "price": 39.99,
+    "bsr": 105942,
+    "image_url": "https://m.media-amazon.com/images/I/617XC060vtL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRK2YWPQ",
     "walmart_url": null
   },
   {
@@ -18653,6 +18664,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51O9+m0nePL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H82SH4LP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMY3HBG9",
+    "title": "Flame King KT12ACR-2POL 2-Stage Auto Changeover LP Regulator Kit with POL",
+    "type": "should_test",
+    "score": 52.75,
+    "price": 49.95,
+    "bsr": 1024,
+    "image_url": "https://m.media-amazon.com/images/I/61W9xAd1KQL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMY3HBG9",
     "walmart_url": null
   },
   {
@@ -18903,7 +18925,7 @@
     "type": "should_test",
     "score": 52.15,
     "price": 52.99,
-    "bsr": 37655,
+    "bsr": 32007,
     "image_url": "https://m.media-amazon.com/images/I/712q4o15AsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HTHGSYNK",
     "walmart_url": null
@@ -19613,6 +19635,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HD1BFHBN",
+    "title": "1/4 Inch RV Propane Quick Connect Y Splitter Solid Brass",
+    "type": "candidate",
+    "score": 63.9,
+    "price": 17.99,
+    "bsr": 398594,
+    "image_url": "https://m.media-amazon.com/images/I/613IQzJC28L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD1BFHBN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKR91MZQ",
     "title": "6PCS Car Backup Camera Rain Shield &amp; Cover,6 Lens Protectors,Waterproof",
     "type": "candidate",
@@ -19797,17 +19830,6 @@
     "bsr": 6503,
     "image_url": "https://m.media-amazon.com/images/I/61xcIUtw5CL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ2F8TC1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFHQFRGJ",
-    "title": "2-Pack Magnetic Solar Light Outdoor, 176LED Motion Sensor RV Light Exterior",
-    "type": "candidate",
-    "score": 62.7,
-    "price": 28.17,
-    "bsr": 67548,
-    "image_url": "https://m.media-amazon.com/images/I/71O882XECOL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFHQFRGJ",
     "walmart_url": null
   },
   {
@@ -20446,6 +20468,17 @@
     "bsr": 196010,
     "image_url": "https://m.media-amazon.com/images/I/61RgqnpPAIL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDBVH2GR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCNH5ZFZ",
+    "title": "RV Outdoor Mat Set 10x20FT &amp; 5x8FT Lightweight RV Patio Rug",
+    "type": "candidate",
+    "score": 59.9,
+    "price": 109.99,
+    "bsr": 35419,
+    "image_url": "https://m.media-amazon.com/images/I/71MVBF+KHkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCNH5ZFZ",
     "walmart_url": null
   },
   {
@@ -21604,6 +21637,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQ5SWVBL",
+    "title": "4in1 RV Air Quaility Detector,12V DC for RVs with 3 Size Brackets | 2.4&#x27;&#x27; HD Display Screen Audible &amp; Visuable Monitoring CO2",
+    "type": "candidate",
+    "score": 56.95,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/617kCeZC+uL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ5SWVBL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HLG2SSXN",
     "title": "2 Pcs USB Manual Hand Crank Generator Dynamo Bank for Mobile Phone",
     "type": "candidate",
@@ -21681,6 +21725,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFN7MGVB",
+    "title": "2 PCS Tow Mirrors, Clamp-On Car Side Mirror Extenders for Towing",
+    "type": "candidate",
+    "score": 56.75,
+    "price": 17.99,
+    "bsr": 72953,
+    "image_url": "https://m.media-amazon.com/images/I/717vdJe02xL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFN7MGVB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2VFCC3B",
     "title": "AC Duct and Sound Suppressor Compatible with Dometic Duo",
     "type": "candidate",
@@ -21689,17 +21744,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/515yjBkOqhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2VFCC3B",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPD6PLL7",
-    "title": "Mockins Steel Anti Rattle Hitch Tightener w/ Dual U-Bolts &amp; L-Shaped Plate",
-    "type": "candidate",
-    "score": 56.7,
-    "price": 29.99,
-    "bsr": 34204,
-    "image_url": "https://m.media-amazon.com/images/I/71oCba2RZdL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPD6PLL7",
     "walmart_url": null
   },
   {
@@ -23122,17 +23166,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ5Q2R79",
-    "title": "600D Heavy-Duty RV Roof Cover for 37-40ft Travel Trailer Motorhome Camper",
-    "type": "candidate",
-    "score": 54.5,
-    "price": 119.55,
-    "bsr": 19848,
-    "image_url": "https://m.media-amazon.com/images/I/71GHcvZbAML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ5Q2R79",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC5WYJY9",
     "title": "OUTPRIZE 21“ Aluminum Manual RV Step, Folding Trailer Step, 400LBS Capacity | 1-Step, Heavy Duty, Steel Support Plate, Alumin",
     "type": "candidate",
@@ -23364,17 +23397,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGKP721G",
-    "title": "Adjustable Trailer Hitch for 2.5&quot; Receiver,Heavy Duty 6&quot; Drop Tow Hitch",
-    "type": "candidate",
-    "score": 54.5,
-    "price": 109.99,
-    "bsr": 19144,
-    "image_url": "https://m.media-amazon.com/images/I/71HXzRRdHbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKP721G",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HQ32Q8DP",
     "title": "2026 Upgraded Heavy Duty RV Roof Cover,3000PA Waterproof Camper Top Cover with 16 Adjustable Buckles &amp; 16 Reflective Reinforc",
     "type": "candidate",
@@ -23449,17 +23471,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81UiUP3c-tL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKMY6XDX",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGF9NF61",
-    "title": "Propane Tank Storage Bag with Rigid Panel, Holds 6 Pack 1LB Propane Tanks",
-    "type": "candidate",
-    "score": 54.3,
-    "price": 39.99,
-    "bsr": 29430,
-    "image_url": "https://m.media-amazon.com/images/I/81bcF+nKbTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF9NF61",
     "walmart_url": null
   },
   {
@@ -24299,6 +24310,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPD6PLL7",
+    "title": "Mockins Steel Anti Rattle Hitch Tightener w/ Dual U-Bolts &amp; L-Shaped Plate",
+    "type": "candidate",
+    "score": 53.25,
+    "price": 29.99,
+    "bsr": 31374,
+    "image_url": "https://m.media-amazon.com/images/I/71oCba2RZdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPD6PLL7",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFMZPZMS",
     "title": "RV 90 Degree Elbow Water Hose Pressure Regulator, Lead-Free Brass Valve",
     "type": "candidate",
@@ -25047,25 +25069,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HL6D5D33",
-    "title": "12 Inch RV Propane Hose with 1/4&quot; Male NPT &amp; QCC1/Typel, 2-Pack",
-    "type": "candidate",
-    "score": 52.4,
-    "price": 16.99,
-    "bsr": 72740,
-    "image_url": "https://m.media-amazon.com/images/I/71ZnXVJKaUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL6D5D33",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH8CNS1F",
-    "title": "2-Stage Automatic Changeover LP Propane RV Gas Regulator 2 tank camper kit",
+    "asin": "B0HGF9NF61",
+    "title": "Propane Tank Storage Bag with Rigid Panel, Holds 6 Pack 1LB Propane Tanks",
     "type": "candidate",
     "score": 52.25,
-    "price": 29.3,
-    "bsr": 31761,
-    "image_url": "https://m.media-amazon.com/images/I/51QXGOSNJKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH8CNS1F",
+    "price": 36.99,
+    "bsr": 36147,
+    "image_url": "https://m.media-amazon.com/images/I/81bcF+nKbTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF9NF61",
     "walmart_url": null
   },
   {
@@ -25861,6 +25872,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKP721G",
+    "title": "Adjustable Trailer Hitch for 2.5&quot; Receiver,Heavy Duty 6&quot; Drop Tow Hitch",
+    "type": "candidate",
+    "score": 51.5,
+    "price": 109.99,
+    "bsr": 14407,
+    "image_url": "https://m.media-amazon.com/images/I/71HXzRRdHbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKP721G",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFZWDDTH",
     "title": "Valeo Safety RV Steps, Non-Slip Folding Adjustable Step Stool,Black | 1000-lb Capacity,3 Height Settings, Non-Slip Rubber Fee",
     "type": "candidate",
@@ -26477,6 +26499,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCP6QXZL",
+    "title": "BlueStars Two Stage Propane Regulator with 10FT Hose and Gauge",
+    "type": "candidate",
+    "score": 51.15,
+    "price": 32.99,
+    "bsr": 56367,
+    "image_url": "https://m.media-amazon.com/images/I/81Du7LeA1zL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCP6QXZL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7HMMM91",
     "title": "Boat Engine Compartment Heater 700W，Boat Engine Compartment Heater with Dual Components，Multi-Use Bilge Heater Provide Freeze Protection in Harsh Winter Conditions",
     "type": "candidate",
@@ -26774,6 +26807,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDHZ9M56",
+    "title": "5FT 2 Stage Propane Regulator with Stainless Steel Hose &amp; Gauge, QCC1/Type1",
+    "type": "candidate",
+    "score": 51.0,
+    "price": 39.99,
+    "bsr": 100444,
+    "image_url": "https://m.media-amazon.com/images/I/71GK9D9NKkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDHZ9M56",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDSRCFMX",
     "title": "Furnimart Power Recliner Chair for Adults with 360°Swivel Casters, Small Electric Recliners for Small Spaces, Nursery Glider with Padded Armrest, Side Pocket, Faux Fur Brown",
     "type": "candidate",
@@ -26804,6 +26848,17 @@
     "bsr": 161059,
     "image_url": "https://m.media-amazon.com/images/I/71Eof7DJaUL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H941GS9J",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HL6D5D33",
+    "title": "12 Inch RV Propane Hose with 1/4&quot; Male NPT &amp; QCC1/Typel, 2-Pack",
+    "type": "candidate",
+    "score": 50.75,
+    "price": 16.99,
+    "bsr": 84928,
+    "image_url": "https://m.media-amazon.com/images/I/71ZnXVJKaUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL6D5D33",
     "walmart_url": null
   },
   {
@@ -27068,17 +27123,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/913St1pSDAL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMVZWFZJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ7H8PTR",
-    "title": "METOWARE Trailer Hitch Extender for 2&quot; Receiver, 2&quot; Drop/Rise, Solid Shank | Available 5&quot;/7&quot;/9&quot; Length, 10,000 lbs Towing Cap",
-    "type": "candidate",
-    "score": 50.75,
-    "price": 46.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/517ferug4LL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ7H8PTR",
     "walmart_url": null
   },
   {
@@ -29868,9 +29912,9 @@
     "asin": "B0HNZCMVFD",
     "title": "Propane Tank Storage Bag Holds 6 x 1lb Propane Cylinder(Army Green, 6-Grid)",
     "type": "candidate",
-    "score": 48.6,
+    "score": 48.75,
     "price": 35.99,
-    "bsr": 81569,
+    "bsr": 56363,
     "image_url": "https://m.media-amazon.com/images/I/81HuDQy2p8L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNZCMVFD",
     "walmart_url": null
@@ -30261,6 +30305,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMK22KPB",
+    "title": "5Pcs Magnetic T Type RV Levelers Combination Set, Magnetism and Screws Mounted, RV Parts Accessories Exterior Leveling Stablilization Levelers",
+    "type": "candidate",
+    "score": 48.5,
+    "price": 3.99,
+    "bsr": 36461,
+    "image_url": "https://m.media-amazon.com/images/I/61cBVoLI7wL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMK22KPB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDPB9LH3",
     "title": "Foldable Semi Truck Sleeper Mattress",
     "type": "candidate",
@@ -30280,17 +30335,6 @@
     "bsr": 177982,
     "image_url": "https://m.media-amazon.com/images/I/61i5Upo3vPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBR6Z12T",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMC1T8BY",
-    "title": "Anti Rattle Trailer Hitch Shims for 2-Inch and 2.5-inch Receivers, 6-Pack",
-    "type": "candidate",
-    "score": 48.25,
-    "price": 23.99,
-    "bsr": 58316,
-    "image_url": "https://m.media-amazon.com/images/I/61FWVlzPRdL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMC1T8BY",
     "walmart_url": null
   },
   {
@@ -30943,6 +30987,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJWDNDG6",
+    "title": "2 Pack Dual 20 lb Propane Tank Cover Rv Trailer, Black, Oxford",
+    "type": "candidate",
+    "score": 48.0,
+    "price": 27.99,
+    "bsr": 102839,
+    "image_url": "https://m.media-amazon.com/images/I/61qFQP-kF9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJWDNDG6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HH4429KV",
     "title": "Propane Tank Sensor Cover Compatible with Mopeka Pro",
     "type": "candidate",
@@ -31545,17 +31600,6 @@
     "bsr": 129815,
     "image_url": "https://m.media-amazon.com/images/I/713BRSdSkyL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJZ6G33H",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJWDNDG6",
-    "title": "2 Pack Dual 20 lb Propane Tank Cover Rv Trailer, Black, Oxford",
-    "type": "candidate",
-    "score": 47.25,
-    "price": 27.99,
-    "bsr": 102715,
-    "image_url": "https://m.media-amazon.com/images/I/61qFQP-kF9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJWDNDG6",
     "walmart_url": null
   },
   {
@@ -32384,6 +32428,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFMCRP16",
+    "title": "Fuel Jug Holder Rack for Trailer, 2 x 5 Gallon Fuel Can Holder, Three-Sided",
+    "type": "candidate",
+    "score": 46.9,
+    "price": 45.99,
+    "bsr": 397872,
+    "image_url": "https://m.media-amazon.com/images/I/51Qxgey8FlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFMCRP16",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGFNKG8Z",
     "title": "Carry Bag for Royal-Gourme-t PD1502H Portable 2Burner Gas Griddle w/Hood",
     "type": "candidate",
@@ -32766,6 +32821,17 @@
     "bsr": 284469,
     "image_url": "https://m.media-amazon.com/images/I/710CE0T5KTL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8F5ZV3Y",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMC1T8BY",
+    "title": "Anti Rattle Trailer Hitch Shims for 2-Inch and 2.5-inch Receivers, 6-Pack",
+    "type": "candidate",
+    "score": 46.5,
+    "price": 23.99,
+    "bsr": 72435,
+    "image_url": "https://m.media-amazon.com/images/I/61FWVlzPRdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMC1T8BY",
     "walmart_url": null
   },
   {
@@ -33756,17 +33822,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61sDhWgBpsL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDRRT8CN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDZB64ZX",
-    "title": "POL to QCC1 Propane Tank Adapter Heavy Duty Solid Brass Converter",
-    "type": "candidate",
-    "score": 46.0,
-    "price": 8.97,
-    "bsr": 18113,
-    "image_url": "https://m.media-amazon.com/images/I/71OB-RGky2L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDZB64ZX",
     "walmart_url": null
   },
   {
@@ -34793,17 +34848,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HD787WJG",
-    "title": "20 lb Propane Tank Cover, 600d Gas Cylinder Cover, Small",
-    "type": "candidate",
-    "score": 44.9,
-    "price": 29.99,
-    "bsr": 44723,
-    "image_url": "https://m.media-amazon.com/images/I/81HW6otp5NL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD787WJG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H85HDGKX",
     "title": "Fuel Jug Holder: Mineye Gas Can Holder for Trailer- Fits 5 Gallon Fuel Containers- Storage Organizer Enclosed Race Trailer Garage Shop",
     "type": "candidate",
@@ -34845,17 +34889,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71v3uaZQQ0L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HH971XGF",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFMCRP16",
-    "title": "Fuel Jug Holder Rack for Trailer, 2 x 5 Gallon Fuel Can Holder, Three-Sided",
-    "type": "candidate",
-    "score": 44.75,
-    "price": 45.99,
-    "bsr": 605677,
-    "image_url": "https://m.media-amazon.com/images/I/51Qxgey8FlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFMCRP16",
     "walmart_url": null
   },
   {
@@ -36025,14 +36058,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSNXCBT",
-    "title": "2 Pcs Trailer Coupler Pins, 1/4&quot; x 4&quot; Square Towing Hitch Pins | Heavy-Duty Trailer Safety Coupler Pins, Wire Lock Pin, Trail",
+    "asin": "B0H1L4PBKS",
+    "title": "Amazon Basics Shackle Hitch Receiver, Steel, 3/4&quot; D-Ring, 12,408 lbs Working Load, 62,040 lbs Break Strength, Fits 2&quot; Receivers, for Trail Towing and Recovery, 1-Pack",
     "type": "candidate",
-    "score": 43.95,
-    "price": 4.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/610O6KRCv-L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSNXCBT",
+    "score": 44.0,
+    "price": 26.75,
+    "bsr": 57937,
+    "image_url": "https://m.media-amazon.com/images/I/61FaoNgdjML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H1L4PBKS",
     "walmart_url": null
   },
   {
@@ -36099,17 +36132,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/616hveAS3ZL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4QPHMYR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCP6QXZL",
-    "title": "BlueStars Two Stage Propane Regulator with 10FT Hose and Gauge",
-    "type": "candidate",
-    "score": 43.75,
-    "price": 32.99,
-    "bsr": 68604,
-    "image_url": "https://m.media-amazon.com/images/I/81Du7LeA1zL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCP6QXZL",
     "walmart_url": null
   },
   {
@@ -36726,17 +36748,6 @@
     "bsr": 42060,
     "image_url": "https://m.media-amazon.com/images/I/61S0jwjcagL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBRD1RKG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDHZ9M56",
-    "title": "5FT 2 Stage Propane Regulator with Stainless Steel Hose &amp; Gauge, QCC1/Type1",
-    "type": "candidate",
-    "score": 43.25,
-    "price": 39.99,
-    "bsr": 99356,
-    "image_url": "https://m.media-amazon.com/images/I/71GK9D9NKkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDHZ9M56",
     "walmart_url": null
   },
   {
@@ -37507,17 +37518,6 @@
     "bsr": 381317,
     "image_url": "https://m.media-amazon.com/images/I/61befVlXCzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ7P8CXP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKNZLZ9S",
-    "title": "15&quot; Propane Regulator Copper Pigtail Tubing Hose POL x POL 7/8&quot; HEX",
-    "type": "candidate",
-    "score": 42.7,
-    "price": 17.99,
-    "bsr": 587381,
-    "image_url": "https://m.media-amazon.com/images/I/61ZWicFiqDL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKNZLZ9S",
     "walmart_url": null
   },
   {
@@ -38626,7 +38626,7 @@
     "type": "candidate",
     "score": 41.75,
     "price": 34.19,
-    "bsr": 483156,
+    "bsr": 148869,
     "image_url": "https://m.media-amazon.com/images/I/61dMyfdXMaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6WR2ZJQ",
     "walmart_url": null
@@ -38728,17 +38728,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81q1MVFurQL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC9RBQKP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFJMFC3N",
-    "title": "3 Pack Gas Can Spout Replacement, 8.1 Inch Flexible Fuel Spout Nozzle",
-    "type": "candidate",
-    "score": 41.5,
-    "price": 9.99,
-    "bsr": 29522,
-    "image_url": "https://m.media-amazon.com/images/I/71PMJJU2LRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFJMFC3N",
     "walmart_url": null
   },
   {
@@ -39369,6 +39358,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ7H8PTR",
+    "title": "Trailer Hitch Extender for 2&quot; Receiver, 2&quot; Drop/Rise, Solid Shank",
+    "type": "candidate",
+    "score": 40.75,
+    "price": 46.99,
+    "bsr": 69091,
+    "image_url": "https://m.media-amazon.com/images/I/517ferug4LL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ7H8PTR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJQ38LJ9",
     "title": "2 PCS RV Sewer Hose Wrench, 11&quot; ABS Multifunctional Wrench, Effort-saving Non-slip Tools for Connecting Disconnecting Hoses Fittings, for 3&quot; 4&quot; Male/Female Camper Sewer Caps (Orange)",
     "type": "candidate",
@@ -39641,17 +39641,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jQehMeoJL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7WN3KG4",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMK22KPB",
-    "title": "5Pcs Magnetic T Type RV Levelers Combination Set, Magnetism and Screws Mounted, RV Parts Accessories Exterior Leveling Stablilization Levelers",
-    "type": "candidate",
-    "score": 40.5,
-    "price": 3.99,
-    "bsr": 58125,
-    "image_url": "https://m.media-amazon.com/images/I/61cBVoLI7wL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMK22KPB",
     "walmart_url": null
   },
   {
@@ -40348,6 +40337,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNX3H851",
+    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
+    "type": "candidate",
+    "score": 40.0,
+    "price": 64.99,
+    "bsr": 3164645,
+    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9NZNYXZ",
     "title": "4&quot; Stainless Steel 5/8&quot; Trailer Hitch Pin with Hitch Pin Clip Black",
     "type": "candidate",
@@ -40612,6 +40612,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPLZNBWZ",
+    "title": "2&quot; to 1.25&quot; Hitch Receiver Reducer",
+    "type": "candidate",
+    "score": 39.75,
+    "price": 15.19,
+    "bsr": 62227,
+    "image_url": "https://m.media-amazon.com/images/I/81ryZGuAVEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPLZNBWZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBVDV7K1",
     "title": "AccEncyc 2Pcs Racing Fuel Jug Hose and Cap Kit with 1Pcs Hose Benders Clear",
     "type": "candidate",
@@ -40631,17 +40642,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51KZXlZ7c8L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQC24NG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGBR7V7F",
-    "title": "100FT 14 Gauge 6-Way Trailer Wire Color-Coded Bonded Trailer Wiring Harness",
-    "type": "candidate",
-    "score": 39.5,
-    "price": 44.99,
-    "bsr": 52789,
-    "image_url": "https://m.media-amazon.com/images/I/71i5E+EcVVL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGBR7V7F",
     "walmart_url": null
   },
   {
@@ -40983,17 +40983,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61U0mgsk6oL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDSKS45G",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNX3H851",
-    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
-    "type": "candidate",
-    "score": 39.25,
-    "price": 64.99,
-    "bsr": 3091639,
-    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
     "walmart_url": null
   },
   {
@@ -41899,6 +41888,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0G4GR92KR",
+    "title": "2Pcs Busbar Connector Terminal Power Distribution Block, 48V M10 Marine RV Car Circuit Modification Accessories, Durable Nylo",
+    "type": "candidate",
+    "score": 38.25,
+    "price": null,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61O6nriDD3L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0G4GR92KR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKJMXQCQ",
     "title": "Trailer Hitch Ball Mount with 1-7/8&quot; Ball, 2&quot; Tow Receiver, 2&quot; Drop",
     "type": "candidate",
@@ -41907,17 +41907,6 @@
     "bsr": 43521,
     "image_url": "https://m.media-amazon.com/images/I/71ps7bbs5+L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJMXQCQ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBPDMD7X",
-    "title": "Heavy Duty Tarp Clips 10 Pack - Lock Grip Tarp Clamps with Bungee Cords &amp; Carabiners, Windproof Reusable Tarp Tie Down Clips for Garden Greenhouse Camping Tent Canopy Boat RV Pool Cover",
-    "type": "candidate",
-    "score": 38.0,
-    "price": 9.29,
-    "bsr": 24896,
-    "image_url": "https://m.media-amazon.com/images/I/71wKx2RsSJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBPDMD7X",
     "walmart_url": null
   },
   {
@@ -41984,6 +41973,39 @@
     "bsr": 69919,
     "image_url": "https://m.media-amazon.com/images/I/818UIzEqmiL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKRZSKP8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HH182ZP4",
+    "title": "1/2&quot; x 4&quot; Trailer Hitch Pin, 2 Pack, Clevis Pin, Red Rubber Handle Safety Clip &amp; Anti-Loss Cable, Towing Hitch Pins for Utility Trailers, Tractors, Lawn Mowers, ATVs, UTVs &amp; Golf Carts",
+    "type": "candidate",
+    "score": 38.0,
+    "price": 11.99,
+    "bsr": 34580,
+    "image_url": "https://m.media-amazon.com/images/I/61zbgVF48gL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HH182ZP4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HD787WJG",
+    "title": "20 lb Propane Tank Cover, 600d Gas Cylinder Cover, Small",
+    "type": "candidate",
+    "score": 37.75,
+    "price": 31.99,
+    "bsr": 50469,
+    "image_url": "https://m.media-amazon.com/images/I/81HW6otp5NL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD787WJG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDSNXCBT",
+    "title": "2 Pcs Trailer Coupler Pins, 1/4&quot; x 4&quot; Square Towing Hitch Pins",
+    "type": "candidate",
+    "score": 37.75,
+    "price": 4.99,
+    "bsr": 68342,
+    "image_url": "https://m.media-amazon.com/images/I/61HIdvuUlwL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSNXCBT",
     "walmart_url": null
   },
   {
@@ -42372,6 +42394,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBPDMD7X",
+    "title": "Heavy Duty Tarp Clips 10 Pack - Lock Grip Tarp Clamps with Bungee Cords &amp; Carabiners, Windproof Reusable Tarp Tie Down Clips for Garden Greenhouse Camping Tent Canopy Boat RV Pool Cover",
+    "type": "candidate",
+    "score": 37.25,
+    "price": 9.29,
+    "bsr": 27000,
+    "image_url": "https://m.media-amazon.com/images/I/71wKx2RsSJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBPDMD7X",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCTQP43G",
     "title": "7&quot; RV AC Vent Cover, Ceiling Vent Replacement, Adjustable airflow louvers",
     "type": "candidate",
@@ -42553,7 +42586,7 @@
     "type": "candidate",
     "score": 37.0,
     "price": 9.49,
-    "bsr": 32479,
+    "bsr": 27631,
     "image_url": "https://m.media-amazon.com/images/I/71CnbEVM7pL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCB9PTGG",
     "walmart_url": null
@@ -42776,6 +42809,17 @@
     "bsr": 5537,
     "image_url": "https://m.media-amazon.com/images/I/51nbuEKaz2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6Y9K824",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCBNC17N",
+    "title": "20pcs Propane Tank Gasket &amp; O Rings Seal Kit for Soft Nose POL Fittings",
+    "type": "candidate",
+    "score": 37.0,
+    "price": 6.99,
+    "bsr": 44389,
+    "image_url": "https://m.media-amazon.com/images/I/61qJAmKabbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCBNC17N",
     "walmart_url": null
   },
   {
@@ -43384,6 +43428,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFJMFC3N",
+    "title": "3 Pack Gas Can Spout Replacement, 8.1 Inch Flexible Fuel Spout Nozzle",
+    "type": "candidate",
+    "score": 35.75,
+    "price": 12.99,
+    "bsr": 29651,
+    "image_url": "https://m.media-amazon.com/images/I/71PMJJU2LRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFJMFC3N",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HG23N7YF",
     "title": "Butyl Sealant Tape, 13Ft 5/16 Inch Waterproof Headlight Rope",
     "type": "candidate",
@@ -43392,17 +43447,6 @@
     "bsr": 23443,
     "image_url": "https://m.media-amazon.com/images/I/61NQK16ByKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HG23N7YF",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPLZNBWZ",
-    "title": "2&quot; to 1.25&quot; Hitch Receiver Reducer",
-    "type": "candidate",
-    "score": 35.75,
-    "price": 15.19,
-    "bsr": 64311,
-    "image_url": "https://m.media-amazon.com/images/I/81ryZGuAVEL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPLZNBWZ",
     "walmart_url": null
   },
   {
@@ -43626,6 +43670,28 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKRZ9VYD",
+    "title": "Trailer Hitch Cover Mountain Nature Tree Hill Hitch Receiver Cover 2&quot;",
+    "type": "candidate",
+    "score": 35.5,
+    "price": 9.99,
+    "bsr": 56816,
+    "image_url": "https://m.media-amazon.com/images/I/71w-7d9vhcL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKRZ9VYD",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGDD68CX",
+    "title": "Dual Trash Can Hauler Hitch for 2&quot; Receiver Fit for Truck Golf Cart ATV UTV",
+    "type": "candidate",
+    "score": 35.4,
+    "price": 79.99,
+    "bsr": 69210,
+    "image_url": "https://m.media-amazon.com/images/I/71MgEtOX7BL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGDD68CX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKMFFGSF",
     "title": "5 x 8 FT 420D Waterproof Utility Trailer Cover, with Ratchet Straps, Gray",
     "type": "candidate",
@@ -43832,17 +43898,6 @@
     "bsr": 49467,
     "image_url": "https://m.media-amazon.com/images/I/61uYiwYFAQL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDH7PL55",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCBNC17N",
-    "title": "20pcs Propane Tank Gasket &amp; O Rings Seal Kit for Soft Nose POL Fittings",
-    "type": "candidate",
-    "score": 35.0,
-    "price": 6.99,
-    "bsr": 50052,
-    "image_url": "https://m.media-amazon.com/images/I/61qJAmKabbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCBNC17N",
     "walmart_url": null
   },
   {
@@ -44077,14 +44132,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HG4SLCT6",
-    "title": "Heavy-Duty Trailer Hitch Pin &amp; Clip with Grooved Head,Towing Hitch Clips &amp; pins,Trailer Hitch Pin &amp; Clip, 5/8-Inch Diameter,Fits 2-1/2 or 2-Inch Receiver Black (2Pack)",
+    "asin": "B0HKNZLZ9S",
+    "title": "15&quot; Propane Regulator Copper Pigtail Tubing Hose POL x POL 7/8&quot; HEX",
     "type": "candidate",
-    "score": 34.55,
-    "price": 13.99,
-    "bsr": 61162,
-    "image_url": "https://m.media-amazon.com/images/I/6165IRCIP-L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG4SLCT6",
+    "score": 34.5,
+    "price": 17.99,
+    "bsr": 366253,
+    "image_url": "https://m.media-amazon.com/images/I/61ZWicFiqDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKNZLZ9S",
     "walmart_url": null
   },
   {
@@ -44693,6 +44748,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ2PYH7F",
+    "title": "2&quot; x 20&#x27; Tow Strap 20000 lb Break Strength Heavy Duty Tow Straps with Hooks",
+    "type": "candidate",
+    "score": 33.75,
+    "price": 12.88,
+    "bsr": 73510,
+    "image_url": "https://m.media-amazon.com/images/I/81t+mwKgnTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ2PYH7F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5L3D3GR",
     "title": "G363 RV Keys, 3 Pack Precut Replacement Keys",
     "type": "candidate",
@@ -44943,6 +45009,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rTScf+bWL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNQ1XQMC",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDZB64ZX",
+    "title": "POL to QCC1 Propane Tank Adapter Heavy Duty Solid Brass Converter",
+    "type": "candidate",
+    "score": 33.25,
+    "price": 8.97,
+    "bsr": 16626,
+    "image_url": "https://m.media-amazon.com/images/I/71OB-RGky2L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDZB64ZX",
     "walmart_url": null
   },
   {
@@ -45320,17 +45397,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HBV9CBQY",
-    "title": "AccEncyc 2Pcs Racing Fuel Jug Hose and Cap Kit with 1Pcs Hose Benders Clear",
-    "type": "candidate",
-    "score": 32.75,
-    "price": 12.99,
-    "bsr": 44477,
-    "image_url": "https://m.media-amazon.com/images/I/61eI+Z-LghL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBV9CBQY",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8ZBBP1D",
     "title": "2.5&quot; Black USA Flag Stainless Steel Hitch Cover",
     "type": "candidate",
@@ -45449,17 +45515,6 @@
     "bsr": 139698,
     "image_url": "https://m.media-amazon.com/images/I/61hrgBiotCL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4QFR527",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK87KMYB",
-    "title": "Propane Tank Valve Replacement, 100 Lb LPG Cylinder Service Valve Coupler",
-    "type": "candidate",
-    "score": 32.75,
-    "price": 23.99,
-    "bsr": 160154,
-    "image_url": "https://m.media-amazon.com/images/I/71P2JVubA4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK87KMYB",
     "walmart_url": null
   },
   {
@@ -45760,17 +45815,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HT159743",
-    "title": "TRD Hitch Cover for Toyota – Red - Outdoor Accessory for Trucks and SUVs",
-    "type": "candidate",
-    "score": 32.25,
-    "price": 26.95,
-    "bsr": 68663,
-    "image_url": "https://m.media-amazon.com/images/I/71Nfb00qGUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HT159743",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLGFDBWR",
     "title": "RV Camper Roof Vent Operator Vents Crank Replacement Part  with Knob 1PCS",
     "type": "candidate",
@@ -45779,17 +45823,6 @@
     "bsr": 319635,
     "image_url": "https://m.media-amazon.com/images/I/518bqUrwPaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLGFDBWR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDBJTPD6",
-    "title": "10PCS Propane Tank Dust Caps, 1.32in QCC1 Valve Thread Protector",
-    "type": "candidate",
-    "score": 32.25,
-    "price": 8.49,
-    "bsr": 115218,
-    "image_url": "https://m.media-amazon.com/images/I/71lwE8IBQ0L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDBJTPD6",
     "walmart_url": null
   },
   {
@@ -45867,6 +45900,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/519F9Kx68rL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HB4NQP29",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HT159743",
+    "title": "TRD Hitch Cover for Toyota – Red - Outdoor Accessory for Trucks and SUVs",
+    "type": "candidate",
+    "score": 32.0,
+    "price": 26.95,
+    "bsr": 67104,
+    "image_url": "https://m.media-amazon.com/images/I/71Nfb00qGUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HT159743",
     "walmart_url": null
   },
   {
@@ -46065,6 +46109,28 @@
     "bsr": 626105,
     "image_url": "https://m.media-amazon.com/images/I/51fRYl5MrpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQN5VDKG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDBJTPD6",
+    "title": "10PCS Propane Tank Dust Caps, 1.32in QCC1 Valve Thread Protector",
+    "type": "candidate",
+    "score": 31.75,
+    "price": 8.49,
+    "bsr": 97376,
+    "image_url": "https://m.media-amazon.com/images/I/71lwE8IBQ0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDBJTPD6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HBV9CBQY",
+    "title": "AccEncyc 2Pcs Racing Fuel Jug Hose and Cap Kit with 1Pcs Hose Benders Clear",
+    "type": "candidate",
+    "score": 31.75,
+    "price": 12.99,
+    "bsr": 41305,
+    "image_url": "https://m.media-amazon.com/images/I/61eI+Z-LghL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBV9CBQY",
     "walmart_url": null
   },
   {
@@ -46464,17 +46530,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ2PYH7F",
-    "title": "2&quot; x 20&#x27; Tow Strap 20000 lb Break Strength Heavy Duty Tow Straps with Hooks",
-    "type": "candidate",
-    "score": 31.5,
-    "price": 12.88,
-    "bsr": 57217,
-    "image_url": "https://m.media-amazon.com/images/I/81t+mwKgnTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ2PYH7F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHCZ4V6B",
     "title": "Drive Shaft Head Pin for Lippert Solera Regal, Replaces LC93FR",
     "type": "candidate",
@@ -46604,17 +46659,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51xSaYjLUJL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFS3F84L",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPDNKLS5",
-    "title": "KYX Snowmobile Dolly with 1750 LBS Capacity,Heavy Duty Snowmobile Dolly Set",
-    "type": "candidate",
-    "score": 31.25,
-    "price": 59.98,
-    "bsr": 30034,
-    "image_url": "https://m.media-amazon.com/images/I/71qgXC4yb9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPDNKLS5",
     "walmart_url": null
   },
   {
@@ -46805,6 +46849,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPK4SSYL",
+    "title": "Mini Trailer Hitch Plug Compatible with 2-Inch Truck Hitch Receiver",
+    "type": "candidate",
+    "score": 31.0,
+    "price": 21.65,
+    "bsr": 69485,
+    "image_url": "https://m.media-amazon.com/images/I/41IYU4lb4JL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPK4SSYL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7WYSJSS",
     "title": "643922 Right Side Awning End Cap Cover | Compatible with Lippert Solera RV Awning Regal Drive Head, RV Awning Motor Cover, Bl",
     "type": "candidate",
@@ -46989,17 +47044,6 @@
     "bsr": 384136,
     "image_url": "https://m.media-amazon.com/images/I/51+mgKYfXfL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK3FR3XS",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H5VY6JZG",
-    "title": "Tow Straps Heavy Duty with Hooks, 2in×20ft, 6600Lbs Capacity",
-    "type": "candidate",
-    "score": 30.5,
-    "price": 10.99,
-    "bsr": 61678,
-    "image_url": "https://m.media-amazon.com/images/I/71DdKvxPINL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H5VY6JZG",
     "walmart_url": null
   },
   {
@@ -47322,6 +47366,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCNX1RT5",
+    "title": "Rear Roof Speakers Pods for Can Am Defender HD11 2026, 1 Pair",
+    "type": "candidate",
+    "score": 30.25,
+    "price": 129.9,
+    "bsr": 1776696,
+    "image_url": "https://m.media-amazon.com/images/I/816vgdfuT5L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCNX1RT5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8DYZQGT",
     "title": "AIYOYOLIFE Black Right RV Awning Drive Head Front Cover Compatible with Lippert Solera Regal Awning Head Cover End Cap Replac",
     "type": "candidate",
@@ -47553,17 +47608,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCNX1RT5",
-    "title": "Rear Roof Speakers Pods for Can Am Defender HD11 2026, 1 Pair",
-    "type": "candidate",
-    "score": 29.75,
-    "price": 129.9,
-    "bsr": 1724743,
-    "image_url": "https://m.media-amazon.com/images/I/816vgdfuT5L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCNX1RT5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHNLPVWX",
     "title": "Suburban LP-BZMB Z-Mount Bracket Kit for LP Regulators",
     "type": "candidate",
@@ -47572,6 +47616,17 @@
     "bsr": 622130,
     "image_url": "https://m.media-amazon.com/images/I/61tgFmOgkPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHNLPVWX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H5VY6JZG",
+    "title": "Tow Straps Heavy Duty with Hooks, 2in×20ft, 6600Lbs Capacity",
+    "type": "candidate",
+    "score": 29.5,
+    "price": 10.99,
+    "bsr": 67391,
+    "image_url": "https://m.media-amazon.com/images/I/71DdKvxPINL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H5VY6JZG",
     "walmart_url": null
   },
   {
@@ -47762,14 +47817,25 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGDD68CX",
-    "title": "Dual Trash Can Hauler Hitch for 2&quot; Receiver Fit for Truck Golf Cart ATV UTV",
+    "asin": "B0HG4SLCT6",
+    "title": "Heavy-Duty Trailer Hitch Pin &amp; Clip with Grooved Head,Towing Hitch Clips &amp; pins,Trailer Hitch Pin &amp; Clip, 5/8-Inch Diameter,Fits 2-1/2 or 2-Inch Receiver Black (2Pack)",
+    "type": "candidate",
+    "score": 29.2,
+    "price": 13.99,
+    "bsr": 58880,
+    "image_url": "https://m.media-amazon.com/images/I/6165IRCIP-L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG4SLCT6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HPDNKLS5",
+    "title": "KYX Snowmobile Dolly with 1750 LBS Capacity,Heavy Duty Snowmobile Dolly Set",
     "type": "candidate",
     "score": 29.0,
-    "price": 79.99,
-    "bsr": 55759,
-    "image_url": "https://m.media-amazon.com/images/I/71MgEtOX7BL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGDD68CX",
+    "price": 55.99,
+    "bsr": 61546,
+    "image_url": "https://m.media-amazon.com/images/I/71qgXC4yb9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPDNKLS5",
     "walmart_url": null
   },
   {
@@ -48012,6 +48078,17 @@
     "bsr": 192855,
     "image_url": "https://m.media-amazon.com/images/I/71DyM+MGF7L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6JCLDTN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGBR7V7F",
+    "title": "100FT 14 Gauge 6-Way Trailer Wire Color-Coded Bonded Trailer Wiring Harness",
+    "type": "candidate",
+    "score": 28.4,
+    "price": 44.99,
+    "bsr": 67882,
+    "image_url": "https://m.media-amazon.com/images/I/71i5E+EcVVL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGBR7V7F",
     "walmart_url": null
   },
   {
@@ -48320,17 +48397,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Q4lLyo4uL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GW3FV2B6",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0G4GR92KR",
-    "title": "2Pcs Busbar Connector Terminal Power Distribution Block, 48V M10 Marine RV Car Circuit Modification Accessories, Durable Nylo",
-    "type": "candidate",
-    "score": 27.5,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61O6nriDD3L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0G4GR92KR",
     "walmart_url": null
   },
   {
@@ -49192,6 +49258,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK87KMYB",
+    "title": "Propane Tank Valve Replacement, 100 Lb LPG Cylinder Service Valve Coupler",
+    "type": "candidate",
+    "score": 25.0,
+    "price": 23.99,
+    "bsr": 139170,
+    "image_url": "https://m.media-amazon.com/images/I/71P2JVubA4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK87KMYB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9KRDD32",
     "title": "Class 3 Trailer Hitch for 2005-2026Nissan Frontier,2009-2012 Suzuki Equator | 2 Inch Tow Hitch Receiver with 5000 LBS towing",
     "type": "candidate",
@@ -49618,17 +49695,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61elVpDhDcL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H54TJVGG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HH182ZP4",
-    "title": "1/2&quot; x 4&quot; Trailer Hitch Pin, 2 Pack, Clevis Pin, Red Rubber Handle Safety Clip &amp; Anti-Loss Cable, Towing Hitch Pins for Utility Trailers, Tractors, Lawn Mowers, ATVs, UTVs &amp; Golf Carts",
-    "type": "candidate",
-    "score": 22.5,
-    "price": 12.99,
-    "bsr": 28981,
-    "image_url": "https://m.media-amazon.com/images/I/61zbgVF48gL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HH182ZP4",
     "walmart_url": null
   },
   {
@@ -50325,6 +50391,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ7K7RLH",
+    "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
+    "type": "candidate",
+    "score": 17.25,
+    "price": 26.88,
+    "bsr": 100832,
+    "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCL8QLFR",
     "title": "2-piece Rear Air Vent Covers for Tesla Model 3 Highland and Model Y Juniper",
     "type": "candidate",
@@ -50377,17 +50454,6 @@
     "bsr": 151978,
     "image_url": "https://m.media-amazon.com/images/I/51zVMtW17yL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKMDN4W5",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ7K7RLH",
-    "title": "Kurtz Car Top Roof Speaker Frame Trim Cover for Grand Highlander 2024 2025 2026 Inner Roof Top Speaker Audio Trim Frame ABS Anti-Scratch Waterproof Accessories 2PCS(Carbon Fiber)",
-    "type": "candidate",
-    "score": 16.75,
-    "price": 26.88,
-    "bsr": 209524,
-    "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
     "walmart_url": null
   },
   {
