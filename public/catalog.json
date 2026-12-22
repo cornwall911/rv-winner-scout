@@ -1556,7 +1556,7 @@
     "type": "winner",
     "score": 83.75,
     "price": 254.99,
-    "bsr": 67141,
+    "bsr": 76396,
     "image_url": "https://m.media-amazon.com/images/I/61w9bH3WXLL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN52B8LJ",
     "walmart_url": null
@@ -5747,7 +5747,7 @@
     "type": "should_test",
     "score": 74.75,
     "price": 68.39,
-    "bsr": 69033,
+    "bsr": 67076,
     "image_url": "https://m.media-amazon.com/images/I/71QWRdk3DKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCMN6LFC",
     "walmart_url": null
@@ -28336,6 +28336,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HBP3F6DL",
+    "title": "T1028 RV Sewer Hose Adapter, 3 inch Rotating Rigid Pipe Adapter with Bayonet Hooks",
+    "type": "candidate",
+    "score": 50.0,
+    "price": 12.99,
+    "bsr": 68239,
+    "image_url": "https://m.media-amazon.com/images/I/61ntO3HxJkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HBP3F6DL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HK7WMFBF",
     "title": "RV Exterior Trash Bag Holder, No Drill Suction Cup Collapsible Rack (White)",
     "type": "candidate",
@@ -34342,17 +34353,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLJZRBC5",
-    "title": "RV Sewer Hose P-Trap Support, Helps Create a Water Seal",
-    "type": "candidate",
-    "score": 45.25,
-    "price": 27.99,
-    "bsr": 53371,
-    "image_url": "https://m.media-amazon.com/images/I/81wZTbNxKHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLJZRBC5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HP1FDCP1",
     "title": "Nilight 3Pcs Truck Bed Light Strip, 60 Inch COB LED Light Kit with Waterproof On/Off Switch Blade Fuse 2-Way Splitter Extension Cable for Cargo, Pickup Truck, SUV, RV",
     "type": "candidate",
@@ -36872,6 +36872,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLJZRBC5",
+    "title": "RV Sewer Hose P-Trap Support, Helps Create a Water Seal",
+    "type": "candidate",
+    "score": 43.25,
+    "price": 27.99,
+    "bsr": 68175,
+    "image_url": "https://m.media-amazon.com/images/I/81wZTbNxKHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLJZRBC5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDNDNPFD",
     "title": "RV Bathroom Faucets, 4&quot; Dual Handle Matte Black RV Sink Faucet,Non-Metallic",
     "type": "candidate",
@@ -37463,17 +37474,6 @@
     "bsr": 585311,
     "image_url": "https://m.media-amazon.com/images/I/51TGdND5SkL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHNTF1V7",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HBP3F6DL",
-    "title": "T1028 RV Sewer Hose Adapter, 3 inch Rotating Rigid Pipe Adapter with Bayonet Hooks",
-    "type": "candidate",
-    "score": 42.95,
-    "price": 12.99,
-    "bsr": 149734,
-    "image_url": "https://m.media-amazon.com/images/I/61ntO3HxJkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HBP3F6DL",
     "walmart_url": null
   },
   {
