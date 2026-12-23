@@ -836,17 +836,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC5VTXFB",
-    "title": "AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor",
-    "type": "winner",
-    "score": 88.75,
-    "price": 129.99,
-    "bsr": 4050,
-    "image_url": "https://m.media-amazon.com/images/I/71+idK5laDL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC5VTXFB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMBW6T75",
     "title": "8KW Diesel Heater, 12V/24V Parking Heater with LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat Split Type",
     "type": "winner",
@@ -877,6 +866,17 @@
     "bsr": 452123,
     "image_url": "https://m.media-amazon.com/images/I/61sNr23oKgL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDSN9SCQ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC5VTXFB",
+    "title": "AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor",
+    "type": "winner",
+    "score": 88.6,
+    "price": 129.99,
+    "bsr": 4426,
+    "image_url": "https://m.media-amazon.com/images/I/71+idK5laDL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC5VTXFB",
     "walmart_url": null
   },
   {
@@ -4378,6 +4378,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "should_test",
+    "score": 77.75,
+    "price": 229.0,
+    "bsr": 2964,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H14BPJKM",
     "title": "Silvbott RV Awning Sun Shade Screen with Zipper, 8&#x27; x 17&#x27;3&quot;, 95% UV Block | 1200D Oxford Fabric + 8.2 oz Vinyl Mesh, Heavy-Du",
     "type": "should_test",
@@ -5101,17 +5112,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81udknamjuL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GSVYK7MG",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "should_test",
-    "score": 76.0,
-    "price": 229.0,
-    "bsr": 2864,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
   },
   {
@@ -6006,17 +6006,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGBJSWVB",
-    "title": "300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2",
-    "type": "should_test",
-    "score": 74.0,
-    "price": 119.99,
-    "bsr": 3290,
-    "image_url": "https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGBJSWVB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH3M98N4",
     "title": "Vehicle Awning 4.9&#x27;×6.5&#x27;, Retractable Car SUV Truck Van Camper Awning | Roof Rack Pull-out Side Sun Shade UV50+600D Oxford Wa",
     "type": "should_test",
@@ -6586,6 +6575,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/612n2mjJK9L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDSVXQTG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGBJSWVB",
+    "title": "300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2",
+    "type": "should_test",
+    "score": 71.75,
+    "price": 119.99,
+    "bsr": 2706,
+    "image_url": "https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGBJSWVB",
     "walmart_url": null
   },
   {
