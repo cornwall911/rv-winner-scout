@@ -319,17 +319,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHWJNN25",
-    "title": "VEVOR Diesel Heater DC 12V 10 L/2.6 Gal Large Fuel Tank Diesel Air Heater",
-    "type": "winner",
-    "score": 89.85,
-    "price": 99.9,
-    "bsr": 144278,
-    "image_url": "https://m.media-amazon.com/images/I/71wJuasQeiL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHWJNN25",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB4D99Q8",
     "title": "eRapta Solar Wireless Backup Camera, License Plate Mount, 7-Inch Monitor | HD1080P Monitor, no Wiring, Stable Signal, HD Nigh",
     "type": "winner",
@@ -602,6 +591,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81uvHnbnJ2L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H45FXY1V",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHWJNN25",
+    "title": "VEVOR Diesel Heater DC 12V 10 L/2.6 Gal Large Fuel Tank Diesel Air Heater",
+    "type": "winner",
+    "score": 89.25,
+    "price": 99.9,
+    "bsr": 154079,
+    "image_url": "https://m.media-amazon.com/images/I/71wJuasQeiL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHWJNN25",
     "walmart_url": null
   },
   {
@@ -4584,17 +4584,6 @@
     "bsr": 22062,
     "image_url": "https://m.media-amazon.com/images/I/710ZXi8pelL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC6NW8H7",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HQKBL63J",
-    "title": "Type G Heater Kit, Diesel Heater Through-Wall Duct Pass-Through",
-    "type": "should_test",
-    "score": 77.25,
-    "price": 89.99,
-    "bsr": 261211,
-    "image_url": "https://m.media-amazon.com/images/I/813jXtUx-3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQKBL63J",
     "walmart_url": null
   },
   {
@@ -11360,6 +11349,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51dtA33VdaL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN6BTNNM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HQKBL63J",
+    "title": "Type G Heater Kit, Diesel Heater Through-Wall Duct Pass-Through",
+    "type": "should_test",
+    "score": 63.25,
+    "price": 89.99,
+    "bsr": 152889,
+    "image_url": "https://m.media-amazon.com/images/I/813jXtUx-3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQKBL63J",
     "walmart_url": null
   },
   {
