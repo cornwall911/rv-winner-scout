@@ -1903,17 +1903,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLSGNQJG",
-    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
-    "type": "winner",
-    "score": 82.85,
-    "price": 159.98,
-    "bsr": 94339,
-    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H14QPC23",
     "title": "8&#x27; x 10&#x27;3&quot; RV Awning Privacy Shade with Zipper, 90% UV Block, Shadow Black | 8&#x27; x 10&#x27;3&quot;, Shadow Black; breathable zipper mesh",
     "type": "winner",
@@ -1955,6 +1944,17 @@
     "bsr": 24692,
     "image_url": "https://m.media-amazon.com/images/I/61ujbHElNuL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5J3C961",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLSGNQJG",
+    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
+    "type": "winner",
+    "score": 82.75,
+    "price": 159.98,
+    "bsr": 118400,
+    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
     "walmart_url": null
   },
   {
@@ -20262,17 +20262,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLDW924D",
-    "title": "SYLVOX 27&#x27;&#x27; RV TV, 12/24V, 9-32V Wide Voltage, 1080P FHD, Shockproof Design",
-    "type": "candidate",
-    "score": 61.0,
-    "price": 329.0,
-    "bsr": 519313,
-    "image_url": "https://m.media-amazon.com/images/I/71v5s-TaRqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLDW924D",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGX57XCX",
     "title": "110V Hand Crank Generator, Outdoor Smartphone Laptops Charger, Emergency Manual Dynamo Generator w/Grippy Feet &amp; Easy-hold Grip for Survival Training &amp; Emergency Communication",
     "type": "candidate",
@@ -20534,6 +20523,17 @@
     "bsr": 196010,
     "image_url": "https://m.media-amazon.com/images/I/61RgqnpPAIL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDBVH2GR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLDW924D",
+    "title": "SYLVOX 27&#x27;&#x27; RV TV, 12/24V, 9-32V Wide Voltage, 1080P FHD, Shockproof Design",
+    "type": "candidate",
+    "score": 59.9,
+    "price": 329.0,
+    "bsr": 80149,
+    "image_url": "https://m.media-amazon.com/images/I/71v5s-TaRqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLDW924D",
     "walmart_url": null
   },
   {
