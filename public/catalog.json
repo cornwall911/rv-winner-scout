@@ -231,17 +231,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRK9WDMD",
-    "title": "Solar Wireless Backup Camera, 5&quot; 1080P DVR Monitor, 2-Min No-Wiring Installation Back Up Camera, 4800mAh Battery, Stable Sign",
-    "type": "winner",
-    "score": 90.0,
-    "price": 98.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71PUp0zmnaL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRK9WDMD",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7RNQ74N",
     "title": "WiFi Solar Magnetic Backup Camera, 1080P Night Vision RV Trailer",
     "type": "winner",
@@ -422,7 +411,7 @@
     "title": "AUTO-VOX Solar Wireless Backup Camera: 7.2&quot; Split Screen Dual Camera System | Portable 1 Min Magnetic Install, 1080P HD DVR,",
     "type": "winner",
     "score": 89.55,
-    "price": 197.99,
+    "price": 239.99,
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81zTxWcdB1L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGG2P8PV",
@@ -591,6 +580,17 @@
     "bsr": 472723,
     "image_url": "https://m.media-amazon.com/images/I/71grpeITD1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HSXXJLWG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRK9WDMD",
+    "title": "Solar Wireless Backup Camera, 5&quot; 1080P DVR Monitor, 2-Min No-Wiring Installation Back Up Camera, 4800mAh Battery, Stable Sign",
+    "type": "winner",
+    "score": 89.3,
+    "price": 98.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71PUp0zmnaL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRK9WDMD",
     "walmart_url": null
   },
   {
@@ -2208,6 +2208,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81-wadEeTCL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHH8GLM4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJCYZQTB",
+    "title": "CTOLITY XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel | LiFePO4 Battery, 2400W AC Output, Fast Recharge",
+    "type": "winner",
+    "score": 82.5,
+    "price": 1099.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810kfQ8kkYL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
     "walmart_url": null
   },
   {
@@ -4983,17 +4994,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMCFPTRT",
-    "title": "OUKITEL P5000 Plus 5120Wh Portable Power Station, 3600W AC Output | (5000W Surge), 120V/240V Dual Voltage, 1800W AC Fast Char",
-    "type": "should_test",
-    "score": 76.25,
-    "price": 1849.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61D-xH-pAqL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMCFPTRT",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYVSHS5R",
     "title": "PAULINN RV Screen Door Protector for Dogs, Adjusts from 16.5 to 30.5 inch, Adjustable Camper Screen Door Guard w/Screw Mount,",
     "type": "should_test",
@@ -5797,17 +5797,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HK862C8P",
-    "title": "3600W Portable Power Station PowerMax 3600PE with 200W Solar Panel | 2016Wh LiFePO4 Battery, 1 Hr Fast Charge, 4 AC Outlets &amp;",
-    "type": "should_test",
-    "score": 74.5,
-    "price": 1099.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Pm-MwA0KL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK862C8P",
-    "walmart_url": null
-  },
-  {
     "asin": "B0G8HQRTVS",
     "title": "Portable Power Station 1000W(2000W Peak), 576Wh LFP Battery Solar Generator",
     "type": "should_test",
@@ -6479,6 +6468,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMCFPTRT",
+    "title": "OUKITEL P5000 Plus 5120Wh Portable Power Station, 3600W AC Output | (5000W Surge), 120V/240V Dual Voltage, 1800W AC Fast Char",
+    "type": "should_test",
+    "score": 72.4,
+    "price": 1849.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61D-xH-pAqL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCFPTRT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HNNTX37S",
     "title": "VANNCAMP Bug Screen for 2014-2027 Ram ProMaster High Roof Sliding Door",
     "type": "should_test",
@@ -6589,14 +6589,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJCYZQTB",
-    "title": "CTOLITY XP2000 Portable Power Station, 2048Wh 2400W,  with 400W Solar Panel | LiFePO4 Battery, 2400W AC Output, Fast Recharge",
+    "asin": "B0HC7HKS1R",
+    "title": "CTOLITY XP1000 1800W Portable Power Station with 100W Solar Panel | Peak 3600W, 1 Hr Fast Charge, 100W USB-C Output, 20ms UPS",
     "type": "should_test",
-    "score": 71.95,
-    "price": 1099.99,
+    "score": 72.0,
+    "price": 579.99,
     "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/810kfQ8kkYL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJCYZQTB",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81wuCwYZmWL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC7HKS1R",
     "walmart_url": null
   },
   {
@@ -6630,17 +6630,6 @@
     "bsr": 19247,
     "image_url": "https://m.media-amazon.com/images/I/81INTd2COCL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLJVSJ6Q",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKTPFSDC",
-    "title": "WEN 5250-Watt Dual Fuel Electric Start Inverter Generator (DF525iX)",
-    "type": "should_test",
-    "score": 71.8,
-    "price": 789.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81XdBRaXHFL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKTPFSDC",
     "walmart_url": null
   },
   {
@@ -6721,17 +6710,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H8D17HTQ",
-    "title": "Portable Power Station 500W, 288Wh LiFePO4 Solar Generator with AC Outlets | 1000W Surge Power, Fast Charging Backup Battery",
-    "type": "should_test",
-    "score": 71.65,
-    "price": 269.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rmJGwyPHL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8D17HTQ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HSV1HFKB",
     "title": "5 in 1 Convertible Sleeper Chair, Sofa Bed with Holder, Dark Gray",
     "type": "should_test",
@@ -6784,6 +6762,17 @@
     "bsr": 36358,
     "image_url": "https://m.media-amazon.com/images/I/71VpHWj5NKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK7NL6LL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK862C8P",
+    "title": "3600W Portable Power Station PowerMax 3600PE with 200W Solar Panel | 2016Wh LiFePO4 Battery, 1 Hr Fast Charge, 4 AC Outlets &amp;",
+    "type": "should_test",
+    "score": 71.45,
+    "price": 1099.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Pm-MwA0KL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK862C8P",
     "walmart_url": null
   },
   {
@@ -7315,6 +7304,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKTPFSDC",
+    "title": "WEN 5250-Watt Dual Fuel Electric Start Inverter Generator (DF525iX)",
+    "type": "should_test",
+    "score": 70.35,
+    "price": 789.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81XdBRaXHFL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKTPFSDC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFR8KP6V",
     "title": "AUTO-VOX Wireless RV Backup Camera Bundle: Dual Lens Rear Camera with Side View Cameras, 7.2&quot; HD Monitor, Triple Split View,",
     "type": "should_test",
@@ -7634,17 +7634,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJS9CDL",
-    "title": "AFERIY 400 Air Portable Power Station 400W,288Wh Solar Generator（Peak 800W） | LiFePO4 AC Output with 65W Adapter Fast Recharg",
-    "type": "should_test",
-    "score": 69.35,
-    "price": 149.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/718w4WIyN+L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJS9CDL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2XHVKWH",
     "title": "ZAPPUP Van Privacy Curtain, 70.8 x78.7in RV Privacy Curtain for Camper | Cab or Rear Light Blocking Cab Divider Curtains, Lar",
     "type": "should_test",
@@ -7752,6 +7741,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51oIFqNIqbL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFZ35MF8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ2N7FJ1",
+    "title": "Efurden 6000W Inverter Generator, Portable Gas Powered Generator | 3 Gal Fuel Tank, ECO Mode, RV Ready 30A Outlet, USB Port,",
+    "type": "should_test",
+    "score": 69.15,
+    "price": 449.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Wq4FrcXaL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ2N7FJ1",
     "walmart_url": null
   },
   {
@@ -7931,6 +7931,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCHRD3VH",
+    "title": "Dyfizer Mental RV Door Lock Keyless Entry with Keypad/Handle/Remotes/Keys | Full metal RV lock with triple access, jam-free d",
+    "type": "should_test",
+    "score": 68.75,
+    "price": 90.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/6155yBbsZNL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCHRD3VH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8SX8VPF",
     "title": "Aluminum Car Roof Step for Hyundai Santa Cruz",
     "type": "should_test",
@@ -7983,17 +7994,6 @@
     "bsr": 28635,
     "image_url": "https://m.media-amazon.com/images/I/612uQ+CNKrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9WQGV28",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC7HKS1R",
-    "title": "XP1000 1800W Portable Power Station with 100W Solar Panel",
-    "type": "should_test",
-    "score": 68.6,
-    "price": 579.99,
-    "bsr": 11988,
-    "image_url": "https://m.media-amazon.com/images/I/81wuCwYZmWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC7HKS1R",
     "walmart_url": null
   },
   {
@@ -8082,6 +8082,17 @@
     "bsr": 60429,
     "image_url": "https://m.media-amazon.com/images/I/71UQvDIcJGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQL2QSN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8D17HTQ",
+    "title": "Portable Power Station 500W, 288Wh LiFePO4 Solar Generator with AC Outlets | 1000W Surge Power, Fast Charging Backup Battery",
+    "type": "should_test",
+    "score": 68.35,
+    "price": 299.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rmJGwyPHL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8D17HTQ",
     "walmart_url": null
   },
   {
@@ -8181,6 +8192,17 @@
     "bsr": 172064,
     "image_url": "https://m.media-amazon.com/images/I/91CuZN7eMxL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HB9SPGSW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKJS9CDL",
+    "title": "AFERIY 400 Air Portable Power Station 400W,288Wh Solar Generator（Peak 800W） | LiFePO4 AC Output with 65W Adapter Fast Recharg",
+    "type": "should_test",
+    "score": 68.15,
+    "price": 149.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/718w4WIyN+L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJS9CDL",
     "walmart_url": null
   },
   {
@@ -8998,28 +9020,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCHRD3VH",
-    "title": "Dyfizer Mental RV Door Lock Keyless Entry with Keypad/Handle/Remotes/Keys | Full metal RV lock with triple access, jam-free d",
-    "type": "should_test",
-    "score": 66.75,
-    "price": 90.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/6155yBbsZNL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCHRD3VH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKJN9RCW",
-    "title": "EFURDEN 4300W Inverter Portable Generator, Gas Powered Quiet Generator for Home Use &amp; Camping, 30A RV Ready, 45 Lbs, EPA Comp",
-    "type": "should_test",
-    "score": 66.75,
-    "price": 369.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71oUf-MK6TL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJN9RCW",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDZ6J42W",
     "title": "SinKeu 300W Portable Power Station with 40W Foldable Solar Panel",
     "type": "should_test",
@@ -9336,6 +9336,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qqwYshOmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDPPBV9X",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HP1CGNV6",
+    "title": "8PCS Carbon Fiber Car Backup Camera Rain Shield &amp; Car Camera Lens Protector | Full Rain &amp; Dust Protection,Clear Rearview Imag",
+    "type": "should_test",
+    "score": 66.3,
+    "price": 6.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vJkxMxo8L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
     "walmart_url": null
   },
   {
@@ -11825,6 +11836,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJN9RCW",
+    "title": "EFURDEN 4300W Inverter Portable Generator, Gas Powered Quiet Generator for Home Use &amp; Camping, 30A RV Ready, 45 Lbs, EPA Comp",
+    "type": "should_test",
+    "score": 62.75,
+    "price": 369.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71oUf-MK6TL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJN9RCW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMRPWSGT",
     "title": "2-Pack RV Shower Corner Storage Bar, Bathroom Shelf Guard Rail",
     "type": "should_test",
@@ -13505,17 +13527,6 @@
     "bsr": 139664,
     "image_url": "https://m.media-amazon.com/images/I/71ZvXNHWBPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ6Y9JQJ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ2N7FJ1",
-    "title": "Efurden 6000W Inverter Generator, Portable Gas Powered Generator | 3 Gal Fuel Tank, ECO Mode, RV Ready 30A Outlet, USB Port,",
-    "type": "should_test",
-    "score": 61.25,
-    "price": 449.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Wq4FrcXaL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ2N7FJ1",
     "walmart_url": null
   },
   {
@@ -19448,17 +19459,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HHHWGJSC",
-    "title": "4Pcs Backup Camera Rain Shield Curved Black PVC Canopy,Reversing Camera Rain Cover,Adhesive-Backed Rear Guard,Waterproof Rear-View Camera Rain Cover,Suitable for Reversing Cameras,Reversing Lens Hood",
-    "type": "candidate",
-    "score": 65.8,
-    "price": 7.99,
-    "bsr": 16733,
-    "image_url": "https://m.media-amazon.com/images/I/71G3NTTOswL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHHWGJSC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLDRRTR1",
     "title": "SYLVOX 32&#x27;&#x27; RV TV, 12/24V, 9-32V Wide Voltage, 1080P FHD, Shockproof Design",
     "type": "candidate",
@@ -19742,17 +19742,6 @@
     "bsr": 65391,
     "image_url": "https://m.media-amazon.com/images/I/612MC-EnLeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKK9LRDS",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HP1CGNV6",
-    "title": "8PCS Carbon Fiber Car Backup Camera Rain Shield &amp; Car Camera Lens Protector",
-    "type": "candidate",
-    "score": 63.65,
-    "price": 6.99,
-    "bsr": 16008,
-    "image_url": "https://m.media-amazon.com/images/I/71vJkxMxo8L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
     "walmart_url": null
   },
   {
@@ -20226,6 +20215,17 @@
     "bsr": 66511,
     "image_url": "https://m.media-amazon.com/images/I/71A+On3YN3L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLF2TWTV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHHWGJSC",
+    "title": "4Pcs Backup Camera Rain Shield Curved Black PVC Canopy,Reversing Camera Rain Cover,Adhesive-Backed Rear Guard,Waterproof Rear",
+    "type": "candidate",
+    "score": 61.15,
+    "price": 7.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71G3NTTOswL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHHWGJSC",
     "walmart_url": null
   },
   {
@@ -21227,6 +21227,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/610GFylAf9L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNDRR9R5",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ517PMY",
+    "title": "4pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Len",
+    "type": "candidate",
+    "score": 58.0,
+    "price": 6.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71EBS3z3NWL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ517PMY",
     "walmart_url": null
   },
   {
@@ -24571,17 +24582,6 @@
     "bsr": 634543,
     "image_url": "https://m.media-amazon.com/images/I/71LEcEU-9XL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRN1L2S",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ517PMY",
-    "title": "4pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Lens Hood Car Reversing Cover Black PVC Adhesive Weather Guard Rain",
-    "type": "candidate",
-    "score": 53.1,
-    "price": 6.99,
-    "bsr": 16833,
-    "image_url": "https://m.media-amazon.com/images/I/71EBS3z3NWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ517PMY",
     "walmart_url": null
   },
   {
@@ -33385,17 +33385,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNW8WJ16",
-    "title": "BOVGARDE 20A RV Shore Power Inlet Plug, 125V AC Port Plug 5-in-1 Adapter | 12AWG Heavy-Duty, 23.5″ Y-Split Extension Cord, Wa",
-    "type": "candidate",
-    "score": 46.5,
-    "price": 25.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/718IzgFDF7L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNW8WJ16",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HD7K2ZBQ",
     "title": "R001326BLK 12V Electric RV Awning Motor Compatible with Carefree Travel&#x27;r | R001326 Camper Awning Motor Drive Repair Assembly",
     "type": "candidate",
@@ -36418,6 +36407,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/616hveAS3ZL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4QPHMYR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNW8WJ16",
+    "title": "BOVGARDE 20A RV Shore Power Inlet Plug, 125V AC Port Plug 5-in-1 Adapter | 12AWG Heavy-Duty, 23.5″ Y-Split Extension Cord, Wa",
+    "type": "candidate",
+    "score": 43.75,
+    "price": 25.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/718IzgFDF7L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNW8WJ16",
     "walmart_url": null
   },
   {
@@ -41393,17 +41393,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJR84BR5",
-    "title": "Portable High Power Hand Crank Generator, Aluminum Survival Gear | Aviation Aluminum Build, Plasma Arc Igniter, FM/SW Radio &amp;",
-    "type": "candidate",
-    "score": 39.05,
-    "price": 32.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61h5Wf1fQHL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJR84BR5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHND4HRK",
     "title": "6 Sets 92102 RV Water Heater Drain Plug Replacement Kit, Drain Cap 1/2&quot; FPT",
     "type": "candidate",
@@ -42666,6 +42655,17 @@
     "bsr": 10466,
     "image_url": "https://m.media-amazon.com/images/I/51BL2ln-lBL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6YMJ22L",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJR84BR5",
+    "title": "Portable High Power Hand Crank Generator, Aluminum Survival Gear | Aviation Aluminum Build, Plasma Arc Igniter, FM/SW Radio &amp;",
+    "type": "candidate",
+    "score": 37.7,
+    "price": 32.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61h5Wf1fQHL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJR84BR5",
     "walmart_url": null
   },
   {
@@ -44946,6 +44946,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKTCSKLL",
+    "title": "Hehdbz 1 Pack 1-1/8&quot; Cabinet Locks with Key, RV Cam Lock for Drawer RV Door | Zinc alloy cam lock fits 3/4&quot; hole &amp; panels up",
+    "type": "candidate",
+    "score": 34.25,
+    "price": 8.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61mTZdKySlL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKTCSKLL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HB9YVN33",
     "title": "RV Screen Door Lock Handle Replacement, Right Hand",
     "type": "candidate",
@@ -45295,17 +45306,6 @@
     "bsr": 608224,
     "image_url": "https://m.media-amazon.com/images/I/71vnCEmm0eL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC7CCB7S",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK193CH1",
-    "title": "50A RV Replacement Twist-Lock Female Connector, SS2-50R Locking Female Plug | for RV/Marine/Generator/Home Use, 125/250V, 45°",
-    "type": "candidate",
-    "score": 33.75,
-    "price": 26.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71mIO+ilF3L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK193CH1",
     "walmart_url": null
   },
   {
@@ -45955,6 +45955,17 @@
     "bsr": 674410,
     "image_url": "https://m.media-amazon.com/images/I/81lNnARV1dL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ2RP765",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HK193CH1",
+    "title": "50A RV Replacement Twist-Lock Female Connector, SS2-50R Locking Female Plug | for RV/Marine/Generator/Home Use, 125/250V, 45°",
+    "type": "candidate",
+    "score": 32.75,
+    "price": 26.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71mIO+ilF3L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK193CH1",
     "walmart_url": null
   },
   {
@@ -49684,17 +49695,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/41o4QUOy7rL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H5BCCS29",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKTCSKLL",
-    "title": "Hehdbz 1 Pack 1-1/8&quot; Cabinet Locks with Key, RV Cam Lock for Drawer RV Door | Zinc alloy cam lock fits 3/4&quot; hole &amp; panels up",
-    "type": "candidate",
-    "score": 25.75,
-    "price": 8.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61mTZdKySlL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKTCSKLL",
     "walmart_url": null
   },
   {
