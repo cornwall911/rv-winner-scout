@@ -1144,17 +1144,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJNCF1J",
-    "title": "1296P HD Easy Install Truck Wireless Backup Camera - No Wiring &amp; Drilling",
-    "type": "winner",
-    "score": 86.2,
-    "price": 129.99,
-    "bsr": 7327,
-    "image_url": "https://m.media-amazon.com/images/I/71HzGNDVcRL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJNCF1J",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMJ5B4GM",
     "title": "YEOIZO Solar Magnetic Wireless Backup Camera for Trailer, Gooseneck Hitch | Easy Install, No Drilling/Wiring, WiFi Rear View",
     "type": "winner",
@@ -2079,17 +2068,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ6YVG6L",
-    "title": "RV Insulated Door Cover, Magnetic Thermal Curtain, 33 x 80 Inch",
-    "type": "winner",
-    "score": 82.75,
-    "price": 37.49,
-    "bsr": 22186,
-    "image_url": "https://m.media-amazon.com/images/I/71cH86Uj-JL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ6YVG6L",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB4NXXZ3",
     "title": "Treeligo 12V Truck Air Conditioner, Mini Split AC Unit, 8000 BTU Fast Cooling DC Air Conditioner for Semi Truck, Camper, Cons",
     "type": "winner",
@@ -2321,17 +2299,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HD6GN86Q",
-    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
-    "type": "winner",
-    "score": 82.35,
-    "price": 399.98,
-    "bsr": 5541,
-    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJDBKJWL",
     "title": "Anker SOLIX S2000 Portable Power Station with Car Charging Cable",
     "type": "winner",
@@ -2439,6 +2406,17 @@
     "bsr": 2555,
     "image_url": "https://m.media-amazon.com/images/I/71padaLrgjL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZLLJ9PF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ6YVG6L",
+    "title": "RV Insulated Door Cover, Magnetic Thermal Curtain, 33 x 80 Inch",
+    "type": "winner",
+    "score": 82.0,
+    "price": 37.49,
+    "bsr": 20932,
+    "image_url": "https://m.media-amazon.com/images/I/71cH86Uj-JL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ6YVG6L",
     "walmart_url": null
   },
   {
@@ -2794,6 +2772,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJNCF1J",
+    "title": "1296P HD Easy Install Truck Wireless Backup Camera - No Wiring &amp; Drilling",
+    "type": "winner",
+    "score": 81.4,
+    "price": 129.99,
+    "bsr": 8578,
+    "image_url": "https://m.media-amazon.com/images/I/71HzGNDVcRL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJNCF1J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HNSNM6DP",
     "title": "EF ECOFLOW RIVER 520 Gen4 Portable Power Station, 512Wh LFP, 1000W X-Boost | 50-Min AC Charge to 80%, &lt;10 ms UPS, 6 Outputs,",
     "type": "winner",
@@ -2879,17 +2868,6 @@
     "bsr": 6285,
     "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKG2HTG8",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF4JKGMC",
-    "title": "Jackery Solar Generator 1000 Plus v2 200W Solar Panel",
-    "type": "winner",
-    "score": 81.25,
-    "price": 949.0,
-    "bsr": 12457,
-    "image_url": "https://m.media-amazon.com/images/I/61MICgKkURL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF4JKGMC",
     "walmart_url": null
   },
   {
@@ -5016,17 +4994,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC6RZBXL",
-    "title": "AP1000 1800W Portable Power Station with 200W Solar Panel",
-    "type": "should_test",
-    "score": 76.25,
-    "price": 659.99,
-    "bsr": 13947,
-    "image_url": "https://m.media-amazon.com/images/I/81E+vmbIRJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC6RZBXL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYVSHS5R",
     "title": "PAULINN RV Screen Door Protector for Dogs, Adjusts from 16.5 to 30.5 inch, Adjustable Camper Screen Door Guard w/Screw Mount,",
     "type": "should_test",
@@ -5145,6 +5112,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71xQKQrwUmL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H83DJHFD",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF4JKGMC",
+    "title": "Jackery Solar Generator 1000 Plus v2 200W Solar Panel",
+    "type": "should_test",
+    "score": 75.9,
+    "price": 949.0,
+    "bsr": 8967,
+    "image_url": "https://m.media-amazon.com/images/I/61MICgKkURL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF4JKGMC",
     "walmart_url": null
   },
   {
@@ -5588,6 +5566,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HD6GN86Q",
+    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
+    "type": "should_test",
+    "score": 75.0,
+    "price": 399.98,
+    "bsr": 4765,
+    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HNSDT43F",
     "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
     "type": "should_test",
@@ -5596,17 +5585,6 @@
     "bsr": 2968,
     "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMJ527CS",
-    "title": "BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator",
-    "type": "should_test",
-    "score": 75.0,
-    "price": 259.99,
-    "bsr": 4626,
-    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
     "walmart_url": null
   },
   {
@@ -6105,6 +6083,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC6RZBXL",
+    "title": "AP1000 1800W Portable Power Station with 200W Solar Panel",
+    "type": "should_test",
+    "score": 73.5,
+    "price": 659.99,
+    "bsr": 11077,
+    "image_url": "https://m.media-amazon.com/images/I/81E+vmbIRJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC6RZBXL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HN5NRFL7",
     "title": "RV Skirting for Winter - Heavy Duty Insulated Camper Skirt for Travel Trailer,5th Wheel,Motorhome &amp; Class A/B/C, Windproof Waterproof Snowproof Bottom Cover with Lock Cable (3.2ft High, 50ft Length)",
     "type": "should_test",
@@ -6135,6 +6124,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Gv0SBCFRL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2M6D97S",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMJ527CS",
+    "title": "BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator",
+    "type": "should_test",
+    "score": 73.3,
+    "price": 259.99,
+    "bsr": 4996,
+    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
     "walmart_url": null
   },
   {
@@ -6531,17 +6531,6 @@
     "bsr": 122144,
     "image_url": "https://m.media-amazon.com/images/I/71bwYlUwdoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9X1WZYZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HR1K3G9W",
-    "title": "Jackery Explorer 300 Plus Portable Power Station, 288Wh Capacity, 300W (600W Surge) AC Output, 120V LiFePO4 Solar Generator (",
-    "type": "should_test",
-    "score": 72.25,
-    "price": 159.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81GxI5JUcdL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HR1K3G9W",
     "walmart_url": null
   },
   {
@@ -7590,17 +7579,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGF44YWX",
-    "title": "LUHLEE 218 LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
-    "type": "should_test",
-    "score": 69.5,
-    "price": 49.99,
-    "bsr": 6221,
-    "image_url": "https://m.media-amazon.com/images/I/911x20YVNEL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF44YWX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGK6GDV9",
     "title": "Rechargeable Motion Sensor RV Lights, Magnetic Light Bars with Dual-Sided White &amp; RGB Lighting for Steps and Entryways, 2-Pac",
     "type": "should_test",
@@ -8514,6 +8492,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0FH2RJJF6",
+    "title": "Propane Refill Adapter,Propane Refill Adapter for 1 lb. Tanks, with Pressure Gauge &amp; Valve, Heavy-Duty Brass 90° Elbow, QCC1/Type1 Connector, Fill Refillable Propane Cylinder 1Ib From 20 lb Tank.",
+    "type": "should_test",
+    "score": 67.75,
+    "price": 17.99,
+    "bsr": 10545,
+    "image_url": "https://m.media-amazon.com/images/I/71cCLms-+lL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0FH2RJJF6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2D554GK",
     "title": "1LB Propane Tank Storage Bag with Small Bag for Refillable Propane Tanks",
     "type": "should_test",
@@ -8731,6 +8720,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61q+PbhJW5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN2X8TRN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HR1K3G9W",
+    "title": "Jackery Explorer 300 Plus Portable Power Station, 288Wh Capacity, 300W (600W Surge) AC Output, 120V LiFePO4 Solar Generator (Renewed)",
+    "type": "should_test",
+    "score": 67.3,
+    "price": 159.0,
+    "bsr": 17787,
+    "image_url": "https://m.media-amazon.com/images/I/81GxI5JUcdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HR1K3G9W",
     "walmart_url": null
   },
   {
@@ -10546,17 +10546,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71f4-05GwIL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H876DCPV",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0FH2RJJF6",
-    "title": "Propane Refill Adapter,Propane Refill Adapter for 1 lb. Tanks, with Pressure Gauge &amp; Valve, Heavy-Duty Brass 90° Elbow, QCC1/Type1 Connector, Fill Refillable Propane Cylinder 1Ib From 20 lb Tank.",
-    "type": "should_test",
-    "score": 64.35,
-    "price": 17.99,
-    "bsr": 10171,
-    "image_url": "https://m.media-amazon.com/images/I/71cCLms-+lL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0FH2RJJF6",
     "walmart_url": null
   },
   {
@@ -12977,6 +12966,17 @@
     "bsr": 296077,
     "image_url": "https://m.media-amazon.com/images/I/71zfmaZkYFL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKNYHT7L",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGKY6SXM",
+    "title": "Adjustable Trailer Hitch for 2&quot; Receiver, Heavy Duty 6&quot; Drop Tow Hitch",
+    "type": "should_test",
+    "score": 62.0,
+    "price": 109.99,
+    "bsr": 11399,
+    "image_url": "https://m.media-amazon.com/images/I/61AFT1Tsg7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKY6SXM",
     "walmart_url": null
   },
   {
@@ -19327,6 +19327,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJZSDJZP",
+    "title": "EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output",
+    "type": "should_test",
+    "score": 47.9,
+    "price": 2399.0,
+    "bsr": 6817,
+    "image_url": "https://m.media-amazon.com/images/I/61cmA0DYmzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJZSDJZP",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHD29W7R",
     "title": "2-in-1\nRV\nUniversal\nDetector,\nWhite",
     "type": "should_test",
@@ -19335,17 +19346,6 @@
     "bsr": 29909,
     "image_url": "https://m.media-amazon.com/images/I/61cKigzCHWL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHD29W7R",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJZSDJZP",
-    "title": "EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output",
-    "type": "should_test",
-    "score": 47.15,
-    "price": 2399.0,
-    "bsr": 7645,
-    "image_url": "https://m.media-amazon.com/images/I/61cmA0DYmzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJZSDJZP",
     "walmart_url": null
   },
   {
@@ -19525,6 +19525,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJPH219",
+    "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Camera Rain Shield",
+    "type": "candidate",
+    "score": 65.45,
+    "price": 6.99,
+    "bsr": 9637,
+    "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HK326Z24",
     "title": "Backup Camera Rain Shield,Rear View Camera Rain Shield-Waterproof PVC | Rear Camera Rain Guard-Curved Black PVC Canopy,Adhesi",
     "type": "candidate",
@@ -19544,17 +19555,6 @@
     "bsr": 54156,
     "image_url": "https://m.media-amazon.com/images/I/71WBPTJ4BQL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9NVQNXM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKJPH219",
-    "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Camera Rain Shield",
-    "type": "candidate",
-    "score": 65.05,
-    "price": 6.99,
-    "bsr": 9960,
-    "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
     "walmart_url": null
   },
   {
@@ -19962,6 +19962,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71WDIe0i6-L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H4FCSV61",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGF44YWX",
+    "title": "LUHLEE 218 LED Magnetic Solar Lights Outdoor, RV Solar Lights Motion Sensor",
+    "type": "candidate",
+    "score": 62.6,
+    "price": 49.99,
+    "bsr": 6630,
+    "image_url": "https://m.media-amazon.com/images/I/911x20YVNEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF44YWX",
     "walmart_url": null
   },
   {
@@ -22495,17 +22506,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGKY6SXM",
-    "title": "Adjustable Trailer Hitch for 2&quot; Receiver, Heavy Duty 6&quot; Drop Tow Hitch",
-    "type": "candidate",
-    "score": 55.25,
-    "price": 109.99,
-    "bsr": 12966,
-    "image_url": "https://m.media-amazon.com/images/I/61AFT1Tsg7L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKY6SXM",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HB352WN4",
     "title": "Heavy Duty RV Roof Cover Waterproof 3000PA Camper Roof Protector for Travel Trailer &amp; Pop-Up Camper, Reinforced Trailer Top C",
     "type": "candidate",
@@ -22602,17 +22602,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/917L71KdezL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0FP2Z9S94",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHLX4QB1",
-    "title": "1000W Power Inverter 12V to 110V/120V，Power Inverters for Vehicles",
-    "type": "candidate",
-    "score": 55.0,
-    "price": 66.99,
-    "bsr": 9526,
-    "image_url": "https://m.media-amazon.com/images/I/81oO-mSlP6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHLX4QB1",
     "walmart_url": null
   },
   {
@@ -22965,17 +22954,6 @@
     "bsr": 11911,
     "image_url": "https://m.media-amazon.com/images/I/81ov2cym3TL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ697NJ6",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0GF27BWJ6",
-    "title": "AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black",
-    "type": "candidate",
-    "score": 54.9,
-    "price": 31.99,
-    "bsr": 6065,
-    "image_url": "https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GF27BWJ6",
     "walmart_url": null
   },
   {
@@ -23903,17 +23881,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HL8CD5KF",
-    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
-    "type": "candidate",
-    "score": 53.75,
-    "price": 7.99,
-    "bsr": 8400,
-    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNMWNS9Q",
     "title": "4Pack Heavy Duty Suction Cup Hooks for RV Camping Boat Awning Tie Down | Tarp Clips &amp; S Hooks, Strong Grip Tie Down Accessori",
     "type": "candidate",
@@ -24541,6 +24508,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HL8CD5KF",
+    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
+    "type": "candidate",
+    "score": 53.15,
+    "price": 7.99,
+    "bsr": 6942,
+    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HP9MK4TR",
     "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable",
     "type": "candidate",
@@ -25022,6 +25000,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71IrKi-1DNL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HM7T1DXG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0GF27BWJ6",
+    "title": "AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black",
+    "type": "candidate",
+    "score": 52.65,
+    "price": 31.99,
+    "bsr": 6116,
+    "image_url": "https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GF27BWJ6",
     "walmart_url": null
   },
   {
@@ -26389,6 +26378,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ5Q2R79",
+    "title": "600D Heavy-Duty RV Roof Cover for 37-40ft Travel Trailer Motorhome Camper",
+    "type": "candidate",
+    "score": 51.5,
+    "price": 119.55,
+    "bsr": 20462,
+    "image_url": "https://m.media-amazon.com/images/I/71GHcvZbAML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ5Q2R79",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHSC7N3R",
     "title": "Backup Camera Rain Hood Cover，Waterproof Rear View Camera Rain Shield Cover | Rear View Rearview Camera Rain Guard ，Curved Bl",
     "type": "candidate",
@@ -26650,6 +26650,17 @@
     "bsr": 18581,
     "image_url": "https://m.media-amazon.com/images/I/81Cv4oaIc2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHG5NDM6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HHLX4QB1",
+    "title": "1000W Power Inverter 12V to 110V/120V，Power Inverters for Vehicles",
+    "type": "candidate",
+    "score": 51.1,
+    "price": 66.99,
+    "bsr": 11159,
+    "image_url": "https://m.media-amazon.com/images/I/81oO-mSlP6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHLX4QB1",
     "walmart_url": null
   },
   {
@@ -27332,17 +27343,6 @@
     "bsr": 156916,
     "image_url": "https://m.media-amazon.com/images/I/81vwoTwVleL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HR9736GM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ5Q2R79",
-    "title": "600D Heavy-Duty RV Roof Cover for 37-40ft Travel Trailer Motorhome Camper",
-    "type": "candidate",
-    "score": 50.5,
-    "price": 119.55,
-    "bsr": 18212,
-    "image_url": "https://m.media-amazon.com/images/I/71GHcvZbAML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ5Q2R79",
     "walmart_url": null
   },
   {
@@ -33995,7 +33995,7 @@
     "type": "candidate",
     "score": 46.0,
     "price": 8.97,
-    "bsr": 12152,
+    "bsr": 11674,
     "image_url": "https://m.media-amazon.com/images/I/71OB-RGky2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDZB64ZX",
     "walmart_url": null
@@ -39292,6 +39292,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H6FJXGWF",
+    "title": "12PCS Tarp Clips, Heavy Duty Lock Grip Tarp Clamps, Plastic Grip Clips",
+    "type": "candidate",
+    "score": 41.25,
+    "price": 5.99,
+    "bsr": 8278,
+    "image_url": "https://m.media-amazon.com/images/I/71fX1kvOLkL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6FJXGWF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMCM82T5",
     "title": "LULLYY *12 VOLT RV LED DREAM LIGHTING LED WHITE 4 1/2&quot; ROUND",
     "type": "candidate",
@@ -40887,17 +40898,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H6FJXGWF",
-    "title": "12PCS Tarp Clips, Heavy Duty Lock Grip Tarp Clamps, Plastic Grip Clips",
-    "type": "candidate",
-    "score": 39.75,
-    "price": 5.99,
-    "bsr": 10051,
-    "image_url": "https://m.media-amazon.com/images/I/71fX1kvOLkL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H6FJXGWF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLRBFYC6",
     "title": "RecPro XTRM PLY RV Roof Seam Tape 3&quot; x 90&#x27;",
     "type": "candidate",
@@ -42006,6 +42006,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Edpmd-8aL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCDM95H",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H6YLDP7T",
+    "title": "RV King Sheet Set, 72&quot; x 80&quot; - RV King Size Sheets - Light Grey",
+    "type": "candidate",
+    "score": 38.5,
+    "price": 39.99,
+    "bsr": 6509,
+    "image_url": "https://m.media-amazon.com/images/I/51Rlapiyp0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6YLDP7T",
     "walmart_url": null
   },
   {
@@ -46915,6 +46926,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HL3ZQ6V9",
+    "title": "VEVOR Pintle Hook, 2 in Ball 20000 lbs Max. Towing Capacity Pintle Hitch",
+    "type": "candidate",
+    "score": 31.5,
+    "price": 65.02,
+    "bsr": 20477,
+    "image_url": "https://m.media-amazon.com/images/I/71wvWcuARKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL3ZQ6V9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHCZ4V6B",
     "title": "Drive Shaft Head Pin for Lippert Solera Regal, Replaces LC93FR",
     "type": "candidate",
@@ -47363,17 +47385,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/51v+4-jVs1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H93XDY3X",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HL3ZQ6V9",
-    "title": "VEVOR Pintle Hook, 2 in Ball 20000 lbs Max. Towing Capacity Pintle Hitch",
-    "type": "candidate",
-    "score": 30.75,
-    "price": 88.11,
-    "bsr": 17217,
-    "image_url": "https://m.media-amazon.com/images/I/71wvWcuARKL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL3ZQ6V9",
     "walmart_url": null
   },
   {
@@ -49291,6 +49302,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HD5TZ3S2",
+    "title": "FL3Z-19G490-D Rear View Backup Camera Fit for Ford F150 2015-17 Lobo 18-19",
+    "type": "candidate",
+    "score": 26.25,
+    "price": 26.59,
+    "bsr": 13986,
+    "image_url": "https://m.media-amazon.com/images/I/71x2csjTdZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD5TZ3S2",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4Q7MYGS",
     "title": "10 Pack RV Refrigerator Clips Latch Replacement, 37.5 * 14.2mm, Black | Compatible with Norcold 617772 Vent Door Latch, 1/2-i",
     "type": "candidate",
@@ -50014,17 +50036,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jiddx8jQL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6Q1ZWN2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HD5TZ3S2",
-    "title": "FL3Z-19G490-D Rear View Backup Camera Fit for Ford F150 2015-17 Lobo 18-19",
-    "type": "candidate",
-    "score": 23.75,
-    "price": 24.99,
-    "bsr": 12929,
-    "image_url": "https://m.media-amazon.com/images/I/71x2csjTdZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD5TZ3S2",
     "walmart_url": null
   },
   {
