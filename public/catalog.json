@@ -671,17 +671,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKJP6P2C",
-    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
-    "type": "winner",
-    "score": 89.2,
-    "price": 215.99,
-    "bsr": 32052,
-    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ5TJ2R8",
     "title": "Diesel Heater 8KW, 12V/24V/110V All-in-One 10L Portable Diesel Air Heater with LCD Screen&amp; Remote Control, Suitable for Garage Car Camper RV Truck Shop Boat",
     "type": "winner",
@@ -1364,6 +1353,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJP6P2C",
+    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
+    "type": "winner",
+    "score": 84.5,
+    "price": 239.99,
+    "bsr": 23456,
+    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HK78CJLJ",
     "title": "12V RV Air Conditioner, DC RV AC Unit 11,000 BTU Cooling and 3,500 BTU Heating, 12V AC Unit with Heat, Rooftop Camper Air Conditioner for RVs, Vans, Trucks, Trailers, Boats",
     "type": "winner",
@@ -1449,6 +1449,17 @@
     "bsr": 546812,
     "image_url": "https://m.media-amazon.com/images/I/71nZKarNj5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFL3Q925",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMQTWMT6",
+    "title": "AUTO-VOX Solar Backup Camera Wireless, 1 Minute Easy Install, 6&quot; Monitor",
+    "type": "winner",
+    "score": 84.25,
+    "price": 127.49,
+    "bsr": 15878,
+    "image_url": "https://m.media-amazon.com/images/I/81CXscJEfXL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMQTWMT6",
     "walmart_url": null
   },
   {
@@ -2516,17 +2527,6 @@
     "bsr": 54694,
     "image_url": "https://m.media-amazon.com/images/I/61bCs3RnBOL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFQTW531",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMQTWMT6",
-    "title": "AUTO-VOX Solar Backup Camera Wireless, 1 Minute Easy Install, 6&quot; Monitor",
-    "type": "winner",
-    "score": 81.8,
-    "price": 127.49,
-    "bsr": 17141,
-    "image_url": "https://m.media-amazon.com/images/I/81CXscJEfXL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMQTWMT6",
     "walmart_url": null
   },
   {
@@ -3737,17 +3737,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51NPuvvr-UL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHPPTKJK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H8YK61ZQ",
-    "title": "Starlink Mini Cable Retractable 16.4FT, 18AWG Starlink Mini Power Cable",
-    "type": "should_test",
-    "score": 79.25,
-    "price": 29.99,
-    "bsr": 29117,
-    "image_url": "https://m.media-amazon.com/images/I/712f5e8rOSL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H8YK61ZQ",
     "walmart_url": null
   },
   {
@@ -5134,6 +5123,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71QREOAePBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPMWSNN9",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H8YK61ZQ",
+    "title": "Starlink Mini Cable Retractable 16.4FT, 18AWG Starlink Mini Power Cable",
+    "type": "should_test",
+    "score": 75.95,
+    "price": 29.99,
+    "bsr": 25107,
+    "image_url": "https://m.media-amazon.com/images/I/712f5e8rOSL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H8YK61ZQ",
     "walmart_url": null
   },
   {
@@ -49780,7 +49780,7 @@
     "type": "candidate",
     "score": 25.5,
     "price": 139.99,
-    "bsr": 18566,
+    "bsr": 24925,
     "image_url": "https://m.media-amazon.com/images/I/81YZMCPNuGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLKGHTWY",
     "walmart_url": null
