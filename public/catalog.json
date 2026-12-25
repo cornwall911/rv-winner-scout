@@ -2447,7 +2447,7 @@
     "type": "winner",
     "score": 82.0,
     "price": 37.49,
-    "bsr": 20932,
+    "bsr": 19166,
     "image_url": "https://m.media-amazon.com/images/I/71cH86Uj-JL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ6YVG6L",
     "walmart_url": null
@@ -6424,17 +6424,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ52TG3B",
-    "title": "RV Insulated Door Cover, Magnetic Thermal Door Curtain, Black",
-    "type": "should_test",
-    "score": 72.5,
-    "price": 38.99,
-    "bsr": 34397,
-    "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN1MNNH3",
     "title": "EF EcoFlow TITAN 5000 Power Station, 5017Wh LFP, 7200W120V/240V AC Output",
     "type": "should_test",
@@ -8764,6 +8753,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71JuadLz7wL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKT3K7H8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ52TG3B",
+    "title": "RV Insulated Door Cover, Magnetic Thermal Door Curtain, Black",
+    "type": "should_test",
+    "score": 67.4,
+    "price": 38.99,
+    "bsr": 16379,
+    "image_url": "https://m.media-amazon.com/images/I/61ZpY883DvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ52TG3B",
     "walmart_url": null
   },
   {
@@ -19932,6 +19932,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H7C349DW",
+    "title": "368 LED Magnetic Solar Lights Outdoor Waterproof with Motion Sensor",
+    "type": "candidate",
+    "score": 62.95,
+    "price": 25.64,
+    "bsr": 16572,
+    "image_url": "https://m.media-amazon.com/images/I/71v2MkvC6BL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H7C349DW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJV18ZVT",
     "title": "2 Pcs Backup Camera Rain Cover 2 Lens Protectors, Rear View Shield for Car",
     "type": "candidate",
@@ -20391,17 +20402,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rXeFbvm5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HK48HY9F",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H7C349DW",
-    "title": "368 LED Magnetic Solar Lights Outdoor Waterproof with Motion Sensor",
-    "type": "candidate",
-    "score": 60.8,
-    "price": 25.64,
-    "bsr": 13313,
-    "image_url": "https://m.media-amazon.com/images/I/71v2MkvC6BL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H7C349DW",
     "walmart_url": null
   },
   {
@@ -39963,6 +39963,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNX3H851",
+    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
+    "type": "candidate",
+    "score": 40.75,
+    "price": 64.99,
+    "bsr": 3382832,
+    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCSYQX47",
     "title": "RV Plumbing Vent Caps, Installation Tools, 2PCS",
     "type": "candidate",
@@ -42402,17 +42413,6 @@
     "bsr": 504625,
     "image_url": "https://m.media-amazon.com/images/I/61QlJLYjruL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMGHRPLZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNX3H851",
-    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
-    "type": "candidate",
-    "score": 38.0,
-    "price": 64.99,
-    "bsr": 3310090,
-    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
     "walmart_url": null
   },
   {
@@ -51210,7 +51210,7 @@
     "type": "candidate",
     "score": 16.75,
     "price": 26.88,
-    "bsr": 149300,
+    "bsr": 155720,
     "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
     "walmart_url": null
