@@ -1166,17 +1166,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCT3PC3K",
-    "title": "5kW Diesel Air Heater, 12V/24V Split Parking Heater with Dual Brushless Motors, Low-Noise and Fuel-Efficient Heating, 10L Fuel Tank, Remote Control for Semi Trucks, RVs and Camper Vans",
-    "type": "winner",
-    "score": 86.0,
-    "price": 159.99,
-    "bsr": 310816,
-    "image_url": "https://m.media-amazon.com/images/I/51lKz5qMyIL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCT3PC3K",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC3J97LL",
     "title": "AUTOXBERT Solar RV Vent Fan - White | No-Wire Solar Powered Roof Vent for Camper, Quiet Odor Moisture Removal, 7&quot; Heavy-Duty Low-Profile Design",
     "type": "winner",
@@ -2164,6 +2153,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+d7C4fWRL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBQ3KKKS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCT3PC3K",
+    "title": "5kW Diesel Heater, 12V/24V Parking Heater with Dual Brushless Motors, Low-Noise and Fuel-Efficient Heating, 10L Fuel Tank, Remote Control for Semi Trucks, RVs and Camper Vans",
+    "type": "winner",
+    "score": 82.5,
+    "price": 149.99,
+    "bsr": 436471,
+    "image_url": "https://m.media-amazon.com/images/I/619Kl28zZJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCT3PC3K",
     "walmart_url": null
   },
   {
@@ -3305,7 +3305,7 @@
     "type": "winner",
     "score": 80.25,
     "price": 359.99,
-    "bsr": 318948,
+    "bsr": 433746,
     "image_url": "https://m.media-amazon.com/images/I/71QVYiGXDoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC5SLZHZ",
     "walmart_url": null
@@ -8602,6 +8602,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HN3545ZC",
+    "title": "Furrion Chill Cube 15K RV AC Heat Pump, White - FACR15LPVS-PS-AM",
+    "type": "should_test",
+    "score": 67.75,
+    "price": 1699.0,
+    "bsr": 355425,
+    "image_url": "https://m.media-amazon.com/images/I/61MW6GLbPTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN3545ZC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2D554GK",
     "title": "1LB Propane Tank Storage Bag with Small Bag for Refillable Propane Tanks",
     "type": "should_test",
@@ -8698,17 +8709,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71NlDm1I-NL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6PK5QWC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HN3545ZC",
-    "title": "Furrion Chill Cube 15K RV AC Heat Pump, White - FACR15LPVS-PS-AM",
-    "type": "should_test",
-    "score": 67.5,
-    "price": 1699.0,
-    "bsr": 445196,
-    "image_url": "https://m.media-amazon.com/images/I/61MW6GLbPTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN3545ZC",
     "walmart_url": null
   },
   {
@@ -9094,6 +9094,17 @@
     "bsr": 9974,
     "image_url": "https://m.media-amazon.com/images/I/61NMEoU27KL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKJPH219",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HTCCY1CH",
+    "title": "Furrion Chill Cube RV AC Air Distribution Box with Remote - FACT11QV3-PS-AM",
+    "type": "should_test",
+    "score": 66.8,
+    "price": 199.95,
+    "bsr": 360763,
+    "image_url": "https://m.media-amazon.com/images/I/71NaeZgMtqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HTCCY1CH",
     "walmart_url": null
   },
   {
@@ -9622,6 +9633,17 @@
     "bsr": 390272,
     "image_url": "https://m.media-amazon.com/images/I/71s2ZIuqh1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H865F9VC",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRKYX1C3",
+    "title": "Furrion Chill Cube 18K Non-Ducted White Variable Speed RV Rooftop Air Conditioner with Heat Pump, High EER, Low-Profile ADB, Turbo Cooling, Battery Saver Mode - FACR18HEPA-PS-AM",
+    "type": "should_test",
+    "score": 66.0,
+    "price": 1349.0,
+    "bsr": 391414,
+    "image_url": "https://m.media-amazon.com/images/I/613U4nQM7pL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRKYX1C3",
     "walmart_url": null
   },
   {
@@ -11286,6 +11308,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCL9MBV4",
+    "title": "RV Side Vent Fan,Dual Motor Quiet Exhaust (White)",
+    "type": "should_test",
+    "score": 63.5,
+    "price": 21.97,
+    "bsr": 395987,
+    "image_url": "https://m.media-amazon.com/images/I/51Syg3gLEoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCL9MBV4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCL2N5JH",
     "title": "Apexlife 2 Piece RV Couch Covers for Jackknife Sofa Bed, Brown | 2-Piece Set Stretchable Jackknife Sofa Cover Fits Most Campe",
     "type": "should_test",
@@ -12738,6 +12771,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPJH2WQ1",
+    "title": "3 Inch Diesel Heater Hose Kit, Two 16FT Ducts, for RVs, Trucks &amp; Campers",
+    "type": "should_test",
+    "score": 62.25,
+    "price": 44.99,
+    "bsr": 48410,
+    "image_url": "https://m.media-amazon.com/images/I/81dLoVZg6IL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPJH2WQ1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HBBGTJ7L",
     "title": "Heavy-Duty RV I-Beam Mount Stabilizer, 17&quot;-35&quot; Adjustable Camper Jack | Carbon Steel, 4mm Thickened I-Beam, 10-Position, Ratc",
     "type": "should_test",
@@ -13087,17 +13131,6 @@
     "bsr": 115182,
     "image_url": "https://m.media-amazon.com/images/I/71tyVKHSWEL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGY3VFMM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCL9MBV4",
-    "title": "RV Side Vent Fan,Dual Motor Quiet Exhaust (White) | High Strength ABS Plastic,White,Dual Motor 12V Exhaust Fan Quiet,Waterpro",
-    "type": "should_test",
-    "score": 61.8,
-    "price": 21.97,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Syg3gLEoL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCL9MBV4",
     "walmart_url": null
   },
   {
@@ -14088,6 +14121,17 @@
     "bsr": 309279,
     "image_url": "https://m.media-amazon.com/images/I/61GqZJM9A4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ6MWNMW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HG55RY2L",
+    "title": "RV AC Duct Connector Fit for Dometic Brisk II, Blizzard NXT, FreshJet 3",
+    "type": "should_test",
+    "score": 60.55,
+    "price": 75.89,
+    "bsr": 403090,
+    "image_url": "https://m.media-amazon.com/images/I/61F6OoJYLCL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG55RY2L",
     "walmart_url": null
   },
   {
@@ -18202,17 +18246,6 @@
     "bsr": 74321,
     "image_url": "https://m.media-amazon.com/images/I/617XC060vtL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRK2YWPQ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMCBFX4Z",
-    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Yellow",
-    "type": "should_test",
-    "score": 54.7,
-    "price": 149.99,
-    "bsr": 292175,
-    "image_url": "https://m.media-amazon.com/images/I/61VJCN7-vlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMCBFX4Z",
     "walmart_url": null
   },
   {
@@ -26796,6 +26829,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJNGCGHZ",
+    "title": "RV Vent Fan 12V, 25W Quiet Side Exhaust for Camper, Black",
+    "type": "candidate",
+    "score": 51.25,
+    "price": 16.54,
+    "bsr": 413947,
+    "image_url": "https://m.media-amazon.com/images/I/41Ej-M9BVuL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJNGCGHZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HRZBLTSV",
     "title": "MILBOPAX Trailer Door Lock – Keyed Alike Puck Locks for Trailers, Vans &amp; Sheds, Push-to-Lock Mechanism, Hidden Shackle Design",
     "type": "candidate",
@@ -28223,6 +28267,17 @@
     "bsr": 139053,
     "image_url": "https://m.media-amazon.com/images/I/61BjwkIfAOL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCCQKV1",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMCBFX4Z",
+    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Yellow",
+    "type": "candidate",
+    "score": 50.05,
+    "price": 149.99,
+    "bsr": 349545,
+    "image_url": "https://m.media-amazon.com/images/I/61VJCN7-vlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCBFX4Z",
     "walmart_url": null
   },
   {
@@ -29741,17 +29796,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71o-cJHjlFL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6Q2R76Z",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG55RY2L",
-    "title": "RV AC Duct Connector Fit for Dometic Brisk II, Blizzard NXT, FreshJet 3 | Flexible hoses, 14 x 14 in opening, sealed foam gas",
-    "type": "candidate",
-    "score": 49.0,
-    "price": 75.89,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61F6OoJYLCL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG55RY2L",
     "walmart_url": null
   },
   {
@@ -41756,6 +41800,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJGZTVWK",
+    "title": "2&quot;x10&quot; Magnetic Vent Cover, Aluminum RV Floor Heater Vent Cover with Screws &amp; Cleaning Brush, Insert RV Floor Register, Undampered Duct, 6 X Built-in Magnets, Durable RV &amp; Camper Accessories",
+    "type": "candidate",
+    "score": 39.0,
+    "price": 13.96,
+    "bsr": 376247,
+    "image_url": "https://m.media-amazon.com/images/I/51FNHewLLFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJGZTVWK",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H45T5BBJ",
     "title": "LandCamp ProCamp RV Waste Valve T-Handle | Cable-Actuated Grey Tank Pull | Cable-actuated replacement waste valve T-handle, g",
     "type": "candidate",
@@ -41940,17 +41995,6 @@
     "bsr": 170877,
     "image_url": "https://m.media-amazon.com/images/I/813r2ZdvfvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKWF55WH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ1QKKP5",
-    "title": "12V Flame Sensor Fit for Aqua-HOT Hydro-HOT Webasto Burner Heater Heads",
-    "type": "candidate",
-    "score": 38.75,
-    "price": 41.99,
-    "bsr": 307689,
-    "image_url": "https://m.media-amazon.com/images/I/51dejhXLXzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ1QKKP5",
     "walmart_url": null
   },
   {
@@ -42614,6 +42658,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMQS57Q9",
+    "title": "8430-386 8430-6334 Cool Only Control Box RV AC Camper Air Conditioner For Airxel",
+    "type": "candidate",
+    "score": 38.0,
+    "price": 99.99,
+    "bsr": 407753,
+    "image_url": "https://m.media-amazon.com/images/I/519oPSyQuFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMQS57Q9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H95GB72V",
     "title": "RecPro RV Extendable Adhesive Pressure Roller with Handle",
     "type": "candidate",
@@ -42754,6 +42809,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61ZT408L3+L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFX6SGZD",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ1QKKP5",
+    "title": "12V Flame Sensor Fit for Aqua-HOT Hydro-HOT Webasto Burner Heater Heads",
+    "type": "candidate",
+    "score": 37.5,
+    "price": 41.99,
+    "bsr": 416151,
+    "image_url": "https://m.media-amazon.com/images/I/51dejhXLXzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ1QKKP5",
     "walmart_url": null
   },
   {
@@ -46024,17 +46090,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMQS57Q9",
-    "title": "8430-386 8430-6334 Cool Only Control Box RV AC Camper Air Conditioner For Airxel",
-    "type": "candidate",
-    "score": 33.0,
-    "price": 99.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/519oPSyQuFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMQS57Q9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H57YSVJP",
     "title": "RV Fridge Door Latch, Replacement for Furrion Arctic FCR08DCDTA FCR10DCGTA | OEM direct replacement, heavy‑duty ABS build, ad",
     "type": "candidate",
@@ -46087,6 +46142,17 @@
     "bsr": 115804,
     "image_url": "https://m.media-amazon.com/images/I/517cKLt599L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMHVXSBF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKRFTZ85",
+    "title": "Car Heater Plug in Cigarette Lighter 12V 200W Windshield Defroster Defogger",
+    "type": "candidate",
+    "score": 33.0,
+    "price": 25.99,
+    "bsr": 420587,
+    "image_url": "https://m.media-amazon.com/images/I/71n2MTk69YL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKRFTZ85",
     "walmart_url": null
   },
   {
@@ -47113,17 +47179,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNJCQHM2",
-    "title": "BGD 161156 525012 LPG Water Heater Pilot Assembly for Suburban SW6P SW10P",
-    "type": "candidate",
-    "score": 31.7,
-    "price": 19.99,
-    "bsr": 329160,
-    "image_url": "https://m.media-amazon.com/images/I/612Rsqfn6tL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNJCQHM2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCJYLGZF",
     "title": "G350 Universal RV Replacement Key Set Compatible with Global Link Trailer Camper Locks, Include G301-G390 Series G391 CH751 R001 Pre Cut Keys",
     "type": "candidate",
@@ -47652,17 +47707,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKRFTZ85",
-    "title": "Car Heater Plug in Cigarette Lighter 12V 200W Windshield Defroster Defogger",
-    "type": "candidate",
-    "score": 31.0,
-    "price": 25.99,
-    "bsr": 134984,
-    "image_url": "https://m.media-amazon.com/images/I/71n2MTk69YL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKRFTZ85",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7WYSJSS",
     "title": "643922 Right Side Awning End Cap Cover | Compatible with Lippert Solera RV Awning Regal Drive Head, RV Awning Motor Cover, Bl",
     "type": "candidate",
@@ -47704,6 +47748,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/51lxLax3jsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6SJW4F3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNJCQHM2",
+    "title": "BGD 161156 525012 LPG Water Heater Pilot Assembly for Suburban SW6P SW10P",
+    "type": "candidate",
+    "score": 30.75,
+    "price": 19.99,
+    "bsr": 380940,
+    "image_url": "https://m.media-amazon.com/images/I/612Rsqfn6tL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNJCQHM2",
     "walmart_url": null
   },
   {
@@ -48016,12 +48071,12 @@
   },
   {
     "asin": "B0HC36MCRY",
-    "title": "Waste Oil Stove Burner with Blower, Farm Shed Heating Stove | DC 12V Heavy Duty Oil Furnace Stove for Camping, Workshop, Outd",
+    "title": "Waste Oil Stove Burner with Blower, Farm Shed Heating Stove",
     "type": "candidate",
     "score": 30.5,
-    "price": 150.7,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Gxm8vp9YL._AC_UL300_SR300,200_.jpg",
+    "price": 129.99,
+    "bsr": 404229,
+    "image_url": "https://m.media-amazon.com/images/I/71Gxm8vp9YL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC36MCRY",
     "walmart_url": null
   },
@@ -48730,6 +48785,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H7LM16MX",
+    "title": "2 PCS Car Air Conditioning Wind Deflector, ABS Rectangle Car Air Vent Wind Deflector, Adjustable Clip-on Auto AC Vent Mount, for Women &amp; Mom, for Most Vehicles (Black)",
+    "type": "candidate",
+    "score": 29.0,
+    "price": 6.79,
+    "bsr": 369075,
+    "image_url": "https://m.media-amazon.com/images/I/71VCoIvUzNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H7LM16MX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H5HZL16Z",
     "title": "Utility Trailer Cover for Carry-On 5x8 Utility Trailer 5x8ft 2016-Present, Heavy Duty Water Resistant Trailer Tarp Cover, Out",
     "type": "candidate",
@@ -48969,17 +49035,6 @@
     "bsr": 193736,
     "image_url": "https://m.media-amazon.com/images/I/61ggYo9aOmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6JGVLF6",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H7LM16MX",
-    "title": "2 PCS Car Air Conditioning Wind Deflector, ABS Rectangle Car Air Vent Wind Deflector, Adjustable Clip-on Auto AC Vent Mount, for Women &amp; Mom, for Most Vehicles (Black)",
-    "type": "candidate",
-    "score": 28.15,
-    "price": 6.79,
-    "bsr": 435142,
-    "image_url": "https://m.media-amazon.com/images/I/71VCoIvUzNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H7LM16MX",
     "walmart_url": null
   },
   {
