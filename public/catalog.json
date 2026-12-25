@@ -1094,7 +1094,7 @@
     "type": "winner",
     "score": 87.25,
     "price": 269.99,
-    "bsr": 59936,
+    "bsr": 68641,
     "image_url": "https://m.media-amazon.com/images/I/61zXaGcbDpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HN4RPB58",
     "walmart_url": null
@@ -9086,6 +9086,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMWJZKND",
+    "title": "Purewell 3 Stage RV Water Filter System, Reduces Chlorine Odor for Campers",
+    "type": "should_test",
+    "score": 66.85,
+    "price": 199.99,
+    "bsr": 68123,
+    "image_url": "https://m.media-amazon.com/images/I/81tde0cZ+sL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMWJZKND",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKJPH219",
     "title": "Waterproof Rear View Camera Rain Shield Cover, Backup Camera Rain Shield",
     "type": "should_test",
@@ -9809,17 +9820,6 @@
     "bsr": 56848,
     "image_url": "https://m.media-amazon.com/images/I/61lJWMbRTrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ5YMPCC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMWJZKND",
-    "title": "Purewell 3 Stage RV Water Filter System, Reduces Chlorine Odor for Campers",
-    "type": "should_test",
-    "score": 65.6,
-    "price": 199.99,
-    "bsr": 66246,
-    "image_url": "https://m.media-amazon.com/images/I/81tde0cZ+sL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMWJZKND",
     "walmart_url": null
   },
   {
