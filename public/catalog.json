@@ -1408,6 +1408,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "winner",
+    "score": 84.3,
+    "price": 229.0,
+    "bsr": 2883,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H456V16B",
     "title": "ZEROXCLUB 4 CAM 10&quot; Touchscreen Magentic Solar Wireless Backup Camera | 2 Rear View Camera 2 Side View Cameras Wireless Solar",
     "type": "winner",
@@ -5588,17 +5599,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "should_test",
-    "score": 75.0,
-    "price": 229.0,
-    "bsr": 2968,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMR85S39",
     "title": "3200W Portable Power Station P2001 Pro with 200W Solar Panel | 2048Wh Solar Generator, 1.2H Fast Charge, LiFePO4 Battery Powe",
     "type": "should_test",
@@ -6204,17 +6204,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGBJSWVB",
-    "title": "300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2",
-    "type": "should_test",
-    "score": 73.25,
-    "price": 124.99,
-    "bsr": 2620,
-    "image_url": "https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGBJSWVB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLCYKGVW",
     "title": "Power Station with 15V 400A Automobile Charging Cable, 1800W",
     "type": "should_test",
@@ -6366,6 +6355,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81PRQRJUEAL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GY8WY7LL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGBJSWVB",
+    "title": "300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2",
+    "type": "should_test",
+    "score": 72.75,
+    "price": 124.99,
+    "bsr": 2688,
+    "image_url": "https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGBJSWVB",
     "walmart_url": null
   },
   {
