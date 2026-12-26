@@ -2068,17 +2068,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMJ527CS",
-    "title": "BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator",
-    "type": "winner",
-    "score": 82.7,
-    "price": 259.99,
-    "bsr": 5651,
-    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNSNM6DP",
     "title": "EF ECOFLOW RIVER 520 Gen4 Portable Power Station, 512Wh LFP, 1000W X-Boost",
     "type": "winner",
@@ -2865,7 +2854,7 @@
     "type": "winner",
     "score": 81.25,
     "price": 35.99,
-    "bsr": 12215,
+    "bsr": 7761,
     "image_url": "https://m.media-amazon.com/images/I/813q47y4xIL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFJGFYMT",
     "walmart_url": null
@@ -5695,6 +5684,17 @@
     "bsr": 25772,
     "image_url": "https://m.media-amazon.com/images/I/71qqwYshOmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFFM29XR",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMJ527CS",
+    "title": "BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator",
+    "type": "should_test",
+    "score": 74.85,
+    "price": 259.99,
+    "bsr": 5686,
+    "image_url": "https://m.media-amazon.com/images/I/719QI3erSFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMJ527CS",
     "walmart_url": null
   },
   {
@@ -10131,6 +10131,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFRKHMK8",
+    "title": "SinKeu G200 Portable Power Station 155Wh | 200W AC Outlet, 3-Way Recharge",
+    "type": "should_test",
+    "score": 65.25,
+    "price": 99.89,
+    "bsr": 6319,
+    "image_url": "https://m.media-amazon.com/images/I/711GoHNG7qL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFRKHMK8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HL5QDG35",
     "title": "Propane Refill Adapter with Gauge for 1 lb. Tanks, 3FT Hose &amp; Valve",
     "type": "should_test",
@@ -10282,17 +10293,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71aNTO4V6RL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPS9F6YM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFRKHMK8",
-    "title": "SinKeu G200 Portable Power Station 155Wh | 200W AC Outlet, 3-Way Recharge",
-    "type": "should_test",
-    "score": 64.85,
-    "price": 99.89,
-    "bsr": 4780,
-    "image_url": "https://m.media-amazon.com/images/I/711GoHNG7qL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFRKHMK8",
     "walmart_url": null
   },
   {
