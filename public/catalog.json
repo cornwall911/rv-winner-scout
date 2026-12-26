@@ -1408,6 +1408,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HN3545ZC",
+    "title": "Furrion Chill Cube 15K RV AC Heat Pump, White - FACR15LPVS-PS-AM",
+    "type": "winner",
+    "score": 84.25,
+    "price": 1699.0,
+    "bsr": 482913,
+    "image_url": "https://m.media-amazon.com/images/I/61MW6GLbPTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN3545ZC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4S6W3KZ",
     "title": "Magnetic Van Bug Screen for Sliding Door, Standard, 71&quot; H x 59&quot; W",
     "type": "winner",
@@ -8632,17 +8643,6 @@
     "bsr": 130143,
     "image_url": "https://m.media-amazon.com/images/I/61xYUEbdCxL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHFJ7JTH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HN3545ZC",
-    "title": "Furrion Chill Cube 15K RV AC Heat Pump, White - FACR15LPVS-PS-AM",
-    "type": "should_test",
-    "score": 67.75,
-    "price": 1699.0,
-    "bsr": 355425,
-    "image_url": "https://m.media-amazon.com/images/I/61MW6GLbPTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN3545ZC",
     "walmart_url": null
   },
   {
@@ -28545,17 +28545,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMCBFX4Z",
-    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Yellow",
-    "type": "candidate",
-    "score": 50.05,
-    "price": 149.99,
-    "bsr": 349545,
-    "image_url": "https://m.media-amazon.com/images/I/61VJCN7-vlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMCBFX4Z",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNQWCRN1",
     "title": "Walex Citra-Fresh, Elemonate, Commando 32oz Black &amp; Grey Tank Combo Kit | Citrus-powered RV toilet treatment with grey tank d",
     "type": "candidate",
@@ -28916,6 +28905,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61AhyXwG4AL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGB4QL2F",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMCBFX4Z",
+    "title": "Haoguo 500W Boat Engine Compartment Heater with Thermostat, Yellow",
+    "type": "candidate",
+    "score": 49.95,
+    "price": 149.99,
+    "bsr": 475213,
+    "image_url": "https://m.media-amazon.com/images/I/61VJCN7-vlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCBFX4Z",
     "walmart_url": null
   },
   {
