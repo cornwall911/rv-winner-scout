@@ -3344,6 +3344,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFFCJMVM",
+    "title": "Fingerprint RV Door Lock, Keyless Entry for Travel Trailers &amp; Campers | 100-Fingerprint Capacity, All-Metal Construction, Rem",
+    "type": "winner",
+    "score": 80.25,
+    "price": 169.98,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Lwtv1au+L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFFCJMVM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H71HT9VM",
     "title": "Universal RV Awning Sun Shade with Zipper Window, 12&#x27; x 6&#x27;7&quot; Fit 13&#x27; Awning | Roll-Up Mesh Window, UPF 50+ &amp; Waterproof, Comp",
     "type": "winner",
@@ -8382,17 +8393,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFFCJMVM",
-    "title": "RV Door Lock Keyless Entry -Fits Most Trailers &amp; 5th Wheels",
-    "type": "should_test",
-    "score": 68.0,
-    "price": 169.98,
-    "bsr": 61319,
-    "image_url": "https://m.media-amazon.com/images/I/71Lwtv1au+L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFFCJMVM",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7WXQTMT",
     "title": "TTLCFP 2PCS Mirror Extenders for Towing, 360 Degree Rotation Car Rearview Mirror Extension with Mounting Straps, Universal Cl",
     "type": "should_test",
@@ -8731,17 +8731,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71NlDm1I-NL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H6PK5QWC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJNCTYSY",
-    "title": "Rearview Camera Rain Guard for Car, Adhesive Backed Waterproof Lens Shield | Curved Black PVC Canopy Universal Car Backup Cam",
-    "type": "should_test",
-    "score": 67.5,
-    "price": 4.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81-2YHs+dDL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJNCTYSY",
     "walmart_url": null
   },
   {
@@ -10964,6 +10953,17 @@
     "bsr": 166901,
     "image_url": "https://m.media-amazon.com/images/I/71maxjzM+2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJVSX5MM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJNCTYSY",
+    "title": "Rearview Camera Rain Guard for Car, Adhesive Backed Waterproof Lens Shield | Curved Black PVC Canopy Universal Car Backup Cam",
+    "type": "should_test",
+    "score": 64.0,
+    "price": 4.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81-2YHs+dDL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJNCTYSY",
     "walmart_url": null
   },
   {
@@ -19668,17 +19668,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMVMNCFV",
-    "title": "4 Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Le",
-    "type": "candidate",
-    "score": 66.0,
-    "price": 12.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71So726tFrL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMVMNCFV",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2H45CBS",
     "title": "Xiqaler 3 PCS Motion Activated RV Step Lights, 10 LED Battery Operated Light Strip with Motion Sensor, Magnetic Night Light B",
     "type": "candidate",
@@ -19687,6 +19676,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/6136ddpI-sL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2H45CBS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMVMNCFV",
+    "title": "4 Pcs Backup Camera Rain Hood Cover with Curved Black PVC Canopy, Adhesive-Backed Rear Guard for Outdoor Parking Rear View Le",
+    "type": "candidate",
+    "score": 65.8,
+    "price": 12.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71So726tFrL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVMNCFV",
     "walmart_url": null
   },
   {
@@ -33836,17 +33836,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGP41RNH",
-    "title": "3 Pack 1-1/8&quot; Thumb Cam Lock, Keyless Offset RV Cabinet Latch Locks",
-    "type": "candidate",
-    "score": 46.4,
-    "price": 13.69,
-    "bsr": 32103,
-    "image_url": "https://m.media-amazon.com/images/I/711JOqVTMxL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGP41RNH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFMYY2F6",
     "title": "BreezeHug 1 Set RV Door Holder Bungee Cord Sliding Latch Accessories, White | Pocket Door Pull Tab Holder, Cabinet Keeper, Ca",
     "type": "candidate",
@@ -44459,6 +44448,17 @@
     "bsr": 1132836,
     "image_url": "https://m.media-amazon.com/images/I/41TyfXVwAsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQJYQD1T",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGP41RNH",
+    "title": "Fvqqdw 3 Pack 1-1/8&quot; Thumb Cam Lock, Keyless Offset RV Cabinet Latch Locks | 1-1/8 inch keyless thumb cam lock rv latch, 4-ca",
+    "type": "candidate",
+    "score": 36.0,
+    "price": 13.69,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/711JOqVTMxL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGP41RNH",
     "walmart_url": null
   },
   {
