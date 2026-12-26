@@ -577,7 +577,7 @@
     "type": "winner",
     "score": 89.25,
     "price": 279.95,
-    "bsr": 768370,
+    "bsr": 304529,
     "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
@@ -2057,6 +2057,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLSGNQJG",
+    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
+    "type": "winner",
+    "score": 82.75,
+    "price": 159.98,
+    "bsr": 116036,
+    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HB4NXXZ3",
     "title": "Treeligo 12V Truck Air Conditioner, Mini Split AC Unit, 8000 BTU Fast Cooling DC Air Conditioner for Semi Truck, Camper, Cons",
     "type": "winner",
@@ -2791,17 +2802,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/813JnHXxhRL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJPZLFY2",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLSGNQJG",
-    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
-    "type": "winner",
-    "score": 81.4,
-    "price": 159.98,
-    "bsr": 189147,
-    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
     "walmart_url": null
   },
   {
@@ -20273,6 +20273,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLDM7GNN",
+    "title": "SYLVOX 22‘’ RV TV, 12/24V, 9-32V Wide Voltage, 1080P FHD, Shockproof Design",
+    "type": "candidate",
+    "score": 61.9,
+    "price": 269.0,
+    "bsr": 103760,
+    "image_url": "https://m.media-amazon.com/images/I/71mm2ouNBFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLDM7GNN",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJH4VZNB",
     "title": "Meldrynox RV Rooftop Airflow Vent Deflector Compatible with Coleman Mach AC | Ceiling Air Redirector Guide for Camper Travel",
     "type": "candidate",
@@ -21142,6 +21153,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 58.5,
+    "price": 269.0,
+    "bsr": 184495,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHRWVKDZ",
     "title": "RV Reading Lights Interior 12V with USB-A/C Charging Ports 2PCS Big Size",
     "type": "candidate",
@@ -21271,17 +21293,6 @@
     "bsr": 36647,
     "image_url": "https://m.media-amazon.com/images/I/71gxxC3RIlL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQX5MWTN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 58.0,
-    "price": 269.0,
-    "bsr": 247180,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
@@ -34309,6 +34320,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HS52BQR4",
+    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
+    "type": "candidate",
+    "score": 46.0,
+    "price": 253.12,
+    "bsr": 268116,
+    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9496C1F",
     "title": "MREEGS 7&quot;RV AC Vent Covers, Ceiling Grilles with Rotatable Louvers 2 Pack | Round Ceiling Air Vent Port, Adjustable Rotate Lo",
     "type": "candidate",
@@ -35032,17 +35054,6 @@
     "bsr": 143462,
     "image_url": "https://m.media-amazon.com/images/I/81dTsGFYMIL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCV9BS9R",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HS52BQR4",
-    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
-    "type": "candidate",
-    "score": 45.25,
-    "price": 253.12,
-    "bsr": 512250,
-    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
     "walmart_url": null
   },
   {
