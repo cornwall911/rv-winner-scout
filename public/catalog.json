@@ -3036,6 +3036,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDSKLY74",
+    "title": "LUHLEE Rechargeable Ceiling Light, Motion Sensor Magnetic Interior RV Light",
+    "type": "winner",
+    "score": 81.0,
+    "price": 39.99,
+    "bsr": 39869,
+    "image_url": "https://m.media-amazon.com/images/I/711WVsGJFlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSKLY74",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HLYX5VC8",
     "title": "PECRON E2400LFP 2048Wh/2400W, Fast Charging in 1.5 Hrs for Emergencies, Camping, RV, Home Use",
     "type": "winner",
@@ -4342,17 +4353,6 @@
     "bsr": 55790,
     "image_url": "https://m.media-amazon.com/images/I/61KFDBzsy1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQBQVN3M",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDSKLY74",
-    "title": "LUHLEE Rechargeable Ceiling Light, Motion Sensor Magnetic Interior RV Light",
-    "type": "should_test",
-    "score": 78.0,
-    "price": 39.99,
-    "bsr": 38294,
-    "image_url": "https://m.media-amazon.com/images/I/711WVsGJFlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSKLY74",
     "walmart_url": null
   },
   {
@@ -9152,17 +9152,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HTCCY1CH",
-    "title": "Furrion Chill Cube RV AC Air Distribution Box with Remote - FACT11QV3-PS-AM",
-    "type": "should_test",
-    "score": 66.8,
-    "price": 199.95,
-    "bsr": 360763,
-    "image_url": "https://m.media-amazon.com/images/I/71NaeZgMtqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HTCCY1CH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDZ6J42W",
     "title": "SinKeu 300W Portable Power Station with 40W Foldable Solar Panel",
     "type": "should_test",
@@ -13167,17 +13156,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC2TR9TB",
-    "title": "Air Dryer for Boat RV,Storage Room,Small RV Boat Dehumidifier Ship Dryer",
-    "type": "should_test",
-    "score": 62.0,
-    "price": 48.59,
-    "bsr": 33558,
-    "image_url": "https://m.media-amazon.com/images/I/61-Ej3X+mJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC2TR9TB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ1SR8XJ",
     "title": "RV Black Tank Cleaning Wand 48 Inch 360 Rotating Nozzle",
     "type": "should_test",
@@ -13967,6 +13945,17 @@
     "bsr": 322576,
     "image_url": "https://m.media-amazon.com/images/I/61cJ1Aj7GPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HTPPP71Y",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HC2TR9TB",
+    "title": "Air Dryer for Boat RV,Storage Room,Small RV Boat Dehumidifier Ship Dryer",
+    "type": "should_test",
+    "score": 60.95,
+    "price": 48.59,
+    "bsr": 36034,
+    "image_url": "https://m.media-amazon.com/images/I/61-Ej3X+mJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC2TR9TB",
     "walmart_url": null
   },
   {
@@ -21637,6 +21626,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HTCCY1CH",
+    "title": "Furrion Chill Cube RV AC Air Distribution Box with Remote - FACT11QV3-PS-AM",
+    "type": "candidate",
+    "score": 57.5,
+    "price": 199.95,
+    "bsr": 489390,
+    "image_url": "https://m.media-amazon.com/images/I/71NaeZgMtqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HTCCY1CH",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDP8KJ9S",
     "title": "SXMMXS Car Camping Mattress for Honda HR-V, Non-Inflatable Foam Bed | Vehicle-Specific Fit, No Inflation, 30-Sec Setup, Zips",
     "type": "candidate",
@@ -22074,6 +22074,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/515yjBkOqhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2VFCC3B",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNPBVLS2",
+    "title": "4 Pack Magnetic Wireless RGB Accent Lights for Vehicles",
+    "type": "candidate",
+    "score": 56.65,
+    "price": 22.99,
+    "bsr": 31775,
+    "image_url": "https://m.media-amazon.com/images/I/81VN6TyBirL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNPBVLS2",
     "walmart_url": null
   },
   {
@@ -23570,17 +23581,6 @@
     "bsr": 73870,
     "image_url": "https://m.media-amazon.com/images/I/71Ph7z1kUpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFMVHQ6L",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNPBVLS2",
-    "title": "4 Pack Magnetic Wireless RGB Accent Lights for Vehicles",
-    "type": "candidate",
-    "score": 54.65,
-    "price": 22.99,
-    "bsr": 25100,
-    "image_url": "https://m.media-amazon.com/images/I/81VN6TyBirL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNPBVLS2",
     "walmart_url": null
   },
   {
@@ -26477,17 +26477,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJW5HW16",
-    "title": "RV Screen Door Handle Grab Bar with L-Shaped End,Camper Accessories",
-    "type": "candidate",
-    "score": 51.6,
-    "price": 24.99,
-    "bsr": 40536,
-    "image_url": "https://m.media-amazon.com/images/I/81SN8Nfl8RL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJW5HW16",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMJ52324",
     "title": "Rv Rear Door Sunshade Cover 71x45 Inch Black Oxford Cloth | Diamond Check Pattern, Elastic Band and Four Clips, Portable Stor",
     "type": "candidate",
@@ -26859,6 +26848,17 @@
     "bsr": 68682,
     "image_url": "https://m.media-amazon.com/images/I/81EE2LBe-mL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF7PV9ZJ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJW5HW16",
+    "title": "RV Screen Door Handle Grab Bar with L-Shaped End,Camper Accessories",
+    "type": "candidate",
+    "score": 51.45,
+    "price": 24.99,
+    "bsr": 36618,
+    "image_url": "https://m.media-amazon.com/images/I/81SN8Nfl8RL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJW5HW16",
     "walmart_url": null
   },
   {
