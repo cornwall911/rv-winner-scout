@@ -682,17 +682,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJ5TJ2R8",
-    "title": "Diesel Heater 8KW, 12V/24V/110V All-in-One 10L Portable Diesel Air Heater with LCD Screen&amp; Remote Control, Suitable for Garage Car Camper RV Truck Shop Boat",
-    "type": "winner",
-    "score": 89.1,
-    "price": 179.99,
-    "bsr": 24591,
-    "image_url": "https://m.media-amazon.com/images/I/71ZsRP0hJdL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ5TJ2R8",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC5V3KLK",
     "title": "AUTO-VOX 2 Solar Wireless Backup Camera, 7.2&quot; Split Screen for Dual Views",
     "type": "winner",
@@ -1108,6 +1097,17 @@
     "bsr": 6080,
     "image_url": "https://m.media-amazon.com/images/I/71RBYn+DAaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ4Y7GZB",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ5TJ2R8",
+    "title": "Diesel Heater 8KW, 12V/24V/110V All-in-One 10L Portable Diesel Air Heater with LCD Screen&amp; Remote Control, Suitable for Garage Car Camper RV Truck Shop Boat",
+    "type": "winner",
+    "score": 87.2,
+    "price": 179.99,
+    "bsr": 20733,
+    "image_url": "https://m.media-amazon.com/images/I/71ZsRP0hJdL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ5TJ2R8",
     "walmart_url": null
   },
   {
@@ -10120,6 +10120,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHK3YL98",
+    "title": "RV Water Pressure Regulator Valve with Gauge for Camper Filter Accessories",
+    "type": "should_test",
+    "score": 65.25,
+    "price": 13.99,
+    "bsr": 12209,
+    "image_url": "https://m.media-amazon.com/images/I/71i9Q5EMJbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHK3YL98",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HL5QDG35",
     "title": "Propane Refill Adapter with Gauge for 1 lb. Tanks, 3FT Hose &amp; Valve",
     "type": "should_test",
@@ -11382,17 +11393,6 @@
     "bsr": 395987,
     "image_url": "https://m.media-amazon.com/images/I/51Syg3gLEoL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCL9MBV4",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHK3YL98",
-    "title": "RV Water Pressure Regulator Valve with Gauge for Camper Filter Accessories",
-    "type": "should_test",
-    "score": 63.5,
-    "price": 13.99,
-    "bsr": 19978,
-    "image_url": "https://m.media-amazon.com/images/I/71i9Q5EMJbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHK3YL98",
     "walmart_url": null
   },
   {
@@ -40271,17 +40271,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFVSSF48",
-    "title": "Hot Plate for Cooking,1800W Double Burner Electric, Dual Coil Burners, Electric Stove with Two Burner, Adjustable Temperature Control, Black",
-    "type": "candidate",
-    "score": 40.65,
-    "price": 24.79,
-    "bsr": 15381,
-    "image_url": "https://m.media-amazon.com/images/I/71T7QviLnML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFVSSF48",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC3XV5C1",
     "title": "RV All Metal Swivel Design Shower Faucet with 5 Patterns Showerhead, Bezel and Hose, Stainless Steel RV Shower Faucet Replace",
     "type": "candidate",
@@ -43436,6 +43425,17 @@
     "bsr": 305697,
     "image_url": "https://m.media-amazon.com/images/I/51GHYU6DWTL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HL8X8CXN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFVSSF48",
+    "title": "Hot Plate for Cooking,1800W Double Burner Electric, Dual Coil Burners, Electric Stove with Two Burner, Adjustable Temperature Control, Black",
+    "type": "candidate",
+    "score": 37.0,
+    "price": 24.79,
+    "bsr": 19867,
+    "image_url": "https://m.media-amazon.com/images/I/71T7QviLnML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFVSSF48",
     "walmart_url": null
   },
   {
