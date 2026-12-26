@@ -1397,17 +1397,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "winner",
-    "score": 84.3,
-    "price": 229.0,
-    "bsr": 2883,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H456V16B",
     "title": "ZEROXCLUB 4 CAM 10&quot; Touchscreen Magentic Solar Wireless Backup Camera | 2 Rear View Camera 2 Side View Cameras Wireless Solar",
     "type": "winner",
@@ -2538,6 +2527,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71O882XECOL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFHQFRGJ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKG7BXY5",
+    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
+    "type": "winner",
+    "score": 82.0,
+    "price": 31.99,
+    "bsr": 4164,
+    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -4180,17 +4180,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKG7BXY5",
-    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
-    "type": "should_test",
-    "score": 78.2,
-    "price": 31.99,
-    "bsr": 4616,
-    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYS6SKR6",
     "title": "Sporthfish RV Skylight Insulator 14&quot;x22&quot;x3&quot; for Roof Vents Skylights 1PCS | Skylight Shade for Most Motorhome Camper Trailer",
     "type": "should_test",
@@ -4928,6 +4917,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "should_test",
+    "score": 76.5,
+    "price": 229.0,
+    "bsr": 2630,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHRNLSZZ",
     "title": "RV Fiberglass Gloss Oil Shine Restorer, 100ML RV Oxidation Remover (2)",
     "type": "should_test",
@@ -5035,17 +5035,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61yQWgUvLEL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GZPL47RD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HD6GN86Q",
-    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
-    "type": "should_test",
-    "score": 76.25,
-    "price": 399.98,
-    "bsr": 3821,
-    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
     "walmart_url": null
   },
   {
@@ -5808,6 +5797,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HD6GN86Q",
+    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
+    "type": "should_test",
+    "score": 74.5,
+    "price": 399.98,
+    "bsr": 3413,
+    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
+    "walmart_url": null
+  },
+  {
     "asin": "B0G8HQRTVS",
     "title": "Portable Power Station 1000W(2000W Peak), 576Wh LFP Battery Solar Generator",
     "type": "should_test",
@@ -6391,17 +6391,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGBJSWVB",
-    "title": "300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2",
-    "type": "should_test",
-    "score": 72.75,
-    "price": 124.99,
-    "bsr": 2688,
-    "image_url": "https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGBJSWVB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCVJ7W1B",
     "title": "Dual 30LB Propane Tank Heater Blanket, 41-122°F Temp Control &amp; 24H Timer",
     "type": "should_test",
@@ -6454,6 +6443,17 @@
     "bsr": 167067,
     "image_url": "https://m.media-amazon.com/images/I/61CygObdRmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPL96S65",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGBJSWVB",
+    "title": "300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2",
+    "type": "should_test",
+    "score": 72.6,
+    "price": 124.99,
+    "bsr": 2938,
+    "image_url": "https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGBJSWVB",
     "walmart_url": null
   },
   {
