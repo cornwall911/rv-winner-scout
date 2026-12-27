@@ -1210,17 +1210,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSFWNN1",
-    "title": "Starlink Mini&amp;V5 Clamp Mount, Widen‑Jaw Design, for RV Boat Rail Pole Mount",
-    "type": "winner",
-    "score": 85.6,
-    "price": 33.99,
-    "bsr": 47880,
-    "image_url": "https://m.media-amazon.com/images/I/61BLYGlZcHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDYPV2HV",
     "title": "RV Tankless Water Heater, Propane gas, 12V DC, CSA Certified",
     "type": "winner",
@@ -1229,6 +1218,17 @@
     "bsr": 191604,
     "image_url": "https://m.media-amazon.com/images/I/71o8mXbmDeL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDYPV2HV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDSFWNN1",
+    "title": "Starlink Mini&amp;V5 Clamp Mount, Widen‑Jaw Design, for RV Boat Rail Pole Mount",
+    "type": "winner",
+    "score": 85.2,
+    "price": 33.99,
+    "bsr": 49014,
+    "image_url": "https://m.media-amazon.com/images/I/61BLYGlZcHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
     "walmart_url": null
   },
   {
@@ -3025,17 +3025,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSKLY74",
-    "title": "LUHLEE Rechargeable Ceiling Light, Motion Sensor Magnetic Interior RV Light",
-    "type": "winner",
-    "score": 81.0,
-    "price": 39.99,
-    "bsr": 39869,
-    "image_url": "https://m.media-amazon.com/images/I/711WVsGJFlL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSKLY74",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLYX5VC8",
     "title": "PECRON E2400LFP 2048Wh/2400W, Fast Charging in 1.5 Hrs for Emergencies, Camping, RV, Home Use",
     "type": "winner",
@@ -4188,6 +4177,17 @@
     "bsr": 157133,
     "image_url": "https://m.media-amazon.com/images/I/71mywgzQ46L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMKFK6YD",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDSKLY74",
+    "title": "LUHLEE Rechargeable Ceiling Light, Motion Sensor Magnetic Interior RV Light",
+    "type": "should_test",
+    "score": 78.4,
+    "price": 39.99,
+    "bsr": 42651,
+    "image_url": "https://m.media-amazon.com/images/I/711WVsGJFlL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSKLY74",
     "walmart_url": null
   },
   {
@@ -11495,6 +11495,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC2TR9TB",
+    "title": "Air Dryer for Boat RV,Storage Room,Small RV Boat Dehumidifier Ship Dryer",
+    "type": "should_test",
+    "score": 63.5,
+    "price": 48.59,
+    "bsr": 45279,
+    "image_url": "https://m.media-amazon.com/images/I/61-Ej3X+mJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC2TR9TB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCL2N5JH",
     "title": "Apexlife 2 Piece RV Couch Covers for Jackknife Sofa Bed, Brown | 2-Piece Set Stretchable Jackknife Sofa Cover Fits Most Campe",
     "type": "should_test",
@@ -14036,14 +14047,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC2TR9TB",
-    "title": "Air Dryer for Boat RV,Storage Room,Small RV Boat Dehumidifier Ship Dryer",
+    "asin": "B0HFFM6T2W",
+    "title": "Upgrade XL Portable Toilet,Camping Toilet Have Small Foldable Size. It is Compact Portable Toilet for Adults. Suitable for Cars, Hiking, travel, Beaches and Camping",
     "type": "should_test",
-    "score": 60.95,
-    "price": 48.59,
-    "bsr": 36034,
-    "image_url": "https://m.media-amazon.com/images/I/61-Ej3X+mJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC2TR9TB",
+    "score": 61.0,
+    "price": 29.99,
+    "bsr": 45796,
+    "image_url": "https://m.media-amazon.com/images/I/71pv5VUtJmL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFFM6T2W",
     "walmart_url": null
   },
   {
@@ -15320,17 +15331,6 @@
     "bsr": 42439,
     "image_url": "https://m.media-amazon.com/images/I/61girPAh5OL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDBF6LBN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFFM6T2W",
-    "title": "Upgrade XL Portable Toilet,Camping Toilet Have Small Foldable Size. It is Compact Portable Toilet for Adults. Suitable for Cars, Hiking, travel, Beaches and Camping",
-    "type": "should_test",
-    "score": 59.25,
-    "price": 29.99,
-    "bsr": 49231,
-    "image_url": "https://m.media-amazon.com/images/I/71pm2SyrAjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFFM6T2W",
     "walmart_url": null
   },
   {
@@ -22099,17 +22099,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HP9MK4TR",
-    "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable",
-    "type": "candidate",
-    "score": 57.0,
-    "price": 15.99,
-    "bsr": 44889,
-    "image_url": "https://m.media-amazon.com/images/I/51ZOps8bgcL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HP9MK4TR",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLG2SSXN",
     "title": "2 Pcs USB Manual Hand Crank Generator Dynamo Bank for Mobile Phone",
     "type": "candidate",
@@ -22206,17 +22195,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/515yjBkOqhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2VFCC3B",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNPBVLS2",
-    "title": "4 Pack Magnetic Wireless RGB Accent Lights for Vehicles",
-    "type": "candidate",
-    "score": 56.65,
-    "price": 22.99,
-    "bsr": 31775,
-    "image_url": "https://m.media-amazon.com/images/I/81VN6TyBirL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNPBVLS2",
     "walmart_url": null
   },
   {
@@ -25575,6 +25553,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HP9MK4TR",
+    "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable",
+    "type": "candidate",
+    "score": 52.6,
+    "price": 15.99,
+    "bsr": 47274,
+    "image_url": "https://m.media-amazon.com/images/I/51ZOps8bgcL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HP9MK4TR",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHPFZKYP",
     "title": "No-Drill Snap Fasteners Kit (100 Count)",
     "type": "candidate",
@@ -26400,6 +26389,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HHV2ZJRM",
+    "title": "Aluminum RV Floor Vent Cover 2&quot;x10&quot; Register with Removable Cover",
+    "type": "candidate",
+    "score": 52.0,
+    "price": 13.99,
+    "bsr": 487208,
+    "image_url": "https://m.media-amazon.com/images/I/61t9+3TJ0bL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HHV2ZJRM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HT12C33W",
     "title": "VEVOR Trailer Dolly, 1000 lbs Tongue Weight, Carbon Steel Trailer Mover",
     "type": "candidate",
@@ -27101,17 +27101,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61U+lq4E0wL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKVQD4SK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HHV2ZJRM",
-    "title": "Aluminum RV Floor Vent Cover 2&quot;x10&quot; Register with Removable Cover",
-    "type": "candidate",
-    "score": 51.3,
-    "price": 13.99,
-    "bsr": 350655,
-    "image_url": "https://m.media-amazon.com/images/I/61t9+3TJ0bL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HHV2ZJRM",
     "walmart_url": null
   },
   {
@@ -30423,6 +30412,17 @@
     "bsr": 59140,
     "image_url": "https://m.media-amazon.com/images/I/61S0jwjcagL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBRD1RKG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNPBVLS2",
+    "title": "4 Pack Magnetic Wireless RGB Accent Lights for Vehicles",
+    "type": "candidate",
+    "score": 48.9,
+    "price": 19.99,
+    "bsr": 38774,
+    "image_url": "https://m.media-amazon.com/images/I/81VN6TyBirL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNPBVLS2",
     "walmart_url": null
   },
   {
@@ -40084,17 +40084,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSWR4Q5",
-    "title": "232258 2-Prong Electrode Igniter Compatible with Suburban RV Water Heater",
-    "type": "candidate",
-    "score": 41.25,
-    "price": 7.99,
-    "bsr": 355840,
-    "image_url": "https://m.media-amazon.com/images/I/61GfJOVd--L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSWR4Q5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6FJXGWF",
     "title": "12PCS Tarp Clips, Heavy Duty Lock Grip Tarp Clamps, Plastic Grip Clips",
     "type": "candidate",
@@ -40653,6 +40642,17 @@
     "bsr": 379651,
     "image_url": "https://m.media-amazon.com/images/I/61Bipp3mv-L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0FRZQXMDM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGXK1GCZ",
+    "title": "RV AC Vent Cover &amp; Filter Maintenance Kit Fit for Dometic 3104928.019",
+    "type": "candidate",
+    "score": 40.75,
+    "price": 26.99,
+    "bsr": 493758,
+    "image_url": "https://m.media-amazon.com/images/I/61aNpX6+x0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGXK1GCZ",
     "walmart_url": null
   },
   {
@@ -41217,17 +41217,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGXK1GCZ",
-    "title": "RV AC Vent Cover &amp; Filter Maintenance Kit Fit for Dometic 3104928.019",
-    "type": "candidate",
-    "score": 40.25,
-    "price": 26.99,
-    "bsr": 355472,
-    "image_url": "https://m.media-amazon.com/images/I/61aNpX6+x0L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGXK1GCZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HN1X2QZP",
     "title": "161123 RV Furnace Heater Gas Valve Fit for Suburban NT",
     "type": "candidate",
@@ -41511,6 +41500,17 @@
     "bsr": 8026,
     "image_url": "https://m.media-amazon.com/images/I/51EW64gwgzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9NZNYXZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDSWR4Q5",
+    "title": "232258 2-Prong Electrode Igniter Compatible with Suburban RV Water Heater",
+    "type": "candidate",
+    "score": 39.75,
+    "price": 7.99,
+    "bsr": 493664,
+    "image_url": "https://m.media-amazon.com/images/I/61GfJOVd--L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSWR4Q5",
     "walmart_url": null
   },
   {
@@ -43835,6 +43835,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFVSSF48",
+    "title": "Hot Plate for Cooking,1800W Double Burner Electric, Dual Coil Burners, Electric Stove with Two Burner, Adjustable Temperature Control, Black",
+    "type": "candidate",
+    "score": 37.5,
+    "price": 24.79,
+    "bsr": 16029,
+    "image_url": "https://m.media-amazon.com/images/I/71T7QviLnML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFVSSF48",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HC17VBCP",
     "title": "6.5&quot; RV Ceiling Vent Cover with Adjustable Louver for 4-5/8&quot; Ducting",
     "type": "candidate",
@@ -44030,17 +44041,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/712qPmzWo6L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRT2FNMP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HFVSSF48",
-    "title": "Hot Plate for Cooking,1800W Double Burner Electric, Dual Coil Burners, Electric Stove with Two Burner, Adjustable Temperature Control, Black",
-    "type": "candidate",
-    "score": 37.0,
-    "price": 24.79,
-    "bsr": 19867,
-    "image_url": "https://m.media-amazon.com/images/I/71T7QviLnML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFVSSF48",
     "walmart_url": null
   },
   {
