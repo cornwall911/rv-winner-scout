@@ -1441,6 +1441,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "winner",
+    "score": 84.2,
+    "price": 229.0,
+    "bsr": 2378,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJN8FCP8",
     "title": "12V RV Roof Fan With Rain Shield Thermostat Control Quiet for exhaust Intake Vent For Camper Trailer 14x14 Inch White Lid",
     "type": "winner",
@@ -4958,17 +4969,6 @@
     "bsr": 66115,
     "image_url": "https://m.media-amazon.com/images/I/81GfFTm4e5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8XKTSBP",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "should_test",
-    "score": 76.5,
-    "price": 229.0,
-    "bsr": 2630,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
   },
   {
