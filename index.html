@@ -1610,16 +1610,16 @@
                 </div>
                 <nav class="nav" id="sidebarNav">
                     <a href="#cardsGrid" class="on" data-tab="all" onclick="setFilter('all', this); return false;">
-                        <svg class="i"><use href="#i-home"/></svg>All Products <span class="ct" id="sideCountAll">2</span>
+                        <svg class="i"><use href="#i-home"/></svg>All Products <span class="ct" id="sideCountAll">13</span>
                     </a>
                     <a href="#cardsGrid" data-tab="winner" onclick="setFilter('winner', this); return false;">
-                        <svg class="i"><use href="#i-box"/></svg>Winners <span class="ct" id="sideCountWinners">2</span>
+                        <svg class="i"><use href="#i-box"/></svg>Winners <span class="ct" id="sideCountWinners">4</span>
                     </a>
                     <a href="#cardsGrid" data-tab="should_test" onclick="setFilter('should_test', this); return false;">
-                        <svg class="i"><use href="#i-play"/></svg>Should Test <span class="ct" id="sideCountShouldTest">0</span>
+                        <svg class="i"><use href="#i-play"/></svg>Should Test <span class="ct" id="sideCountShouldTest">6</span>
                     </a>
                     <a href="#cardsGrid" data-tab="candidate" onclick="setFilter('candidate', this); return false;">
-                        <svg class="i"><use href="#i-compass"/></svg>Candidates <span class="ct" id="sideCountCandidates">0</span>
+                        <svg class="i"><use href="#i-compass"/></svg>Candidates <span class="ct" id="sideCountCandidates">3</span>
                     </a>
                 </nav>
                 <div class="sp"></div>
@@ -1766,7 +1766,7 @@
                             <p>Automated market scout evaluating Facebook ad viability, problem-solving score, and competitor exposure.</p>
                             <div class="hero-acts">
                                 <button class="btn pri" onclick="document.getElementById('searchInput').focus();"><svg class="i"><use href="#i-box"/></svg>Explore Catalog</button>
-                                <button class="btn" onclick="setFilter('winner', document.querySelector('.filter-btn[data-type=winner]'));"><svg class="i"><use href="#i-play"/></svg>View Winners (317)</button>
+                                <button class="btn" onclick="setFilter('winner', document.querySelector('.filter-btn[data-type=winner]'));"><svg class="i"><use href="#i-play"/></svg>View Winners (318)</button>
                             </div>
                         </div>
                     </section>
@@ -1777,7 +1777,7 @@
                             <div class="ic" style="--c: var(--accent);"><svg class="i"><use href="#i-box"/></svg></div>
                             <div>
                                 <div class="kpi-label k">Audited Products</div>
-                                <div class="kpi-num v">4796</div>
+                                <div class="kpi-num v">4797</div>
                                 <div class="s">Across all categories</div>
                             </div>
                         </div>
@@ -1786,7 +1786,7 @@
                             <div class="ic" style="--c: var(--ok);"><svg class="i"><use href="#i-check"/></svg></div>
                             <div>
                                 <div class="kpi-label k">Qualified Winners</div>
-                                <div class="kpi-num v" style="color: var(--accent)">317</div>
+                                <div class="kpi-num v" style="color: var(--accent)">318</div>
                                 <div class="s">Score ≥ 80.0</div>
                             </div>
                         </div>
@@ -1795,7 +1795,7 @@
                             <div class="ic" style="--c: var(--run);"><svg class="i"><use href="#i-play"/></svg></div>
                             <div>
                                 <div class="kpi-label k">Should Be Tested</div>
-                                <div class="kpi-num v" style="color: var(--run)">1471</div>
+                                <div class="kpi-num v" style="color: var(--run)">1470</div>
                                 <div class="s">High Potential</div>
                             </div>
                         </div>
@@ -1813,7 +1813,7 @@
                             <div class="ic" style="--c: var(--muted);"><svg class="i"><use href="#i-focus"/></svg></div>
                             <div>
                                 <div class="kpi-label k">Filtered / Sub-Threshold</div>
-                                <div class="kpi-num v">0</div>
+                                <div class="kpi-num v">2</div>
                                 <div class="s">Archived / Filtered</div>
                             </div>
                         </div>
@@ -1824,10 +1824,10 @@
                         <input type="text" id="searchInput" class="search-input" placeholder="Search by product title or ASIN..." onkeyup="filterCards()" />
 
                         <div class="filter-tabs">
-                            <button class="filter-btn active" data-type="all" onclick="setFilter('all', this)">All (4796)</button>
-                            <button class="filter-btn" data-type="winner" onclick="setFilter('winner', this)"><svg class="i" style="width:14px;height:14px;vertical-align:-2px"><use href="#i-check"/></svg> Winners (317)</button>
-                            <button class="filter-btn" data-type="should_test" onclick="setFilter('should_test', this)"><svg class="i" style="width:14px;height:14px;vertical-align:-2px"><use href="#i-play"/></svg> Should Be Tested (1471)</button>
-                            <button class="filter-btn" data-type="candidate" onclick="setFilter('candidate', this)"><svg class="i" style="width:14px;height:14px;vertical-align:-2px"><use href="#i-compass"/></svg> Candidates (3008)</button>
+                            <button class="filter-btn active" data-type="all" onclick="setFilter('all', this)">All (4797)</button>
+                            <button class="filter-btn" data-type="winner" onclick="setFilter('winner', this)"><svg class="i" style="width:14px;height:14px;vertical-align:-2px"><use href="#i-check"/></svg> Winners (318)</button>
+                            <button class="filter-btn" data-type="should_test" onclick="setFilter('should_test', this)"><svg class="i" style="width:14px;height:14px;vertical-align:-2px"><use href="#i-play"/></svg> Should Be Tested (1470)</button>
+                            <button class="filter-btn" data-type="candidate" onclick="setFilter('candidate', this)"><svg class="i" style="width:14px;height:14px;vertical-align:-2px"><use href="#i-compass"/></svg> Candidates (3009)</button>
                             
                         </div>
 
@@ -1874,7 +1874,7 @@
 
                     <!-- Results Top Meta -->
                     <div class="results-meta-bar" id="topResultsBar">
-                        <div id="topPaginationInfo">Showing <span id="topRangeText">1–24</span> of <span id="topTotalText">2</span> products</div>
+                        <div id="topPaginationInfo">Showing <span id="topRangeText">1–24</span> of <span id="topTotalText">13</span> products</div>
                     </div>
 
                     
@@ -7487,6 +7487,93 @@
                 </div>
             </div>
         </div>
+        <div class="product-card winner" data-title="auto-vox solar wireless backup camera, 2 minute diy install, 5&quot; monitor b0hc5vtxfb" data-type="winner" data-changed="none" data-score="89.00" data-price="129.99" data-bsr="7021">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-winner">🏆 QUALIFIED WINNER</span>
+                    <span class="score-pill">⭐ 89.0 / 100</span>
+                    <span class="archetype-pill">👁️ Zero-Drill Wireless Reversing & Hitch Defense</span>
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0HC5VTXFB</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/71+idK5laDL.jpg" alt="AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor">AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$129.99</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#7,021 in Electronics</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0HC5VTXFB" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=AUTO-VOX+Solar+Wireless+Backup+Camera%2C+2+Minute+DIY+Install%2C" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">Eliminates the universal campground nightmare of blind reversing and marital arguments without messy wire splicing. The solar-assisted recharge and magnet mount offer immediate DIY gratification that spreads like wildfire on social media.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">Prolonged overcast weather or heavy shade parking might require manual USB recharging if the solar panel doesn&#x27;t receive enough direct sunlight.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Stop risking blind spots or paying hundreds for dealership wiring—this 2-minute zero-drill solar wireless backup camera lets anyone hitch and park stress-free. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Stop risking blind spots or paying hundreds for dealership wiring—this 2-minute zero-drill solar wireless backup camera lets anyone hitch and park stress-free. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This AUTO takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This AUTO takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without AUTO in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without AUTO in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <div class="product-card winner" data-title="auto-vox 7.2&quot; solar wireless backup camera, 1-min easy magnetic install b0gjzl6tj7" data-type="winner" data-changed="none" data-score="88.95" data-price="129.99" data-bsr="11466">
             <div class="card-top-bar">
                 <div class="badge-group">
@@ -9287,93 +9374,6 @@
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 3400 BTU Portable AC Unit in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 3400 BTU Portable AC Unit in your storage bay.</p>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="product-card winner" data-title="auto-vox solar wireless backup camera, 2 minute diy install, 5&quot; monitor b0hc5vtxfb" data-type="winner" data-changed="none" data-score="88.30" data-price="129.99" data-bsr="5662">
-            <div class="card-top-bar">
-                <div class="badge-group">
-                    <span class="status-pill badge-winner">🏆 QUALIFIED WINNER</span>
-                    <span class="score-pill">⭐ 88.3 / 100</span>
-                    <span class="archetype-pill">👁️ Zero-Drill Wireless Reversing & Hitch Defense</span>
-                    
-                </div>
-                <span class="asin-pill">ASIN: B0HC5VTXFB</span>
-            </div>
-
-            <!-- Single Product Image -->
-            <div class="product-image-box">
-                <img src="https://m.media-amazon.com/images/I/71+idK5laDL.jpg" alt="AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
-            </div>
-
-            <!-- Card Content -->
-            <div class="card-body">
-                <h3 class="product-title" title="AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor">AUTO-VOX Solar Wireless Backup Camera, 2 Minute DIY Install, 5&quot; Monitor</h3>
-
-                <!-- BSR and Price Meta -->
-                <div class="bsr-meta-box">
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$129.99</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#5,662 in Electronics</span>
-                    </div>
-                </div>
-
-                <!-- Stores Arbitrage Row -->
-                <div class="stores-row">
-                    <a href="https://www.amazon.com/dp/B0HC5VTXFB" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
-                        🛒 View on Amazon ↗
-                    </a>
-                    <a href="https://www.walmart.com/search?q=AUTO-VOX+Solar+Wireless+Backup+Camera%2C+2+Minute+DIY+Install%2C" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
-                        🔵 Walmart (Check Walmart) ↗
-                    </a>
-                </div>
-
-                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
-                <div class="insights-box">
-                    <div class="card-tabs">
-                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
-                    </div>
-                    <div class="tab-panes">
-                        <div class="tab-pane pane-why active">
-                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
-                            
-                            <p class="insight-text">Eliminates the universal terror of backing up a large rig or trailer without paying a dealership $150/hr for custom wiring. The zero-drill solar magnetic mounting makes it an instant impulse buy for any camper owner.</p>
-                        </div>
-                        <div class="tab-pane pane-risk">
-                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">Prolonged overcast winter weather can deplete the battery if solar trickle charging isn&#x27;t sufficient, requiring manual USB-C recharges.</p>
-                        </div>
-                        <div class="tab-pane pane-angles">
-                            
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Say goodbye to the campground parking arguments and tedious wiring jobs. This 2-minute solar wireless backup camera installs with zero drilling and keeps your blind spots fully covered. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Say goodbye to the campground parking arguments and tedious wiring jobs. This 2-minute solar wireless backup camera installs with zero drilling and keeps your blind spots fully covered. This is the exact upgrade you need before your next trip.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This AUTO takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This AUTO takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without AUTO in your storage bay." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without AUTO in your storage bay.</p>
                     </div>
                         </div>
                     </div>
@@ -25735,6 +25735,93 @@
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without PECRON E2400LFP 2048Wh/2400W in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without PECRON E2400LFP 2048Wh/2400W in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="product-card winner" data-title="portable power station 1000w(2000w peak), 576wh lfp battery solar generator b0g8hqrtvs" data-type="winner" data-changed="none" data-score="80.90" data-price="281.17" data-bsr="4043">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-winner">🏆 QUALIFIED WINNER</span>
+                    <span class="score-pill">⭐ 80.9 / 100</span>
+                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0G8HQRTVS</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/812BxqytrML.jpg" alt="Portable Power Station 1000W(2000W Peak), 576Wh LFP Battery Solar Generator" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="Portable Power Station 1000W(2000W Peak), 576Wh LFP Battery Solar Generator">Portable Power Station 1000W(2000W Peak), 576Wh LFP Battery Solar Generator</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$281.17</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#4,043 in Patio, Lawn & Garden</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0G8HQRTVS" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=Portable+Power+Station+1000W%282000W+Peak%29%2C+576Wh+LFP+Battery+" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">Campers constantly struggle with limited campground power hookups and heavy, cumbersome power stations. This lightweight unit solves off-grid energy bottlenecks instantly without requiring complex permanent installations.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">High competition in the portable power station market means pricing and brand trust play massive roles in conversion success.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Highlight the lightweight portability and LiFePO4 battery lifespan for off-grid boondocking enthusiasts tired of loud gas generators. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Highlight the lightweight portability and LiFePO4 battery lifespan for off-grid boondocking enthusiasts tired of loud gas generators. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This Portable Power Station 1000W(2000W Peak) takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This Portable Power Station 1000W(2000W Peak) takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Portable Power Station 1000W(2000W Peak) in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Portable Power Station 1000W(2000W Peak) in your storage bay.</p>
                     </div>
                         </div>
                     </div>
@@ -42396,6 +42483,93 @@
                 </div>
             </div>
         </div>
+        <div class="product-card should_test" data-title="bluetti elite 100 mini portable power station for camping 1004.8wh 700w lfp b0hd6gn86q" data-type="should_test" data-changed="none" data-score="75.85" data-price="399.98" data-bsr="3174">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
+                    <span class="score-pill">⭐ 75.8 / 100</span>
+                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0HD6GN86Q</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg" alt="BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP">BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$399.98</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#3,174 in Patio, Lawn & Garden</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0HD6GN86Q" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=BLUETTI+Elite+100+mini+Portable+Power+Station+for+Camping+10" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">Portable power stations solve the universal camper frustration of limited electrical access during boondocking. Their compact form factor and LFP long-life chemistry make them an easy upsell for weekend warriors.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">Portable power stations are a crowded market category with strong incumbent brands, meaning price competition and spec comparisons can stall impulse conversions.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Discussing how to run essential electronics off-grid without dealing with heavy, noisy gas generators or draining the camper&#x27;s main house battery. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Discussing how to run essential electronics off-grid without dealing with heavy, noisy gas generators or draining the camper&#x27;s main house battery. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This BLUETTI Elite 100 mini Portable Power... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This BLUETTI Elite 100 mini Portable Power... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without BLUETTI Elite 100 mini Portable Power... in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without BLUETTI Elite 100 mini Portable Power... in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <div class="product-card should_test" data-title="enovorld extend a stay rv propane kit - 4 port propane brass tee adapter kit with 5ft pol stainless braided hose with gauge &amp; b0gzq6ptk8" data-type="should_test" data-changed="none" data-score="75.80" data-price="47.49" data-bsr="9999999">
             <div class="card-top-bar">
                 <div class="badge-group">
@@ -46077,93 +46251,6 @@
                 </div>
             </div>
         </div>
-        <div class="product-card should_test" data-title="bluetti elite 30 mini portable power station 288wh 300w lfp solar generator b0hmj527cs" data-type="should_test" data-changed="none" data-score="74.85" data-price="259.99" data-bsr="5686">
-            <div class="card-top-bar">
-                <div class="badge-group">
-                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
-                    <span class="score-pill">⭐ 74.8 / 100</span>
-                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
-                    
-                </div>
-                <span class="asin-pill">ASIN: B0HMJ527CS</span>
-            </div>
-
-            <!-- Single Product Image -->
-            <div class="product-image-box">
-                <img src="https://m.media-amazon.com/images/I/719QI3erSFL.jpg" alt="BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
-            </div>
-
-            <!-- Card Content -->
-            <div class="card-body">
-                <h3 class="product-title" title="BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator">BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator</h3>
-
-                <!-- BSR and Price Meta -->
-                <div class="bsr-meta-box">
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$259.99</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#5,686 in Patio, Lawn & Garden</span>
-                    </div>
-                </div>
-
-                <!-- Stores Arbitrage Row -->
-                <div class="stores-row">
-                    <a href="https://www.amazon.com/dp/B0HMJ527CS" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
-                        🛒 View on Amazon ↗
-                    </a>
-                    <a href="https://www.walmart.com/search?q=BLUETTI+Elite+30+mini+Portable+Power+Station+288Wh+300W+LFP+" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
-                        🔵 Walmart (Check Walmart) ↗
-                    </a>
-                </div>
-
-                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
-                <div class="insights-box">
-                    <div class="card-tabs">
-                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
-                    </div>
-                    <div class="tab-panes">
-                        <div class="tab-pane pane-why active">
-                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
-                            
-                            <p class="insight-text">Campers constantly struggle with tangled cords and keeping small electronics charged without draining heavy house batteries. Its ultra-lightweight footprint and built-in retractable fast-charging cable solve daily cabin clutter instantly.</p>
-                        </div>
-                        <div class="tab-pane pane-risk">
-                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">With a 300W output limit, it cannot power heavy RV appliances like air conditioners or coffee makers, restricting its use strictly to smaller gadgets.</p>
-                        </div>
-                        <div class="tab-pane pane-angles">
-                            
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Say goodbye to messy cords and dead devices on the road with this ultra-compact, lightweight power station featuring a built-in retractable cable. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Say goodbye to messy cords and dead devices on the road with this ultra-compact, lightweight power station featuring a built-in retractable cable. This is the exact upgrade you need before your next trip.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This BLUETTI Elite 30 mini Portable Power ... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This BLUETTI Elite 30 mini Portable Power ... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without BLUETTI Elite 30 mini Portable Power ... in your storage bay." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without BLUETTI Elite 30 mini Portable Power ... in your storage bay.</p>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
         <div class="product-card should_test" data-title="22x14 rv vent insulator and skylight cover,rv skylight insulator(1pack) | waterproof universal camper roof vent plug,privacy b0h714wssp" data-type="should_test" data-changed="none" data-score="74.85" data-price="16.79" data-bsr="9999999">
             <div class="card-top-bar">
                 <div class="badge-group">
@@ -46846,180 +46933,6 @@
                 </div>
             </div>
         </div>
-        <div class="product-card should_test" data-title="bluetti elite 100 mini portable power station for camping 1004.8wh 700w lfp b0hd6gn86q" data-type="should_test" data-changed="none" data-score="74.50" data-price="399.98" data-bsr="3413">
-            <div class="card-top-bar">
-                <div class="badge-group">
-                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
-                    <span class="score-pill">⭐ 74.5 / 100</span>
-                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
-                    
-                </div>
-                <span class="asin-pill">ASIN: B0HD6GN86Q</span>
-            </div>
-
-            <!-- Single Product Image -->
-            <div class="product-image-box">
-                <img src="https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg" alt="BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
-            </div>
-
-            <!-- Card Content -->
-            <div class="card-body">
-                <h3 class="product-title" title="BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP">BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP</h3>
-
-                <!-- BSR and Price Meta -->
-                <div class="bsr-meta-box">
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$399.98</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#3,413 in Patio, Lawn & Garden</span>
-                    </div>
-                </div>
-
-                <!-- Stores Arbitrage Row -->
-                <div class="stores-row">
-                    <a href="https://www.amazon.com/dp/B0HD6GN86Q" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
-                        🛒 View on Amazon ↗
-                    </a>
-                    <a href="https://www.walmart.com/search?q=BLUETTI+Elite+100+mini+Portable+Power+Station+for+Camping+10" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
-                        🔵 Walmart (Check Walmart) ↗
-                    </a>
-                </div>
-
-                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
-                <div class="insights-box">
-                    <div class="card-tabs">
-                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
-                    </div>
-                    <div class="tab-panes">
-                        <div class="tab-pane pane-why active">
-                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
-                            
-                            <p class="insight-text">Campers constantly struggle with limited battery capacity and heavy power setups during boondocking excursions. This compact LFP power station delivers instant high-capacity portable power without requiring invasive vehicle modifications.</p>
-                        </div>
-                        <div class="tab-pane pane-risk">
-                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">Portable power stations face intense crowded market competition from established brands like EcoFlow and Jackery at similar price points. High upfront cost compared to basic accessories can also slow down impulse purchase conversions.</p>
-                        </div>
-                        <div class="tab-pane pane-angles">
-                            
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Discussing how to gain off-grid electrical freedom without dealing with loud, heavy gas generators or complicated hardwired battery bank installs. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Discussing how to gain off-grid electrical freedom without dealing with loud, heavy gas generators or complicated hardwired battery bank installs. This is the exact upgrade you need before your next trip.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This BLUETTI Elite 100 mini Portable Power... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This BLUETTI Elite 100 mini Portable Power... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without BLUETTI Elite 100 mini Portable Power... in your storage bay." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without BLUETTI Elite 100 mini Portable Power... in your storage bay.</p>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="product-card should_test" data-title="portable power station 1000w(2000w peak), 576wh lfp battery solar generator b0g8hqrtvs" data-type="should_test" data-changed="none" data-score="74.50" data-price="281.17" data-bsr="4408">
-            <div class="card-top-bar">
-                <div class="badge-group">
-                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
-                    <span class="score-pill">⭐ 74.5 / 100</span>
-                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
-                    
-                </div>
-                <span class="asin-pill">ASIN: B0G8HQRTVS</span>
-            </div>
-
-            <!-- Single Product Image -->
-            <div class="product-image-box">
-                <img src="https://m.media-amazon.com/images/I/812BxqytrML.jpg" alt="Portable Power Station 1000W(2000W Peak), 576Wh LFP Battery Solar Generator" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
-            </div>
-
-            <!-- Card Content -->
-            <div class="card-body">
-                <h3 class="product-title" title="Portable Power Station 1000W(2000W Peak), 576Wh LFP Battery Solar Generator">Portable Power Station 1000W(2000W Peak), 576Wh LFP Battery Solar Generator</h3>
-
-                <!-- BSR and Price Meta -->
-                <div class="bsr-meta-box">
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$281.17</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#4,408 in Patio, Lawn & Garden</span>
-                    </div>
-                </div>
-
-                <!-- Stores Arbitrage Row -->
-                <div class="stores-row">
-                    <a href="https://www.amazon.com/dp/B0G8HQRTVS" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
-                        🛒 View on Amazon ↗
-                    </a>
-                    <a href="https://www.walmart.com/search?q=Portable+Power+Station+1000W%282000W+Peak%29%2C+576Wh+LFP+Battery+" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
-                        🔵 Walmart (Check Walmart) ↗
-                    </a>
-                </div>
-
-                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
-                <div class="insights-box">
-                    <div class="card-tabs">
-                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
-                    </div>
-                    <div class="tab-panes">
-                        <div class="tab-pane pane-why active">
-                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
-                            
-                            <p class="insight-text">Campers constantly struggle with limited off-grid power and heavy, cumbersome generators; this offers a lightweight, fume-free LiFePO4 solution at an accessible price point.</p>
-                        </div>
-                        <div class="tab-pane pane-risk">
-                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">Portable power stations face intense market saturation from established brands like Anker, EcoFlow, and Jackery, making brand differentiation difficult.</p>
-                        </div>
-                        <div class="tab-pane pane-angles">
-                            
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Highlight the lightweight design (only 14.8 lbs) and pure sine wave output that lets you run everyday appliances anywhere without dragging around a heavy, noisy gas generator. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Highlight the lightweight design (only 14.8 lbs) and pure sine wave output that lets you run everyday appliances anywhere without dragging around a heavy, noisy gas generator. This is the exact upgrade you need before your next trip.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This Portable Power Station 1000W(2000W Peak) takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This Portable Power Station 1000W(2000W Peak) takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Portable Power Station 1000W(2000W Peak) in your storage bay." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Portable Power Station 1000W(2000W Peak) in your storage bay.</p>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
         <div class="product-card should_test" data-title="axiovate 5000 lbs a-frame trailer jack, 23&quot; lift, drop leg trailer jack | 20-24v cordless drill compatible with adjustable dr b0hm6f5dgd" data-type="should_test" data-changed="none" data-score="74.50" data-price="65.99" data-bsr="9999999">
             <div class="card-top-bar">
                 <div class="badge-group">
@@ -47188,6 +47101,93 @@
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without FOSSiBOT F1800 Portable Power Station... in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without FOSSiBOT F1800 Portable Power Station... in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="product-card should_test" data-title="bluetti elite 30 mini portable power station 288wh 300w lfp solar generator b0hmj527cs" data-type="should_test" data-changed="none" data-score="74.35" data-price="259.99" data-bsr="5812">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
+                    <span class="score-pill">⭐ 74.3 / 100</span>
+                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0HMJ527CS</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/719QI3erSFL.jpg" alt="BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator">BLUETTI Elite 30 mini Portable Power Station 288Wh 300W LFP Solar Generator</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$259.99</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#5,812 in Patio, Lawn & Garden</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0HMJ527CS" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=BLUETTI+Elite+30+mini+Portable+Power+Station+288Wh+300W+LFP+" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">Compact portable power stations solve immediate off-grid charging needs without taking up precious camper galley space. The integrated retractable cable feature creates an instant visual demonstration that stops the scroll.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">With a 300W output limit, it cannot run heavy high-wattage RV appliances like hair dryers or coffee makers, which may confuse buyers expecting heavy-duty inverter performance.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Highlight the ultra-lightweight 7.27 lbs footprint and retractable cable design that eliminates messy cords and charging anxiety during off-grid RV trips. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Highlight the ultra-lightweight 7.27 lbs footprint and retractable cable design that eliminates messy cords and charging anxiety during off-grid RV trips. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This BLUETTI Elite 30 mini Portable Power ... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This BLUETTI Elite 30 mini Portable Power ... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without BLUETTI Elite 30 mini Portable Power ... in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without BLUETTI Elite 30 mini Portable Power ... in your storage bay.</p>
                     </div>
                         </div>
                     </div>
@@ -48987,6 +48987,93 @@
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Portable Power Station in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Portable Power Station in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="product-card should_test" data-title="300w portable power station 192wh small generator 600w surge gen 2 b0hgbjswvb" data-type="should_test" data-changed="none" data-score="73.90" data-price="124.99" data-bsr="3541">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
+                    <span class="score-pill">⭐ 73.9 / 100</span>
+                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0HGBJSWVB</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg" alt="300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2">300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$124.99</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#3,541 in Patio, Lawn & Garden</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0HGBJSWVB" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=300W+Portable+Power+Station+192Wh+Small+Generator+600W+Surge" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">Portable power stations solve the constant anxiety of dwindling camper battery banks with zero noisy gas engines or complicated electrical mods. Its ultra-portable size and LiFePO4 safety make it an irresistible grab-and-go utility item for any weekend warrior.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">With a 192Wh capacity and 300W ceiling, it cannot power heavy RV appliances like rooftop air conditioners or coffee makers, which may confuse buyers expecting a whole-house generator.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Highlighting how campers and boondockers can keep essential medical devices and phones powered overnight without waking up the whole campsite with a loud gas generator. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Highlighting how campers and boondockers can keep essential medical devices and phones powered overnight without waking up the whole campsite with a loud gas generator. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This 300W Portable Power Station 192Wh Sma... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This 300W Portable Power Station 192Wh Sma... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 300W Portable Power Station 192Wh Sma... in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 300W Portable Power Station 192Wh Sma... in your storage bay.</p>
                     </div>
                         </div>
                     </div>
@@ -52101,93 +52188,6 @@
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Oxygenics Journey RV Handheld Shower ... in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Oxygenics Journey RV Handheld Shower ... in your storage bay.</p>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="product-card should_test" data-title="300w portable power station 192wh small generator 600w surge gen 2 b0hgbjswvb" data-type="should_test" data-changed="none" data-score="72.60" data-price="124.99" data-bsr="2938">
-            <div class="card-top-bar">
-                <div class="badge-group">
-                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
-                    <span class="score-pill">⭐ 72.6 / 100</span>
-                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
-                    
-                </div>
-                <span class="asin-pill">ASIN: B0HGBJSWVB</span>
-            </div>
-
-            <!-- Single Product Image -->
-            <div class="product-image-box">
-                <img src="https://m.media-amazon.com/images/I/61rMC5QC+GL.jpg" alt="300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
-            </div>
-
-            <!-- Card Content -->
-            <div class="card-body">
-                <h3 class="product-title" title="300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2">300W Portable Power Station 192Wh Small Generator 600W Surge Gen 2</h3>
-
-                <!-- BSR and Price Meta -->
-                <div class="bsr-meta-box">
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$124.99</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#2,938 in Patio, Lawn & Garden</span>
-                    </div>
-                </div>
-
-                <!-- Stores Arbitrage Row -->
-                <div class="stores-row">
-                    <a href="https://www.amazon.com/dp/B0HGBJSWVB" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
-                        🛒 View on Amazon ↗
-                    </a>
-                    <a href="https://www.walmart.com/search?q=300W+Portable+Power+Station+192Wh+Small+Generator+600W+Surge" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
-                        🔵 Walmart (Check Walmart) ↗
-                    </a>
-                </div>
-
-                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
-                <div class="insights-box">
-                    <div class="card-tabs">
-                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
-                    </div>
-                    <div class="tab-panes">
-                        <div class="tab-pane pane-why active">
-                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
-                            
-                            <p class="insight-text">Compact portable power stations solve immediate off-grid charging bottlenecks without complicated wiring or heavy gas generator noise. Campers love lightweight lithium power solutions that can recharge rapidly and sit comfortably on a small camper table.</p>
-                        </div>
-                        <div class="tab-pane pane-risk">
-                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">With a 192Wh capacity and 300W limit, it cannot power heavy high-draw appliances like full-size air conditioners or coffee makers, which may confuse buyers expecting heavy-duty power.</p>
-                        </div>
-                        <div class="tab-pane pane-angles">
-                            
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Discussions on boondocking power setups, keeping medical devices or phones charged without running a noisy generator at midnight. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Discussions on boondocking power setups, keeping medical devices or phones charged without running a noisy generator at midnight. This is the exact upgrade you need before your next trip.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This 300W Portable Power Station 192Wh Sma... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This 300W Portable Power Station 192Wh Sma... takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 300W Portable Power Station 192Wh Sma... in your storage bay." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 300W Portable Power Station 192Wh Sma... in your storage bay.</p>
                     </div>
                         </div>
                     </div>
@@ -68471,6 +68471,93 @@
                 </div>
             </div>
         </div>
+        <div class="product-card should_test" data-title="anker solix s5000 portable power station, 5,024wh, 4,500w rated (120v/240v) b0hczz39dx" data-type="should_test" data-changed="none" data-score="67.75" data-price="2799.99" data-bsr="4688">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
+                    <span class="score-pill">⭐ 67.8 / 100</span>
+                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0HCZZ39DX</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/71U3EEelixL.jpg" alt="Anker SOLIX S5000 Portable Power Station, 5,024Wh, 4,500W Rated (120V/240V)" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="Anker SOLIX S5000 Portable Power Station, 5,024Wh, 4,500W Rated (120V/240V)">Anker SOLIX S5000 Portable Power Station, 5,024Wh, 4,500W Rated (120V/240V)</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$2799.99</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#4,688 in Patio, Lawn & Garden</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0HCZZ39DX" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=Anker+SOLIX+S5000+Portable+Power+Station%2C+5%2C024Wh%2C+4%2C500W+Ra" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">It solves the ultimate off-grid power bottleneck by delivering massive capacity and 240V output in a portable footprint. Boondockers crave reliable, quiet power solutions for extended off-grid stays.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">At nearly 100 lbs and a premium price point, it targets a specialized high-end market rather than casual impulse buyers. Weight and cost are major adoption barriers for standard weekend campers.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Discussions surrounding heavy-duty boondocking setups, eliminating loud gas generators, and powering all household appliances off-grid. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Discussions surrounding heavy-duty boondocking setups, eliminating loud gas generators, and powering all household appliances off-grid. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This Anker SOLIX S5000 Portable Power Station takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This Anker SOLIX S5000 Portable Power Station takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Anker SOLIX S5000 Portable Power Station in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Anker SOLIX S5000 Portable Power Station in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <div class="product-card should_test" data-title="1lb propane tank storage bag with small bag for refillable propane tanks b0h2d554gk" data-type="should_test" data-changed="none" data-score="67.70" data-price="40.99" data-bsr="9999999">
             <div class="card-top-bar">
                 <div class="badge-group">
@@ -71295,93 +71382,6 @@
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without ARKOVEX RV Exhaust Vent Fan in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without ARKOVEX RV Exhaust Vent Fan in your storage bay.</p></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="product-card should_test" data-title="anker solix s5000 portable power station, 5,024wh, 4,500w rated (120v/240v) b0hczz39dx" data-type="should_test" data-changed="none" data-score="67.00" data-price="2799.99" data-bsr="4301">
-            <div class="card-top-bar">
-                <div class="badge-group">
-                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
-                    <span class="score-pill">⭐ 67.0 / 100</span>
-                    <span class="archetype-pill">⚡ Off-Grid Energy Freedom</span>
-                    
-                </div>
-                <span class="asin-pill">ASIN: B0HCZZ39DX</span>
-            </div>
-
-            <!-- Single Product Image -->
-            <div class="product-image-box">
-                <img src="https://m.media-amazon.com/images/I/71U3EEelixL.jpg" alt="Anker SOLIX S5000 Portable Power Station, 5,024Wh, 4,500W Rated (120V/240V)" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
-            </div>
-
-            <!-- Card Content -->
-            <div class="card-body">
-                <h3 class="product-title" title="Anker SOLIX S5000 Portable Power Station, 5,024Wh, 4,500W Rated (120V/240V)">Anker SOLIX S5000 Portable Power Station, 5,024Wh, 4,500W Rated (120V/240V)</h3>
-
-                <!-- BSR and Price Meta -->
-                <div class="bsr-meta-box">
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$2799.99</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#4,301 in Patio, Lawn & Garden</span>
-                    </div>
-                </div>
-
-                <!-- Stores Arbitrage Row -->
-                <div class="stores-row">
-                    <a href="https://www.amazon.com/dp/B0HCZZ39DX" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
-                        🛒 View on Amazon ↗
-                    </a>
-                    <a href="https://www.walmart.com/search?q=Anker+SOLIX+S5000+Portable+Power+Station%2C+5%2C024Wh%2C+4%2C500W+Ra" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
-                        🔵 Walmart (Check Walmart) ↗
-                    </a>
-                </div>
-
-                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
-                <div class="insights-box">
-                    <div class="card-tabs">
-                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
-                    </div>
-                    <div class="tab-panes">
-                        <div class="tab-pane pane-why active">
-                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
-                            
-                            <p class="insight-text">It solves the massive pain point of off-grid power limitations by delivering heavy-duty 120V/240V capacity in a relatively compact footprint. Boondockers are constantly looking for reliable, silent ways to run household-grade appliances off-grid.</p>
-                        </div>
-                        <div class="tab-pane pane-risk">
-                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">At 97 pounds and priced near $2,800, the weight and high upfront cost create a significant barrier for casual RVers and restrict impulse buying.</p>
-                        </div>
-                        <div class="tab-pane pane-angles">
-                            
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with charging: Discussing the ultimate off-grid power setup for boondocking without dealing with noisy gas generators or complex permanent electrical modifications. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with charging: Discussing the ultimate off-grid power setup for boondocking without dealing with noisy gas generators or complex permanent electrical modifications. This is the exact upgrade you need before your next trip.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This Anker SOLIX S5000 Portable Power Station takes 5 minutes to install yourself and permanently eliminates charging headaches on the road." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This Anker SOLIX S5000 Portable Power Station takes 5 minutes to install yourself and permanently eliminates charging headaches on the road.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Anker SOLIX S5000 Portable Power Station in your storage bay." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without Anker SOLIX S5000 Portable Power Station in your storage bay.</p>
-                    </div>
                         </div>
                     </div>
                 </div>
@@ -85017,7 +85017,7 @@ Bluetooth
                 </div>
             </div>
         </div>
-        <div class="product-card should_test" data-title="propane refill adapter,propane refill adapter for 1 lb. tanks, with pressure gauge &amp; valve, heavy-duty brass 90° elbow, qcc1/type1 connector, fill refillable propane cylinder 1ib from 20 lb tank. b0fh2rjjf6" data-type="should_test" data-changed="none" data-score="64.35" data-price="17.99" data-bsr="8080">
+        <div class="product-card should_test" data-title="propane refill adapter,propane refill adapter for 1 lb. tanks, with pressure gauge &amp; valve, heavy-duty brass 90° elbow, qcc1/type1 connector, fill refillable propane cylinder 1ib from 20 lb tank. b0fh2rjjf6" data-type="should_test" data-changed="none" data-score="64.35" data-price="18.97" data-bsr="7391">
             <div class="card-top-bar">
                 <div class="badge-group">
                     <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
@@ -85041,11 +85041,11 @@ Bluetooth
                 <div class="bsr-meta-box">
                     <div class="meta-item">
                         <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$17.99</span>
+                        <span class="meta-val highlight">$18.97</span>
                     </div>
                     <div class="meta-item">
                         <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#8,080 in Automotive</span>
+                        <span class="meta-val bsr-val">#7,391 in Automotive</span>
                     </div>
                 </div>
 
@@ -85070,20 +85070,20 @@ Bluetooth
                         <div class="tab-pane pane-why active">
                             <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
                             
-                            <p class="insight-text">Campers constantly burn money on single-use 1 lb propane canisters for portable grills and fire pits, making a heavy-duty refill adapter with a pressure gauge an instant budget-saving impulse buy. Its compact brass design fits easily in storage bays while directly slashing camping expenses.</p>
+                            <p class="insight-text">Campers constantly burn through money buying disposable 1 lb propane bottles for portable grills and fire pits. This brass elbow adapter with a built-in control valve and gauge provides a quick, money-saving DIY solution that pays for itself in just a few trips.</p>
                         </div>
                         <div class="tab-pane pane-risk">
                             <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">Refilling 1 lb propane tanks requires strict adherence to safety procedures (like chilling the small cylinder), and some users may find the process intimidating or restricted in certain campgrounds.</p>
+                            <p class="insight-text">Refilling 1 lb propane cylinders requires careful following of safety procedures (like chilling the small cylinder), and some users may find the process intimidating or restricted in certain jurisdictions.</p>
                         </div>
                         <div class="tab-pane pane-angles">
                             
                     <div class="insight-row angle-row">
                         <div class="insight-header">
                             <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with convenience: Stop wasting money on disposable 1 lb green propane cylinders for your tabletop grill or heater—here is how you refill them safely from your big RV tank. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with convenience: Stop wasting money on disposable green 1 lb propane cylinders every time you go camping. Here is how you can refill them safely from your main 20 lb tank in seconds. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
                         </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with convenience: Stop wasting money on disposable 1 lb green propane cylinders for your tabletop grill or heater—here is how you refill them safely from your big RV tank. This is the exact upgrade you need before your next trip.</p>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with convenience: Stop wasting money on disposable green 1 lb propane cylinders every time you go camping. Here is how you can refill them safely from your main 20 lb tank in seconds. This is the exact upgrade you need before your next trip.</p>
                     </div>
                     <div class="insight-row angle-row">
                         <div class="insight-header">
@@ -153474,6 +153474,93 @@ Detector</h3>
                 </div>
             </div>
         </div>
+        <div class="product-card should_test" data-title="ef ecoflow titan 5000 classic power station, 5017wh, 4000w ac output b0hjzsdjzp" data-type="should_test" data-changed="none" data-score="48.10" data-price="2399.00" data-bsr="5656">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
+                    <span class="score-pill">⭐ 48.1 / 100</span>
+                    
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0HJZSDJZP</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/61cmA0DYmzL.jpg" alt="EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output">EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$2399.00</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#5,656 in Patio, Lawn & Garden</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0HJZSDJZP" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=EF+EcoFlow+TITAN+5000+Classic+Power+Station%2C+5017Wh%2C+4000W+A" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">This powerful 5kWh unit solves heavy off-grid power demands for large rigs and home backups alike. However, its high price tag and heavy stationary design limit casual impulse buying.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">At over 2,300 dollars and bulky proportions, it competes directly with established whole-home and specialized RV lithium setups, lacking portable camper convenience.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with noise: Debating whole-home backup power stations versus traditional built-in RV generators for off-grid living. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with noise: Debating whole-home backup power stations versus traditional built-in RV generators for off-grid living. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This EF EcoFlow TITAN 5000 Classic Power S... takes 5 minutes to install yourself and permanently eliminates noise headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This EF EcoFlow TITAN 5000 Classic Power S... takes 5 minutes to install yourself and permanently eliminates noise headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without EF EcoFlow TITAN 5000 Classic Power S... in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without EF EcoFlow TITAN 5000 Classic Power S... in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <div class="product-card should_test" data-title="2-in-1
 rv
 universal
@@ -153571,93 +153658,6 @@ White</h3>
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 2 in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 2 in your storage bay.</p>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="product-card should_test" data-title="ef ecoflow titan 5000 classic power station, 5017wh, 4000w ac output b0hjzsdjzp" data-type="should_test" data-changed="none" data-score="47.15" data-price="2399.00" data-bsr="5232">
-            <div class="card-top-bar">
-                <div class="badge-group">
-                    <span class="status-pill badge-test">🧪 SHOULD BE TESTED</span>
-                    <span class="score-pill">⭐ 47.1 / 100</span>
-                    
-                    
-                </div>
-                <span class="asin-pill">ASIN: B0HJZSDJZP</span>
-            </div>
-
-            <!-- Single Product Image -->
-            <div class="product-image-box">
-                <img src="https://m.media-amazon.com/images/I/61cmA0DYmzL.jpg" alt="EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
-            </div>
-
-            <!-- Card Content -->
-            <div class="card-body">
-                <h3 class="product-title" title="EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output">EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output</h3>
-
-                <!-- BSR and Price Meta -->
-                <div class="bsr-meta-box">
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$2399.00</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#5,232 in Patio, Lawn & Garden</span>
-                    </div>
-                </div>
-
-                <!-- Stores Arbitrage Row -->
-                <div class="stores-row">
-                    <a href="https://www.amazon.com/dp/B0HJZSDJZP" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
-                        🛒 View on Amazon ↗
-                    </a>
-                    <a href="https://www.walmart.com/search?q=EF+EcoFlow+TITAN+5000+Classic+Power+Station%2C+5017Wh%2C+4000W+A" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
-                        🔵 Walmart (Check Walmart) ↗
-                    </a>
-                </div>
-
-                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
-                <div class="insights-box">
-                    <div class="card-tabs">
-                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
-                    </div>
-                    <div class="tab-panes">
-                        <div class="tab-pane pane-why active">
-                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
-                            
-                            <p class="insight-text">It offers massive off-grid power capacity that appeals to serious boondockers and homesteaders. However, its high price tag and bulky stationary footprint limit quick impulse buying.</p>
-                        </div>
-                        <div class="tab-pane pane-risk">
-                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">At over $2,000 and weighing a substantial amount, it is too expensive and heavy for casual RVers seeking lightweight portability. It competes directly in a crowded home backup market rather than targeting specialized RV pain points.</p>
-                        </div>
-                        <div class="tab-pane pane-angles">
-                            
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with noise: Debating whole-home backup versus heavy portable solar generators for off-grid and emergency preparedness. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with noise: Debating whole-home backup versus heavy portable solar generators for off-grid and emergency preparedness. This is the exact upgrade you need before your next trip.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This EF EcoFlow TITAN 5000 Classic Power S... takes 5 minutes to install yourself and permanently eliminates noise headaches on the road." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This EF EcoFlow TITAN 5000 Classic Power S... takes 5 minutes to install yourself and permanently eliminates noise headaches on the road.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without EF EcoFlow TITAN 5000 Classic Power S... in your storage bay." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without EF EcoFlow TITAN 5000 Classic Power S... in your storage bay.</p>
                     </div>
                         </div>
                     </div>
@@ -178707,6 +178707,93 @@ White</h3>
                 </div>
             </div>
         </div>
+        <div class="product-card candidate" data-title="ahd1080p backup camera for cars, ccd sensor (outperforms cmos),black b0gf27bwj6" data-type="candidate" data-changed="none" data-score="55.65" data-price="31.99" data-bsr="5617">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-candidate">RESEARCH CANDIDATE</span>
+                    <span class="score-pill">⭐ 55.6 / 100</span>
+                    
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0GF27BWJ6</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg" alt="AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black">AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$31.99</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#5,617 in Electronics</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0GF27BWJ6" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=AHD1080P+Backup+Camera+for+Cars%2C+CCD+Sensor+%28Outperforms+CMO" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">Crystal-clear night vision addresses a universal driving anxiety, and the dual no-drill mounting options lower the friction barrier for DIY installers.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">Wired RCA camera installations require routing cables through vehicle bodies, which can intimidate casual RVers who prefer truly wireless systems.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with noise: Discussing how factory RV and car backup cameras go completely blind at night, and asking fellow travelers if they&#x27;ve upgraded to a true CCD sensor with low-light boost. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with noise: Discussing how factory RV and car backup cameras go completely blind at night, and asking fellow travelers if they&#x27;ve upgraded to a true CCD sensor with low-light boost. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This AHD1080P Backup Camera for Cars takes 5 minutes to install yourself and permanently eliminates noise headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This AHD1080P Backup Camera for Cars takes 5 minutes to install yourself and permanently eliminates noise headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without AHD1080P Backup Camera for Cars in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without AHD1080P Backup Camera for Cars in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <div class="product-card candidate" data-title="2 sets awning mounting brackets for roof rack,universal quick-release b0hc5zyk5j" data-type="candidate" data-changed="none" data-score="55.60" data-price="89.00" data-bsr="198231">
             <div class="card-top-bar">
                 <div class="badge-group">
@@ -189156,11 +189243,11 @@ White</h3>
                 </div>
             </div>
         </div>
-        <div class="product-card candidate" data-title="4pcs backup camera rain shield with curved black pvc canopy and adhesive backed mounting b0hl8cd5kf" data-type="candidate" data-changed="none" data-score="54.05" data-price="7.99" data-bsr="4698">
+        <div class="product-card candidate" data-title="4pcs backup camera rain shield with curved black pvc canopy and adhesive backed mounting b0hl8cd5kf" data-type="candidate" data-changed="none" data-score="54.10" data-price="7.99" data-bsr="4068">
             <div class="card-top-bar">
                 <div class="badge-group">
                     <span class="status-pill badge-candidate">RESEARCH CANDIDATE</span>
-                    <span class="score-pill">⭐ 54.0 / 100</span>
+                    <span class="score-pill">⭐ 54.1 / 100</span>
                     <span class="archetype-pill">👁️ Driving & Visibility Defense</span>
                     
                 </div>
@@ -189184,7 +189271,7 @@ White</h3>
                     </div>
                     <div class="meta-item">
                         <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#4,698 in Electronics</span>
+                        <span class="meta-val bsr-val">#4,068 in Electronics</span>
                     </div>
                 </div>
 
@@ -189209,20 +189296,20 @@ White</h3>
                         <div class="tab-pane pane-why active">
                             <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
                             
-                            <p class="insight-text">At a sub-$10 price point, this micro-cost upgrade solves the universal frustration of blinded backup camera lenses during heavy rainstorms. Its tool-free peel-and-stick install makes it an instant impulse buy for RVers tired of wiping off camera lenses in the mud.</p>
+                            <p class="insight-text">It solves an annoying everyday towing frustration at an ultra-low impulse price point with zero technical installation required. The peel-and-stick design makes it an effortless DIY add-on for any rig.</p>
                         </div>
                         <div class="tab-pane pane-risk">
                             <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">Because it is a low-priced commodity item with simple PVC construction, some buyers might experience adhesive failure under extreme highway wind speeds or baking summer sun.</p>
+                            <p class="insight-text">At a sub-$10 price point, perceived value is low and some users might consider it an easily skippable accessory or worry about adhesive failure under highway wind speeds.</p>
                         </div>
                         <div class="tab-pane pane-angles">
                             
                     <div class="insight-row angle-row">
                         <div class="insight-header">
                             <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with temperature: Stop letting a single rainstorm or muddy road trip blind your RV backup camera when trying to back into tight dark campsites at night. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with temperature: Never back into a campsite blind again because of a soaked or rain-blurred backup camera lens during downpours. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
                         </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with temperature: Stop letting a single rainstorm or muddy road trip blind your RV backup camera when trying to back into tight dark campsites at night. This is the exact upgrade you need before your next trip.</p>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with temperature: Never back into a campsite blind again because of a soaked or rain-blurred backup camera lens during downpours. This is the exact upgrade you need before your next trip.</p>
                     </div>
                     <div class="insight-row angle-row">
                         <div class="insight-header">
@@ -199300,93 +199387,6 @@ White</h3>
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without RV Fiberglass Gloss Oil Shine Restorer in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without RV Fiberglass Gloss Oil Shine Restorer in your storage bay.</p>
-                    </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="product-card candidate" data-title="ahd1080p backup camera for cars, ccd sensor (outperforms cmos),black b0gf27bwj6" data-type="candidate" data-changed="none" data-score="52.65" data-price="31.99" data-bsr="5200">
-            <div class="card-top-bar">
-                <div class="badge-group">
-                    <span class="status-pill badge-candidate">RESEARCH CANDIDATE</span>
-                    <span class="score-pill">⭐ 52.6 / 100</span>
-                    
-                    
-                </div>
-                <span class="asin-pill">ASIN: B0GF27BWJ6</span>
-            </div>
-
-            <!-- Single Product Image -->
-            <div class="product-image-box">
-                <img src="https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg" alt="AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
-            </div>
-
-            <!-- Card Content -->
-            <div class="card-body">
-                <h3 class="product-title" title="AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black">AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black</h3>
-
-                <!-- BSR and Price Meta -->
-                <div class="bsr-meta-box">
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Price</span>
-                        <span class="meta-val highlight">$31.99</span>
-                    </div>
-                    <div class="meta-item">
-                        <span class="meta-label">Amazon Best Sellers Rank</span>
-                        <span class="meta-val bsr-val">#5,200 in Electronics</span>
-                    </div>
-                </div>
-
-                <!-- Stores Arbitrage Row -->
-                <div class="stores-row">
-                    <a href="https://www.amazon.com/dp/B0GF27BWJ6" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
-                        🛒 View on Amazon ↗
-                    </a>
-                    <a href="https://www.walmart.com/search?q=AHD1080P+Backup+Camera+for+Cars%2C+CCD+Sensor+%28Outperforms+CMO" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
-                        🔵 Walmart (Check Walmart) ↗
-                    </a>
-                </div>
-
-                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
-                <div class="insights-box">
-                    <div class="card-tabs">
-                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
-                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
-                    </div>
-                    <div class="tab-panes">
-                        <div class="tab-pane pane-why active">
-                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
-                            
-                            <p class="insight-text">Provides an upgraded 1080P CCD sensor and large F1.5 aperture solving poor nighttime visibility for drivers. However, as a wired generic backup camera, it lacks the specialized wireless convenience required for major RV travel trailers.</p>
-                        </div>
-                        <div class="tab-pane pane-risk">
-                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
-                            <p class="insight-text">Requires running wires from the rear of the vehicle to the head unit, which is notoriously difficult on long travel trailers and larger motorhomes compared to wireless or dedicated RV systems.</p>
-                        </div>
-                        <div class="tab-pane pane-angles">
-                            
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with noise: Discussing frustrating blind spots and grainy night-time reversing in older tow vehicles or mini RVs where factory cameras fail completely. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with noise: Discussing frustrating blind spots and grainy night-time reversing in older tow vehicles or mini RVs where factory cameras fail completely. This is the exact upgrade you need before your next trip.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This AHD1080P Backup Camera for Cars takes 5 minutes to install yourself and permanently eliminates noise headaches on the road." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This AHD1080P Backup Camera for Cars takes 5 minutes to install yourself and permanently eliminates noise headaches on the road.</p>
-                    </div>
-                    <div class="insight-row angle-row">
-                        <div class="insight-header">
-                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
-                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without AHD1080P Backup Camera for Cars in your storage bay." title="Copy Angle">📋 Copy</button>
-                        </div>
-                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without AHD1080P Backup Camera for Cars in your storage bay.</p>
                     </div>
                         </div>
                     </div>
@@ -266883,6 +266883,93 @@ White</h3>
                             <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 8330D3351 Thermostat fit for Coleman in your storage bay." title="Copy Angle">📋 Copy</button>
                         </div>
                         <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without 8330D3351 Thermostat fit for Coleman in your storage bay.</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="product-card candidate" data-title="rv short king bed sheet set, 72&quot; x 75&quot; - rv short king sheets - dark grey b0h6yjvryy" data-type="candidate" data-changed="none" data-score="46.25" data-price="39.99" data-bsr="5466">
+            <div class="card-top-bar">
+                <div class="badge-group">
+                    <span class="status-pill badge-candidate">RESEARCH CANDIDATE</span>
+                    <span class="score-pill">⭐ 46.2 / 100</span>
+                    
+                    
+                </div>
+                <span class="asin-pill">ASIN: B0H6YJVRYY</span>
+            </div>
+
+            <!-- Single Product Image -->
+            <div class="product-image-box">
+                <img src="https://m.media-amazon.com/images/I/51w+YjIROuL.jpg" alt="RV Short King Bed Sheet Set, 72&quot; x 75&quot; - RV Short King Sheets - Dark Grey" class="product-img" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=600&auto=format&fit=crop&q=80';" />
+            </div>
+
+            <!-- Card Content -->
+            <div class="card-body">
+                <h3 class="product-title" title="RV Short King Bed Sheet Set, 72&quot; x 75&quot; - RV Short King Sheets - Dark Grey">RV Short King Bed Sheet Set, 72&quot; x 75&quot; - RV Short King Sheets - Dark Grey</h3>
+
+                <!-- BSR and Price Meta -->
+                <div class="bsr-meta-box">
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Price</span>
+                        <span class="meta-val highlight">$39.99</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Amazon Best Sellers Rank</span>
+                        <span class="meta-val bsr-val">#5,466 in Automotive</span>
+                    </div>
+                </div>
+
+                <!-- Stores Arbitrage Row -->
+                <div class="stores-row">
+                    <a href="https://www.amazon.com/dp/B0H6YJVRYY" target="_blank" rel="noopener noreferrer" class="btn-store btn-amazon">
+                        🛒 View on Amazon ↗
+                    </a>
+                    <a href="https://www.walmart.com/search?q=RV+Short+King+Bed+Sheet+Set%2C+72%22+x+75%22+-+RV+Short+King+Sheet" target="_blank" rel="noopener noreferrer" class="btn-store btn-walmart">
+                        🔵 Walmart (Check Walmart) ↗
+                    </a>
+                </div>
+
+                <!-- Marketing & Commercial Insights (Tabbed Intelligence Component) -->
+                <div class="insights-box">
+                    <div class="card-tabs">
+                        <button type="button" class="tab-btn active" onclick="switchCardTab(this, 'why')">Why Converts</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'risk')">Risk Factor</button>
+                        <button type="button" class="tab-btn" onclick="switchCardTab(this, 'angles')">Ad Angles (3)</button>
+                    </div>
+                    <div class="tab-panes">
+                        <div class="tab-pane pane-why active">
+                            <div class="insight-header"><span class="insight-label-why">🎯 Why It Converts:</span></div>
+                            
+                            <p class="insight-text">Finding properly fitting bedding for non-standard RV mattress sizes is a universal pain point for camper owners. Tailored solutions eliminate daily bed-making frustration on the road.</p>
+                        </div>
+                        <div class="tab-pane pane-risk">
+                            <div class="insight-header"><span class="insight-label-risk">⚠️ Bottleneck / Risk:</span></div>
+                            <p class="insight-text">Bedding is a saturated commodity with intense brand competition and low visual novelty on social feeds, making impulse conversion difficult.</p>
+                        </div>
+                        <div class="tab-pane pane-angles">
+                            
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🗣️ Angle 1 (Campground Reality):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Nothing ruins a peaceful campground evening faster than dealing with comfort: Stop fighting with oversized household sheets on your camper bed! Finally, sheets specifically sized for RV short king mattresses that actually stay put. This is the exact upgrade you need before your next trip." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Nothing ruins a peaceful campground evening faster than dealing with comfort: Stop fighting with oversized household sheets on your camper bed! Finally, sheets specifically sized for RV short king mattresses that actually stay put. This is the exact upgrade you need before your next trip.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">💡 Angle 2 (Practical RV Fix):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="Skip the crazy dealership markups and $150/hr RV mechanic fees. This RV Short King Bed Sheet Set takes 5 minutes to install yourself and permanently eliminates comfort headaches on the road." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">Skip the crazy dealership markups and $150/hr RV mechanic fees. This RV Short King Bed Sheet Set takes 5 minutes to install yourself and permanently eliminates comfort headaches on the road.</p>
+                    </div>
+                    <div class="insight-row angle-row">
+                        <div class="insight-header">
+                            <span class="insight-label-angle">🚀 Angle 3 (Travel Peace of Mind):</span>
+                            <button class="btn-copy-sm" onclick="copySnippet(this)" data-copy="The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without RV Short King Bed Sheet Set in your storage bay." title="Copy Angle">📋 Copy</button>
+                        </div>
+                        <p class="insight-text">The difference between a stressful RV trip and genuine camping freedom comes down to having the right setup. Don&#x27;t hit the road or boondock without RV Short King Bed Sheet Set in your storage bay.</p>
                     </div>
                         </div>
                     </div>
