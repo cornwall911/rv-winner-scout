@@ -566,7 +566,7 @@
     "type": "winner",
     "score": 89.25,
     "price": 279.95,
-    "bsr": 304529,
+    "bsr": 440263,
     "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
@@ -21329,17 +21329,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 58.5,
-    "price": 269.0,
-    "bsr": 184495,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHRWVKDZ",
     "title": "RV Reading Lights Interior 12V with USB-A/C Charging Ports 2PCS Big Size",
     "type": "candidate",
@@ -23713,6 +23702,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/510rldH-w+L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKM6P777",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 54.5,
+    "price": 269.0,
+    "bsr": 260441,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
@@ -34606,17 +34606,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HS52BQR4",
-    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
-    "type": "candidate",
-    "score": 46.0,
-    "price": 253.12,
-    "bsr": 268116,
-    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJWDNDG6",
     "title": "2 Pack Dual 20 lb Propane Tank Cover Rv Trailer, Black, Oxford",
     "type": "candidate",
@@ -41236,6 +41225,17 @@
     "bsr": 355472,
     "image_url": "https://m.media-amazon.com/images/I/61aNpX6+x0L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGXK1GCZ",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HS52BQR4",
+    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
+    "type": "candidate",
+    "score": 40.0,
+    "price": 253.12,
+    "bsr": 412656,
+    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
     "walmart_url": null
   },
   {
