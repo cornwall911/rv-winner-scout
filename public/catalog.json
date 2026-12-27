@@ -1320,6 +1320,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMQTWMT6",
+    "title": "AUTO-VOX Solar Backup Camera Wireless, 1 Minute Easy Install, 6&quot; Monitor",
+    "type": "winner",
+    "score": 84.6,
+    "price": 127.49,
+    "bsr": 16150,
+    "image_url": "https://m.media-amazon.com/images/I/81CXscJEfXL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMQTWMT6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKYXJH9L",
     "title": "8KW Diesel Heater, 12V/24V Parking Heater with App Control and LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
     "type": "winner",
@@ -2860,17 +2871,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMQTWMT6",
-    "title": "AUTO-VOX Solar Backup Camera Wireless, 1 Minute Easy Install, 6&quot; Monitor",
-    "type": "winner",
-    "score": 81.35,
-    "price": 127.49,
-    "bsr": 16138,
-    "image_url": "https://m.media-amazon.com/images/I/81CXscJEfXL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMQTWMT6",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF7Z18Y3",
     "title": "12V RV Macerator Pump, 20.5 Ft Extended Cables, 12 GPM, Storage Box",
     "type": "winner",
@@ -3448,7 +3448,7 @@
     "type": "winner",
     "score": 80.05,
     "price": 99.99,
-    "bsr": 19281,
+    "bsr": 25457,
     "image_url": "https://m.media-amazon.com/images/I/619SBhXQIUL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HB93HBK6",
     "walmart_url": null
@@ -17374,7 +17374,7 @@
     "type": "should_test",
     "score": 56.0,
     "price": 12.99,
-    "bsr": 21578,
+    "bsr": 25159,
     "image_url": "https://m.media-amazon.com/images/I/71RU3wCIaNL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GDP6ZJ6G",
     "walmart_url": null
@@ -31471,17 +31471,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HS6ZCDGC",
-    "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable with Three Modes",
-    "type": "candidate",
-    "score": 48.1,
-    "price": 19.99,
-    "bsr": 20560,
-    "image_url": "https://m.media-amazon.com/images/I/71uiOwt5+tL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS6ZCDGC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCZKHZSG",
     "title": "2 Pack Collapsible Wash Basin Foldable Medium Small Laundry Tub with 2 Hook Space-Saving Portable Folding Sink for Camping Dishwashing Bottles RV Travel",
     "type": "candidate",
@@ -39094,17 +39083,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H7C1TRZD",
-    "title": "Double-Layer Heavy-Duty Tow Strap with Hooks – 60,000 lb Breaking Strength",
-    "type": "candidate",
-    "score": 42.0,
-    "price": 89.98,
-    "bsr": 24518,
-    "image_url": "https://m.media-amazon.com/images/I/71yGNyaF9mL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H7C1TRZD",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H1L4PBKS",
     "title": "Amazon Basics Shackle Hitch Receiver, Steel, 3/4&quot; D-Ring, 12,408 lbs Working Load, 62,040 lbs Break Strength, Fits 2&quot; Receivers, for Trail Towing and Recovery, 1-Pack",
     "type": "candidate",
@@ -40953,6 +40931,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H7C1TRZD",
+    "title": "Double-Layer Heavy-Duty Tow Strap with Hooks – 60,000 lb Breaking Strength",
+    "type": "candidate",
+    "score": 40.25,
+    "price": 89.98,
+    "bsr": 24516,
+    "image_url": "https://m.media-amazon.com/images/I/71yGNyaF9mL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H7C1TRZD",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCYFW7SQ",
     "title": "Zvrixe 0.6&quot; 30FT RV Black Vinyl Insert Trim Molding Screw Cover | Compatible with RV Marine Camper Travel Trailer",
     "type": "candidate",
@@ -42512,6 +42501,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51VGDCzSVWL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HVKCJ99Y",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HS6ZCDGC",
+    "title": "Solar LED Car Trunk Light Gravity Sensor Auto On Off Type-C Rechargeable with Three Modes",
+    "type": "candidate",
+    "score": 38.95,
+    "price": 19.99,
+    "bsr": 24353,
+    "image_url": "https://m.media-amazon.com/images/I/71uiOwt5+tL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS6ZCDGC",
     "walmart_url": null
   },
   {
