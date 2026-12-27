@@ -264,6 +264,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRK9WDMD",
+    "title": "Solar Wireless Backup Camera, 5&quot; 1080P DVR Monitor, 2-Min No-Wiring Installation Back Up Camera, 4800mAh Battery, Stable Sign",
+    "type": "winner",
+    "score": 90.0,
+    "price": 98.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71PUp0zmnaL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRK9WDMD",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HKJ3GQXS",
     "title": "2027 New Wall Ac Unit, 1800W Ductless Portable 2-in-1 Cooling &amp; PTC Heating, Wall Mount Air Conditioner with Remote, Quiet Op",
     "type": "winner",
@@ -646,17 +657,6 @@
     "bsr": 248322,
     "image_url": "https://m.media-amazon.com/images/I/71gPPAche+L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMCDXLSM",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRK9WDMD",
-    "title": "Solar Wireless Backup Camera, 5&quot; 1080P DVR Monitor, 2-Min No-Wiring Installation Back Up Camera, 4800mAh Battery, Stable Signal, IP69K Waterproof Reverse Camera for Car, SUV, Pickup, Truck, Trailer",
-    "type": "winner",
-    "score": 89.15,
-    "price": 98.99,
-    "bsr": 13734,
-    "image_url": "https://m.media-amazon.com/images/I/71PUp0zmnaL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRK9WDMD",
     "walmart_url": null
   },
   {
@@ -1936,17 +1936,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HK862C8P",
-    "title": "3600W Portable Power Station PowerMax 3600PE with 200W Solar Panel",
-    "type": "winner",
-    "score": 82.9,
-    "price": 1099.0,
-    "bsr": 36437,
-    "image_url": "https://m.media-amazon.com/images/I/81Pm-MwA0KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK862C8P",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H14QPC23",
     "title": "8&#x27; x 10&#x27;3&quot; RV Awning Privacy Shade with Zipper, 90% UV Block, Shadow Black | 8&#x27; x 10&#x27;3&quot;, Shadow Black; breathable zipper mesh",
     "type": "winner",
@@ -1999,17 +1988,6 @@
     "bsr": 301272,
     "image_url": "https://m.media-amazon.com/images/I/71bio0Qhj6L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HD5Z3CMC",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRYFFJ2R",
-    "title": "BLUETTI Elite 200 mini Portable Power Station 2009.6Wh Solar Generator | 4 1500W AC Ports, 3000W Surge, Fast Charge, 12V 30A",
-    "type": "winner",
-    "score": 82.75,
-    "price": 849.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/7123yvSMGzL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRYFFJ2R",
     "walmart_url": null
   },
   {
@@ -3564,6 +3542,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK862C8P",
+    "title": "3600W Portable Power Station PowerMax 3600PE with 200W Solar Panel",
+    "type": "should_test",
+    "score": 79.75,
+    "price": 1099.0,
+    "bsr": 46128,
+    "image_url": "https://m.media-amazon.com/images/I/81Pm-MwA0KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK862C8P",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJQR82WN",
     "title": "PECRON E2400LFP 2048Wh/2400W, Fast Charging in 1.5 Hrs for Emergencies, Camping, RV, Home Use",
     "type": "should_test",
@@ -4048,17 +4037,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCHRD3VH",
-    "title": "Mental RV Door Lock Keyless Entry with Keypad/Handle/Remotes/Keys",
-    "type": "should_test",
-    "score": 78.75,
-    "price": 90.99,
-    "bsr": 25502,
-    "image_url": "https://m.media-amazon.com/images/I/6155yBbsZNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCHRD3VH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H94VKD5F",
     "title": "DaranEner Portable Power Station 576Wh, 600W AC Output (1200W Peak) | 100W PD USB-C Charge, 1.5Hr Fast Recharge, 3 AC Outlets",
     "type": "should_test",
@@ -4067,6 +4045,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81S2cRpB5LL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H94VKD5F",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRYFFJ2R",
+    "title": "BLUETTI Elite 200 mini Portable Power Station 2009.6Wh Solar Generator",
+    "type": "should_test",
+    "score": 78.6,
+    "price": 849.0,
+    "bsr": 43825,
+    "image_url": "https://m.media-amazon.com/images/I/7123yvSMGzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRYFFJ2R",
     "walmart_url": null
   },
   {
@@ -5588,17 +5577,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKTPFSDC",
-    "title": "WEN 5250-Watt Dual Fuel Electric Start Inverter Generator (DF525iX)",
-    "type": "should_test",
-    "score": 75.25,
-    "price": 789.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81XdBRaXHFL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKTPFSDC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H2YGNTMR",
     "title": "2 Pack Wireless Motion Sensor Truck Bed Lights Battery Powered",
     "type": "should_test",
@@ -6204,6 +6182,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC7HKS1R",
+    "title": "CTOLITY XP1000 1800W Portable Power Station with 100W Solar Panel | Peak 3600W, 1 Hr Fast Charge, 100W USB-C Output, 20ms UPS",
+    "type": "should_test",
+    "score": 73.5,
+    "price": 579.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81wuCwYZmWL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC7HKS1R",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2M6D97S",
     "title": "Portable Power Station 3600Wh PowerMax 3600 SE With 2x200W Solar Panel | 3600W (Surge 7200W) Output, LiFePO4 Solar Generator",
     "type": "should_test",
@@ -6212,6 +6201,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Gv0SBCFRL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2M6D97S",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0F7L6LJ7N",
+    "title": "BLAVOR Power Bank Station, 236.8Wh/64,000 mAh Portable Power Station, 165W USB-C Output, Wireless Charger, IP67 Waterproof Camping Lantern, Small Generator for Laptop, Outdoor, Travel, and Emergencies",
+    "type": "should_test",
+    "score": 73.45,
+    "price": 128.99,
+    "bsr": 56901,
+    "image_url": "https://m.media-amazon.com/images/I/716NW68wCoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0F7L6LJ7N",
     "walmart_url": null
   },
   {
@@ -6479,6 +6479,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMCFPTRT",
+    "title": "OUKITEL P5000 Plus 5120Wh Portable Power Station, 3600W AC Output | (5000W Surge), 120V/240V Dual Voltage, 1800W AC Fast Char",
+    "type": "should_test",
+    "score": 72.75,
+    "price": 1849.0,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61D-xH-pAqL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCFPTRT",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GYPSSZ5H",
     "title": "Anker SOLIX F3800 Plus Portable Power Station and 400W Solar Panel, 3,840Wh",
     "type": "should_test",
@@ -6520,17 +6531,6 @@
     "bsr": 167067,
     "image_url": "https://m.media-amazon.com/images/I/61CygObdRmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPL96S65",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLJVSJ6Q",
-    "title": "Portable Power Station 300W 296Wh Battery Generator with 360° Camping Light | 100W Type-C Fast Charging, 7 Ports, Pure Sine W",
-    "type": "should_test",
-    "score": 72.6,
-    "price": 129.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81INTd2COCL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLJVSJ6Q",
     "walmart_url": null
   },
   {
@@ -6586,17 +6586,6 @@
     "bsr": 48330,
     "image_url": "https://m.media-amazon.com/images/I/71VkXvTivKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGGSV85B",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMCFPTRT",
-    "title": "OUKITEL P5000 Plus 5120Wh Portable Power Station, 3600W AC Output | (5000W Surge), 120V/240V Dual Voltage, 1800W AC Fast Char",
-    "type": "should_test",
-    "score": 72.4,
-    "price": 1849.0,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61D-xH-pAqL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMCFPTRT",
     "walmart_url": null
   },
   {
@@ -6707,17 +6696,6 @@
     "bsr": 435873,
     "image_url": "https://m.media-amazon.com/images/I/51ldHEOkYtL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCR9YS2W",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC7HKS1R",
-    "title": "CTOLITY XP1000 1800W Portable Power Station with 100W Solar Panel | Peak 3600W, 1 Hr Fast Charge, 100W USB-C Output, 20ms UPS",
-    "type": "should_test",
-    "score": 72.0,
-    "price": 579.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81wuCwYZmWL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC7HKS1R",
     "walmart_url": null
   },
   {
@@ -7997,6 +7975,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLJVSJ6Q",
+    "title": "Portable Power Station 300W 296Wh Battery Generator with 360° Camping Light",
+    "type": "should_test",
+    "score": 68.85,
+    "price": 129.99,
+    "bsr": 46867,
+    "image_url": "https://m.media-amazon.com/images/I/81INTd2COCL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLJVSJ6Q",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2XN9729",
     "title": "AIVOLT 4200W Inverter Generator Gas Powered, Portable Open Frame Generator",
     "type": "should_test",
@@ -8159,6 +8148,17 @@
     "bsr": 303971,
     "image_url": "https://m.media-amazon.com/images/I/61BJtVbp-CL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGF73NJ3",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCHRD3VH",
+    "title": "Dyfizer Mental RV Door Lock Keyless Entry with Keypad/Handle/Remotes/Keys | Full metal RV lock with triple access, jam-free d",
+    "type": "should_test",
+    "score": 68.45,
+    "price": 90.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/6155yBbsZNL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCHRD3VH",
     "walmart_url": null
   },
   {
@@ -9512,6 +9512,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71vJkxMxo8L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HP1CGNV6",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKTPFSDC",
+    "title": "WEN 5250-Watt Dual Fuel Electric Start Inverter Generator (DF525iX)",
+    "type": "should_test",
+    "score": 66.25,
+    "price": 789.99,
+    "bsr": 43008,
+    "image_url": "https://m.media-amazon.com/images/I/81XdBRaXHFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKTPFSDC",
     "walmart_url": null
   },
   {
@@ -12606,6 +12617,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRYD85BS",
+    "title": "PowerSmart 4400-Watt Portable Generator with CO Sensor Inverter Technology | Outdoor Power Equipment Generator Cover,RV Ready",
+    "type": "should_test",
+    "score": 62.5,
+    "price": 359.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/619CNcuqmML._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRYD85BS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HLZ3WG5X",
     "title": "BILT HARD 2500W Gasoline Inverter Generator",
     "type": "should_test",
@@ -13549,17 +13571,6 @@
     "bsr": 502786,
     "image_url": "https://m.media-amazon.com/images/I/71cCgqBTCsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHH1CFCZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRYD85BS",
-    "title": "PowerSmart 4400-Watt Portable Generator with CO Sensor Inverter Technology | Outdoor Power Equipment Generator Cover,RV Ready",
-    "type": "should_test",
-    "score": 61.65,
-    "price": 359.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/619CNcuqmML._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRYD85BS",
     "walmart_url": null
   },
   {
@@ -15166,6 +15177,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ujM8CifvL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0CGG2JQ8Z",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HR3T1FT6",
+    "title": "110V to 12V/24V Diesel Air Heater Power Converter Adapter",
+    "type": "should_test",
+    "score": 59.5,
+    "price": 22.99,
+    "bsr": 77842,
+    "image_url": "https://m.media-amazon.com/images/I/61V3XHjyPEL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HR3T1FT6",
     "walmart_url": null
   },
   {
@@ -20009,6 +20031,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGRDG4SM",
+    "title": "JIORRIO 268 LED RV Solar Lights Outdoor, Magnetic Mount, IP65 Waterproof | Magnetic Solar Lights Outdoor with Motion Sensor,3",
+    "type": "candidate",
+    "score": 64.1,
+    "price": 35.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81FGB5kYP9L._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGRDG4SM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCB4277M",
     "title": "Van Tailgate Awning Cover, Oxford Fabric Thickened Rear Barn Cover with Tie Rope, 71&quot; x 45&quot; Waterproof Canopy Sun Shade, Universal for RVs Trucks Vans Campers MPVs (Black)",
     "type": "candidate",
@@ -22935,17 +22968,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRKX9JWH",
-    "title": "Portable Hand Crank Generator and Hand Crank Charger, Emergency Power, USB Phone Charger, 1000mAh Battery, FM/Shortwave Radio, Dual LED Flashlight &amp; Electric Coil Lighter for Camping, Hiking, Outages",
-    "type": "candidate",
-    "score": 55.5,
-    "price": 29.9,
-    "bsr": 57333,
-    "image_url": "https://m.media-amazon.com/images/I/61NZ7XiFoFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRKX9JWH",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ7CDQWZ",
     "title": "Heavy Duty RV Roof Cover Waterproof Fits 16 to 41ft RVs (Grey, 21.33 * 9.84ft)",
     "type": "candidate",
@@ -24450,17 +24472,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71xKmNJ9vcL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKRN1XTR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJR84BR5",
-    "title": "Portable High Power Hand Crank Generator, Aluminum Survival Gear | Aviation Aluminum Build, Plasma Arc Igniter, FM/SW Radio &amp;",
-    "type": "candidate",
-    "score": 53.95,
-    "price": 32.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61h5Wf1fQHL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJR84BR5",
     "walmart_url": null
   },
   {
@@ -26441,6 +26452,17 @@
     "bsr": 71418,
     "image_url": "https://m.media-amazon.com/images/I/61vgCOUdq1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HT12C33W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRKX9JWH",
+    "title": "Portable Hand Crank Generator and Hand Crank Charger, Emergency Power, USB Phone Charger, 1000mAh Battery, FM/Shortwave Radio, Dual LED Flashlight &amp; Electric Coil Lighter for Camping, Hiking, Outages",
+    "type": "candidate",
+    "score": 51.9,
+    "price": 29.9,
+    "bsr": 42354,
+    "image_url": "https://m.media-amazon.com/images/I/61NZ7XiFoFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRKX9JWH",
     "walmart_url": null
   },
   {
@@ -29436,6 +29458,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG5LMX47",
+    "title": "50 Amp Generator Cord 50 FT NEMA 14-50P to SS2-50R RV Extension Cord",
+    "type": "candidate",
+    "score": 49.75,
+    "price": 199.99,
+    "bsr": 66215,
+    "image_url": "https://m.media-amazon.com/images/I/71ngi3eId7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG5LMX47",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMCCQKV1",
     "title": "Haoguo 500W Boat Engine Compartment Heater, 40°F ON/50°F OFF, Yellow",
     "type": "candidate",
@@ -32362,6 +32395,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJR84BR5",
+    "title": "Portable High Power Hand Crank Generator, Aluminum Survival Gear",
+    "type": "candidate",
+    "score": 47.55,
+    "price": 32.99,
+    "bsr": 49347,
+    "image_url": "https://m.media-amazon.com/images/I/61h5Wf1fQHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJR84BR5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HPSWLB37",
     "title": "RV Antenna Amplified Roof Mount 4K 1080P for All TVs, 10m Cable",
     "type": "candidate",
@@ -34023,17 +34067,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HN53ZBDL",
-    "title": "200W Car Inverter, DC 12V to DC 110V Voltage Converter,for Cars, Truck, RV",
-    "type": "candidate",
-    "score": 46.5,
-    "price": 17.99,
-    "bsr": 81698,
-    "image_url": "https://m.media-amazon.com/images/I/71PwchDWfIL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HN53ZBDL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HD7K2ZBQ",
     "title": "R001326BLK 12V Electric RV Awning Motor Compatible with Carefree Travel&#x27;r | R001326 Camper Awning Motor Drive Repair Assembly",
     "type": "candidate",
@@ -34980,6 +35013,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNRLVPB8",
+    "title": "Manual Hand Crank Phone Chargers Dynamo USB Charger for Power Outages,2Pack",
+    "type": "candidate",
+    "score": 45.55,
+    "price": 13.39,
+    "bsr": 45702,
+    "image_url": "https://m.media-amazon.com/images/I/61qipMYZfWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNRLVPB8",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGX95PF5",
     "title": "Car Step Stool for SUV &amp; Truck, Heavy Duty with Handle for Elderly",
     "type": "candidate",
@@ -35472,6 +35516,17 @@
     "bsr": 43274,
     "image_url": "https://m.media-amazon.com/images/I/61kc2v1QdGL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCV44N1N",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HN53ZBDL",
+    "title": "200W Car Inverter, DC 12V to DC 110V Voltage Converter,for Cars, Truck, RV",
+    "type": "candidate",
+    "score": 45.0,
+    "price": 14.99,
+    "bsr": 57335,
+    "image_url": "https://m.media-amazon.com/images/I/71PwchDWfIL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HN53ZBDL",
     "walmart_url": null
   },
   {
@@ -38027,17 +38082,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HG5LMX47",
-    "title": "50 Amp Generator Cord 50 FT NEMA 14-50P to SS2-50R RV Extension Cord",
-    "type": "candidate",
-    "score": 43.0,
-    "price": 199.99,
-    "bsr": 53247,
-    "image_url": "https://m.media-amazon.com/images/I/71ngi3eId7L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG5LMX47",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCYY118C",
     "title": "RV Electric Tongue Jack Cover Large Size, Trailer Chain Holder Organizer",
     "type": "candidate",
@@ -40213,17 +40257,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71eGHxizryL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFM2YDB8",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNRLVPB8",
-    "title": "Manual Hand Crank Phone Chargers Dynamo USB Charger for Power Outages,2Pack",
-    "type": "candidate",
-    "score": 41.0,
-    "price": 13.39,
-    "bsr": 49204,
-    "image_url": "https://m.media-amazon.com/images/I/61qipMYZfWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNRLVPB8",
     "walmart_url": null
   },
   {
@@ -42578,6 +42611,17 @@
     "bsr": 1206026,
     "image_url": "https://m.media-amazon.com/images/I/41TyfXVwAsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQK4M5CX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKNBLHL7",
+    "title": "slakly 50 Amp RV Replacement Female Connector, SS2-50R, Angled ETL Listed | 125/250V AC Rating, Twist-Lock Ring with Cable St",
+    "type": "candidate",
+    "score": 39.0,
+    "price": 25.89,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71-8fOcTbeL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKNBLHL7",
     "walmart_url": null
   },
   {
@@ -45892,17 +45936,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKNBLHL7",
-    "title": "slakly 50 Amp RV Replacement Female Connector, SS2-50R, Angled ETL Listed | 125/250V AC Rating, Twist-Lock Ring with Cable St",
-    "type": "candidate",
-    "score": 34.25,
-    "price": 26.89,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71-8fOcTbeL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKNBLHL7",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHCY2KL7",
     "title": "Gas Can Holder for Trailer, 1 Pack Jerry Can Holder, Only Rack Storage",
     "type": "candidate",
@@ -46197,6 +46230,17 @@
     "bsr": 13530,
     "image_url": "https://m.media-amazon.com/images/I/41yst5ttAKL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HD5MLZLG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMBJJW3N",
+    "title": "50 Amp Twist-Lock Female Connector, SS2-50R Locking Female Plug, 125/250V | for RV/Marine/Generator/Home Use, 45° Cable-Prote",
+    "type": "candidate",
+    "score": 34.0,
+    "price": 25.99,
+    "bsr": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KfEBxuECL._AC_UL300_SR300,200_.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMBJJW3N",
     "walmart_url": null
   },
   {
@@ -49907,17 +49951,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMBJJW3N",
-    "title": "50 Amp Twist-Lock Female Connector, SS2-50R Locking Female Plug, 125/250V | for RV/Marine/Generator/Home Use, 45° Cable-Prote",
-    "type": "candidate",
-    "score": 28.25,
-    "price": 29.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KfEBxuECL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMBJJW3N",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6JGVLF6",
     "title": "Automobile Interior Trim Strip, 9.84FT Flexible Leather Decorative Line, DIY Gap Moulding Trim Sticker for Door &amp; Dashboard, Universal for SUV Truck RV (Black)",
     "type": "candidate",
@@ -51810,6 +51843,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HDJ6SGJ5",
+    "title": "30pcs T10 12V 5W 194 168 W5W Light Bulb for Dash, Interior Light",
+    "type": "candidate",
+    "score": 20.0,
+    "price": 9.99,
+    "bsr": 82364,
+    "image_url": "https://m.media-amazon.com/images/I/71LD1-uBYoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDJ6SGJ5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HH8Y489X",
     "title": "9.84Ft 1/4 Fuel Hose,Heat-Proof 1/4 Fuel Line Clean for Motorcycles/ATVs",
     "type": "candidate",
@@ -51862,17 +51906,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61FFOukHKOL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRGXRVH",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDJ6SGJ5",
-    "title": "30pcs 194 Bulb, 168 W5W T10 12V 5W Clear Lights Bulbs 1/4 Wedge Base",
-    "type": "candidate",
-    "score": 19.7,
-    "price": 9.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/71LD1-uBYoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDJ6SGJ5",
     "walmart_url": null
   },
   {
