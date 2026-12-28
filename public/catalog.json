@@ -500,7 +500,7 @@
     "type": "winner",
     "score": 89.4,
     "price": 239.99,
-    "bsr": 115358,
+    "bsr": 144207,
     "image_url": "https://m.media-amazon.com/images/I/716N7nKiHyL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF8FMS5G",
     "walmart_url": null
@@ -1342,17 +1342,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKYXJH9L",
-    "title": "8KW Diesel Heater, 12V/24V Parking Heater with App Control and LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
-    "type": "winner",
-    "score": 84.5,
-    "price": 97.99,
-    "bsr": 136966,
-    "image_url": "https://m.media-amazon.com/images/I/61Fl1DvaXbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKYXJH9L",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HK78CJLJ",
     "title": "12V RV Air Conditioner, DC RV AC Unit 11,000 BTU Cooling and 3,500 BTU Heating, 12V AC Unit with Heat, Rooftop Camper Air Conditioner for RVs, Vans, Trucks, Trailers, Boats",
     "type": "winner",
@@ -1504,6 +1493,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51HxY9xWA5L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H1KVL7GH",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKYXJH9L",
+    "title": "8KW Diesel Heater, 12V/24V Parking Heater with App Control and LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
+    "type": "winner",
+    "score": 83.85,
+    "price": 97.99,
+    "bsr": 287093,
+    "image_url": "https://m.media-amazon.com/images/I/61Fl1DvaXbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKYXJH9L",
     "walmart_url": null
   },
   {
@@ -1856,17 +1856,6 @@
     "bsr": 372059,
     "image_url": "https://m.media-amazon.com/images/I/61svrBJGrTL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBB8DNJN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGRDPTB4",
-    "title": "BJTDLLX 12V Air Conditioner, Mini Split 12V AC Unit for RV Truck Trailer | 600W Universal Air Conditioner with Internal &amp; Ext",
-    "type": "winner",
-    "score": 83.0,
-    "price": null,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71OAmOGYvKL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGRDPTB4",
     "walmart_url": null
   },
   {
@@ -4122,6 +4111,17 @@
     "bsr": 56236,
     "image_url": "https://m.media-amazon.com/images/I/81uk6s3UXXL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HKSPKX1X",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGRDPTB4",
+    "title": "12V Air Conditioner, Mini Split 12V AC Unit for RV Truck Trailer",
+    "type": "should_test",
+    "score": 78.55,
+    "price": 169.99,
+    "bsr": 143772,
+    "image_url": "https://m.media-amazon.com/images/I/71OAmOGYvKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGRDPTB4",
     "walmart_url": null
   },
   {
@@ -15158,6 +15158,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPT988RK",
+    "title": "400W Bilge Heater — Boat, RV &amp; Camper Heater for Winter Freeze Protection",
+    "type": "should_test",
+    "score": 59.5,
+    "price": 139.99,
+    "bsr": 127383,
+    "image_url": "https://m.media-amazon.com/images/I/71fybd7yhjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPT988RK",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2YHPGJT",
     "title": "Dulepax RV Awning Fabric Replacement, 19.5oz Heavy Duty Camper Awning | 15&#x27;2&#x27;&#x27; Fabric with Pull Strap, 5-Layer Vinyl, UV-Resi",
     "type": "should_test",
@@ -18403,17 +18414,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPT988RK",
-    "title": "400W Bilge Heater — Boat, RV &amp; Camper Heater for Winter Freeze Protection",
-    "type": "should_test",
-    "score": 54.6,
-    "price": 139.99,
-    "bsr": 104727,
-    "image_url": "https://m.media-amazon.com/images/I/71fybd7yhjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPT988RK",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HNW4GM5Z",
     "title": "Tow Tether Trailer Breakaway Kit with Coiled Cable and Switch",
     "type": "should_test",
@@ -18876,17 +18876,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HPTCVMR9",
-    "title": "400W Bilge Heater for Boats, RVs &amp; Campers, Automatic Freeze Protection",
-    "type": "should_test",
-    "score": 53.15,
-    "price": 119.99,
-    "bsr": 135934,
-    "image_url": "https://m.media-amazon.com/images/I/71Gl6OuiGXL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPTCVMR9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HPT6XTX9",
     "title": "Boat Engine Compartment Heater 500W Bilge Heater with Automatic Thermostat",
     "type": "should_test",
@@ -18895,6 +18884,17 @@
     "bsr": 114045,
     "image_url": "https://m.media-amazon.com/images/I/61EN1zSr+VL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPT6XTX9",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HRFVP79L",
+    "title": "Boat Engine Compartment Heater 400W, Bilge Heater for Boats",
+    "type": "should_test",
+    "score": 53.1,
+    "price": 129.99,
+    "bsr": 125297,
+    "image_url": "https://m.media-amazon.com/images/I/710bZ05QtML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRFVP79L",
     "walmart_url": null
   },
   {
@@ -18953,14 +18953,14 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HRFVP79L",
-    "title": "Boat Engine Compartment Heater 400W, Bilge Heater for Boats",
+    "asin": "B0HPSF9376",
+    "title": "Boat Engine Compartment Heater 800W Bilge Heater with Automatic Thermostat",
     "type": "should_test",
     "score": 52.95,
-    "price": 129.99,
-    "bsr": 155953,
-    "image_url": "https://m.media-amazon.com/images/I/710bZ05QtML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRFVP79L",
+    "price": 179.99,
+    "bsr": 145119,
+    "image_url": "https://m.media-amazon.com/images/I/61EN1zSr+VL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPSF9376",
     "walmart_url": null
   },
   {
@@ -19324,17 +19324,6 @@
     "bsr": 1581334,
     "image_url": "https://m.media-amazon.com/images/I/717J66eIxrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF4DSMT9",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPSF9376",
-    "title": "Boat Engine Compartment Heater 800W Bilge Heater with Automatic Thermostat",
-    "type": "should_test",
-    "score": 51.95,
-    "price": 179.99,
-    "bsr": 336297,
-    "image_url": "https://m.media-amazon.com/images/I/61EN1zSr+VL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPSF9376",
     "walmart_url": null
   },
   {
@@ -29282,6 +29271,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPTCVMR9",
+    "title": "400W Bilge Heater for Boats, RVs &amp; Campers, Automatic Freeze Protection",
+    "type": "candidate",
+    "score": 49.75,
+    "price": 119.99,
+    "bsr": 146005,
+    "image_url": "https://m.media-amazon.com/images/I/71Gl6OuiGXL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPTCVMR9",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HCCFFJKV",
     "title": "20 30 40lb Gas Carrying Handle, Slip Grip",
     "type": "candidate",
@@ -35387,6 +35387,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGXK1GCZ",
+    "title": "RV AC Vent Cover &amp; Filter Maintenance Kit Fit for Dometic 3104928.019",
+    "type": "candidate",
+    "score": 45.45,
+    "price": 26.99,
+    "bsr": 286028,
+    "image_url": "https://m.media-amazon.com/images/I/61aNpX6+x0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGXK1GCZ",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMBSWLNL",
     "title": "6 Step RV Steps with 2 Handrails, Heavy-Duty Non-Slip RV Stairs | Wide Platform for Hot Tub Spa Camper 5th Wheel Mobile Home",
     "type": "candidate",
@@ -40884,17 +40895,6 @@
     "bsr": 163349,
     "image_url": "https://m.media-amazon.com/images/I/61MJB0OLWML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ5VPFNR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGXK1GCZ",
-    "title": "RV AC Vent Cover &amp; Filter Maintenance Kit Fit for Dometic 3104928.019",
-    "type": "candidate",
-    "score": 40.75,
-    "price": 26.99,
-    "bsr": 493758,
-    "image_url": "https://m.media-amazon.com/images/I/61aNpX6+x0L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGXK1GCZ",
     "walmart_url": null
   },
   {
@@ -46915,6 +46915,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMK9BVY2",
+    "title": "12V Car Heater that Plugs into Cigarette Lighter,Defroster Defogger for Car Windshield,200W Fast Heating &amp; Cooling Fans,with Hidden Handle Portable Car Heaters for Vehicle",
+    "type": "candidate",
+    "score": 33.5,
+    "price": 20.99,
+    "bsr": 136260,
+    "image_url": "https://m.media-amazon.com/images/I/71n2MTk69YL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMK9BVY2",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H4QHVDSH",
     "title": "Propane Tank Base Stabilizer Tray 12.6 Inch Gas Cylinder Holder Stand | Black PP Gas Tank Storage Base for Home and RV Use",
     "type": "candidate",
@@ -47806,6 +47817,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HK3FR3XS",
+    "title": "RV Refrigerator Vent Cover Compatible with Dometic 65528",
+    "type": "candidate",
+    "score": 32.25,
+    "price": 28.0,
+    "bsr": 134675,
+    "image_url": "https://m.media-amazon.com/images/I/51+mgKYfXfL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HK3FR3XS",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8NBW4MG",
     "title": "2PCS RV Sewer Valve Handle Replacement, Metal Waste Valve Handle Kit",
     "type": "candidate",
@@ -48301,17 +48323,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMK9BVY2",
-    "title": "12V Car Heater that Plugs into Cigarette Lighter,Defroster Defogger for Car Windshield,200W Fast Heating &amp; Cooling Fans,with Hidden Handle Portable Car Heaters for Vehicle",
-    "type": "candidate",
-    "score": 31.5,
-    "price": 20.99,
-    "bsr": 166066,
-    "image_url": "https://m.media-amazon.com/images/I/71n2MTk69YL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMK9BVY2",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCJYLGZF",
     "title": "G350 Universal RV Replacement Key Set Compatible with Global Link Trailer Camper Locks, Include G301-G390 Series G391 CH751 R001 Pre Cut Keys",
     "type": "candidate",
@@ -48639,17 +48650,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51xSaYjLUJL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFS3F84L",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HK3FR3XS",
-    "title": "RV Refrigerator Vent Cover Compatible with Dometic 65528",
-    "type": "candidate",
-    "score": 31.25,
-    "price": 28.0,
-    "bsr": 148423,
-    "image_url": "https://m.media-amazon.com/images/I/51+mgKYfXfL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HK3FR3XS",
     "walmart_url": null
   },
   {
