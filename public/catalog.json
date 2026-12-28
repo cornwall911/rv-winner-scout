@@ -1430,17 +1430,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNSDT43F",
-    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
-    "type": "winner",
-    "score": 84.2,
-    "price": 229.0,
-    "bsr": 2378,
-    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJN8FCP8",
     "title": "12V RV Roof Fan With Rain Shield Thermostat Control Quiet for exhaust Intake Vent For Camper Trailer 14x14 Inch White Lid",
     "type": "winner",
@@ -3165,6 +3154,17 @@
     "bsr": 64353,
     "image_url": "https://m.media-amazon.com/images/I/717b3Bxo8zL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HP1ZB9KX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNSDT43F",
+    "title": "EF ECOFLOW RIVER 260 Gen4 Portable Power Station, 256Wh, X-Boost 600W, LFP",
+    "type": "winner",
+    "score": 80.45,
+    "price": 249.0,
+    "bsr": 2807,
+    "image_url": "https://m.media-amazon.com/images/I/61DcyM7pz3L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSDT43F",
     "walmart_url": null
   },
   {
@@ -24313,9 +24313,9 @@
     "asin": "B0HL8CD5KF",
     "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
     "type": "candidate",
-    "score": 54.1,
+    "score": 54.05,
     "price": 7.99,
-    "bsr": 4068,
+    "bsr": 2969,
     "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
     "walmart_url": null
