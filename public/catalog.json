@@ -2409,6 +2409,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNSNM6DP",
+    "title": "EF ECOFLOW RIVER 520 Gen4 Portable Power Station, 512Wh LFP, 1000W X-Boost",
+    "type": "winner",
+    "score": 82.25,
+    "price": 339.0,
+    "bsr": 17023,
+    "image_url": "https://m.media-amazon.com/images/I/61rMd6vtYzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNSNM6DP",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HLSGNQJG",
     "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
     "type": "winner",
@@ -4188,17 +4199,6 @@
     "bsr": 64843,
     "image_url": "https://m.media-amazon.com/images/I/71+FKRMqYXL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJT6MYCR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNSNM6DP",
-    "title": "EF ECOFLOW RIVER 520 Gen4 Portable Power Station, 512Wh LFP, 1000W X-Boost",
-    "type": "should_test",
-    "score": 78.25,
-    "price": 569.0,
-    "bsr": 12028,
-    "image_url": "https://m.media-amazon.com/images/I/61rMd6vtYzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNSNM6DP",
     "walmart_url": null
   },
   {
