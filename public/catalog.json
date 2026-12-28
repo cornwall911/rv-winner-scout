@@ -2519,6 +2519,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HKJP6P2C",
+    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
+    "type": "winner",
+    "score": 82.0,
+    "price": 239.99,
+    "bsr": 42269,
+    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFWPS5JM",
     "title": "BQDRTMZ 12V RV Air Conditioner with PTC Heating,Remote Control | Clear Display Screen,Adjustable Wind Outlets,Low Power Draw",
     "type": "winner",
@@ -3616,17 +3627,6 @@
     "bsr": 69328,
     "image_url": "https://m.media-amazon.com/images/I/712Q4h69k2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDVPQKW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HKJP6P2C",
-    "title": "TURBRO 9kW Diesel Heater, 12V/24V/110V, All-in-One Parking Heater",
-    "type": "should_test",
-    "score": 79.5,
-    "price": 239.99,
-    "bsr": 27108,
-    "image_url": "https://m.media-amazon.com/images/I/710bvaXZaoL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKJP6P2C",
     "walmart_url": null
   },
   {
@@ -29876,17 +29876,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGL1MM5H",
-    "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
-    "type": "candidate",
-    "score": 49.45,
-    "price": 139.99,
-    "bsr": 42477,
-    "image_url": "https://m.media-amazon.com/images/I/71U65We2DjL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGL1MM5H",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLDW21X5",
     "title": "Extra Wide RV Roof Cover Fit 31ft-33ft RVs Camper Travel Trailer Motorhomes",
     "type": "candidate",
@@ -29917,6 +29906,17 @@
     "bsr": 254495,
     "image_url": "https://m.media-amazon.com/images/I/61pXboH5YcL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ8LWTWN",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGL1MM5H",
+    "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
+    "type": "candidate",
+    "score": 49.35,
+    "price": 139.99,
+    "bsr": 36629,
+    "image_url": "https://m.media-amazon.com/images/I/71U65We2DjL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGL1MM5H",
     "walmart_url": null
   },
   {
