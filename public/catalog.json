@@ -2618,17 +2618,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HR9B9M3W",
-    "title": "Jackery Explorer 1000 Plus Portable Power Station, 1264Wh Capacity, 2000W (4000W Surge) AC Output, 120V LiFePO4 Expandable Solar Generator (Renewed)",
-    "type": "winner",
-    "score": 81.75,
-    "price": 399.0,
-    "bsr": 13933,
-    "image_url": "https://m.media-amazon.com/images/I/61LgJk8+oWL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HR9B9M3W",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8YK61ZQ",
     "title": "Starlink Mini Cable Retractable 16.4FT, 18AWG Starlink Mini Power Cable",
     "type": "winner",
@@ -5335,6 +5324,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HR9B9M3W",
+    "title": "Jackery Explorer 1000 Plus Portable Power Station, 1264Wh Capacity, 2000W (4000W Surge) AC Output, 120V LiFePO4 Expandable Solar Generator (Renewed)",
+    "type": "should_test",
+    "score": 75.75,
+    "price": 399.0,
+    "bsr": 10916,
+    "image_url": "https://m.media-amazon.com/images/I/61LgJk8+oWL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HR9B9M3W",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H9SDMB42",
     "title": "acegoo Starlink Mini Wall Pass Through Socket,12V to 30V Boost Converter",
     "type": "should_test",
@@ -7546,6 +7546,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HJ6D435J",
+    "title": "100W Power Inverter for Vehicle: Orange Direct Cigarette Lighter Car Charger Adapter - Fanless Ultra Compact Silent Plug-in Outlet for Laptop CPAP Camping Road Trip &amp; Emergency",
+    "type": "should_test",
+    "score": 70.0,
+    "price": 29.99,
+    "bsr": 28443,
+    "image_url": "https://m.media-amazon.com/images/I/61mUICnW1AL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ6D435J",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H7BC6SKC",
     "title": "12,000 lbs Electric Trailer Jack Kit Made for Bulldog Jacks 1824200100 | 12V Electric Conversion Kit Made for Bulldog Single-",
     "type": "should_test",
@@ -8709,17 +8720,6 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71wk9UrQhiL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H2D554GK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ2N7FJ1",
-    "title": "Efurden 6000W Inverter Generator, Portable Gas Powered Generator | 3 Gal Fuel Tank, ECO Mode, RV Ready 30A Outlet, USB Port,",
-    "type": "should_test",
-    "score": 67.6,
-    "price": 449.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Wq4FrcXaL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ2N7FJ1",
     "walmart_url": null
   },
   {
@@ -10106,6 +10106,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kAOlZTOyL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HM74X66B",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJ2N7FJ1",
+    "title": "6000W Inverter Generator, Portable Gas Powered Generator",
+    "type": "should_test",
+    "score": 65.25,
+    "price": 449.99,
+    "bsr": 37420,
+    "image_url": "https://m.media-amazon.com/images/I/81Wq4FrcXaL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJ2N7FJ1",
     "walmart_url": null
   },
   {
@@ -11547,17 +11558,6 @@
     "bsr": 141713,
     "image_url": "https://m.media-amazon.com/images/I/71-zAw9JxaL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQCJTTG6",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HJ6D435J",
-    "title": "100W Power Inverter for Vehicle: Orange Direct Cigarette Lighter Car Charger Adapter - Fanless Ultra Compact Silent Plug-in Outlet for Laptop CPAP Camping Road Trip &amp; Emergency",
-    "type": "should_test",
-    "score": 63.25,
-    "price": 29.99,
-    "bsr": 27528,
-    "image_url": "https://m.media-amazon.com/images/I/61mUICnW1AL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJ6D435J",
     "walmart_url": null
   },
   {
