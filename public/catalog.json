@@ -2068,17 +2068,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKG7BXY5",
-    "title": "JOYROOM 135W Boost Starlink Mini Adapter, 12V to 30V, PD 45W+USB 30W, 6.5FT",
-    "type": "winner",
-    "score": 82.7,
-    "price": 31.99,
-    "bsr": 4295,
-    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBVG98GD",
     "title": "12V RV Air Conditioner 10000 BTU w/o Duct, 12V DC Rooftop AC Unit for Camper Van, 40dB Off-Grid Battery Powered RV AC Unit",
     "type": "winner",
@@ -2318,6 +2307,17 @@
     "bsr": 54837,
     "image_url": "https://m.media-amazon.com/images/I/61bCs3RnBOL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFQTW531",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKG7BXY5",
+    "title": "135W Boost Starlink Mini Car Adapter, 12V to 30V, 45W PD + 30W USB, 6.5 FT",
+    "type": "winner",
+    "score": 82.25,
+    "price": 32.99,
+    "bsr": 3041,
+    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -25113,6 +25113,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HL8CD5KF",
+    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
+    "type": "candidate",
+    "score": 53.45,
+    "price": 7.99,
+    "bsr": 2232,
+    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2TD9N6S",
     "title": "Waterproof RV Electric Tongue Jack Cover for Trailer with D Ring Chain Hook | 600D Waterproof Camper Motorized Protective Cov",
     "type": "candidate",
@@ -26045,17 +26056,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/714UxibLhEL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HRZNCRV9",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HL8CD5KF",
-    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
-    "type": "candidate",
-    "score": 52.35,
-    "price": 7.99,
-    "bsr": 2219,
-    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
     "walmart_url": null
   },
   {
