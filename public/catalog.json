@@ -2568,7 +2568,7 @@
     "type": "winner",
     "score": 81.75,
     "price": 29.99,
-    "bsr": 131984,
+    "bsr": 154584,
     "image_url": "https://m.media-amazon.com/images/I/61lTjvYIhhL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJZJ6697",
     "walmart_url": null
@@ -2981,6 +2981,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HCMN6LFC",
+    "title": "ECO-WORTHY RV Macerator Pump 12V Portable Macerator Waste Pump 12GPM Suction 3.2 feet Lift 10 feet Quick Release Sewage Pump for RV Camper Boat Kitchen",
+    "type": "winner",
+    "score": 81.0,
+    "price": 68.39,
+    "bsr": 52552,
+    "image_url": "https://m.media-amazon.com/images/I/71QWRdk3DKL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCMN6LFC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HFFCJMVM",
     "title": "Fingerprint RV Door Lock, Keyless Entry for Travel Trailers &amp; Campers | 100-Fingerprint Capacity, All-Metal Construction, Rem",
     "type": "winner",
@@ -3143,17 +3154,6 @@
     "bsr": 21540,
     "image_url": "https://m.media-amazon.com/images/I/619SBhXQIUL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HB93HBK6",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HCMN6LFC",
-    "title": "ECO-WORTHY RV Macerator Pump 12V Portable Macerator Waste Pump 12GPM Suction 3.2 feet Lift 10 feet Quick Release Sewage Pump",
-    "type": "winner",
-    "score": 80.5,
-    "price": 68.39,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/71QWRdk3DKL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCMN6LFC",
     "walmart_url": null
   },
   {
@@ -5852,17 +5852,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKF7X3YW",
-    "title": "NORBORVEL 12V RV Macerator Pump, 15 GPM Macerator Pump for RV, Portable Self-Priming 3.2FT Suction 10FT Lift, Quick-Release G",
-    "type": "should_test",
-    "score": 74.75,
-    "price": 69.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Z9Nijxm4L._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKF7X3YW",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HQNKT1R7",
     "title": "DJI Power 1000 V2 Car Charging &amp; Storage Bag Combo, 1024Wh LFP Battery",
     "type": "should_test",
@@ -6399,6 +6388,17 @@
     "bsr": 155566,
     "image_url": "https://m.media-amazon.com/images/I/61AYEIHtOzL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJRLMVXW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKF7X3YW",
+    "title": "12V RV Macerator Pump, 15 GPM Macerator Pump for RV, Portable Self-Priming 3.2FT Suction 10FT Lift, Quick-Release Garden Hose Sewer &amp; Waste Dump for Camper, Travel Trailer, Marine Boat",
+    "type": "should_test",
+    "score": 72.95,
+    "price": 69.99,
+    "bsr": 51694,
+    "image_url": "https://m.media-amazon.com/images/I/81Z9Nijxm4L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKF7X3YW",
     "walmart_url": null
   },
   {
@@ -13684,17 +13684,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HMWJZKND",
-    "title": "Purewell 3 Stage RV Water Filter System, Reduces Chlorine Odor for Campers",
-    "type": "should_test",
-    "score": 61.55,
-    "price": 199.99,
-    "bsr": 60111,
-    "image_url": "https://m.media-amazon.com/images/I/81tde0cZ+sL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMWJZKND",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H96KT78K",
     "title": "SEAFLO Foot Galley Pump, 240 GPH / 4 GPM Manual Diaphragm Water Pump, Self-Priming, Dry Run Safe, 1/2&quot; Hose, Foot Pedal Pump for Marine RV Caravan Yacht Sink, SFGP-G240-03, 4-Year Warranty",
     "type": "should_test",
@@ -14704,6 +14693,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81OviflyhpL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HR5467CT",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMWJZKND",
+    "title": "Purewell 3 Stage RV Water Filter System, Reduces Chlorine Odor for Campers",
+    "type": "should_test",
+    "score": 60.2,
+    "price": 199.99,
+    "bsr": 51569,
+    "image_url": "https://m.media-amazon.com/images/I/81tde0cZ+sL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMWJZKND",
     "walmart_url": null
   },
   {
@@ -20009,17 +20009,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJV6QTKZ",
-    "title": "monTEK Lockable RV TV Mount for 13–43″ TVs up to 33 lb, Extends to 15.2″",
-    "type": "candidate",
-    "score": 66.3,
-    "price": 69.99,
-    "bsr": 121371,
-    "image_url": "https://m.media-amazon.com/images/I/61yvGCdoF6L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJV6QTKZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HLDM7GNN",
     "title": "SYLVOX 22‘’ RV TV, 12/24V, 9-32V Wide Voltage, 1080P FHD, Shockproof Design",
     "type": "candidate",
@@ -21029,6 +21018,17 @@
     "bsr": 33348,
     "image_url": "https://m.media-amazon.com/images/I/81E+vtYrb8L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHFFDX7S",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJV6QTKZ",
+    "title": "monTEK Lockable RV TV Mount for 13–43″ TVs up to 33 lb, Extends to 15.2″",
+    "type": "candidate",
+    "score": 60.4,
+    "price": 69.99,
+    "bsr": 155966,
+    "image_url": "https://m.media-amazon.com/images/I/61yvGCdoF6L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJV6QTKZ",
     "walmart_url": null
   },
   {
@@ -30250,17 +30250,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFMCM4HL",
-    "title": "RV Wye Sewer Hose Fittings &amp; 4-in-1 Adapter -Built-In Gaskets for Odor | UV-resistant,Odor-Proof and Leak-Proof,90° Removable",
-    "type": "candidate",
-    "score": 49.5,
-    "price": 22.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/61b2jfLekpL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFMCM4HL",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGL1MM5H",
     "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
     "type": "candidate",
@@ -32956,6 +32945,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HFMCM4HL",
+    "title": "RV Wye Sewer Hose Fittings &amp; 4-in-1 Adapter -Built-In Gaskets for Odor",
+    "type": "candidate",
+    "score": 47.5,
+    "price": 22.99,
+    "bsr": 40457,
+    "image_url": "https://m.media-amazon.com/images/I/61b2jfLekpL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFMCM4HL",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HQ39NM3R",
     "title": "Truck Bed Rail Scene Light Compatible with 2024-2026 Toyota Tacoma",
     "type": "candidate",
@@ -33943,17 +33943,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61ivvyNsQZL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HG4FZ6DN",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HLJZRBC5",
-    "title": "Safoner RV Sewer Hose P-Trap Support, Helps Create a Water Seal | P-Trap helps block sewer gas, odors and flies, gray tank va",
-    "type": "candidate",
-    "score": 46.75,
-    "price": 27.99,
-    "bsr": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/I/81wZTbNxKHL._AC_UL300_SR300,200_.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLJZRBC5",
     "walmart_url": null
   },
   {
@@ -36157,6 +36146,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HLJZRBC5",
+    "title": "RV Sewer Hose P-Trap Support, Helps Create a Water Seal",
+    "type": "candidate",
+    "score": 45.0,
+    "price": 27.99,
+    "bsr": 49817,
+    "image_url": "https://m.media-amazon.com/images/I/81wZTbNxKHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLJZRBC5",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHHRXH2P",
     "title": "520900 RV Water Heater Element For Suburban SW6DE SW10DE SW12DE Parts",
     "type": "candidate",
@@ -38159,17 +38159,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNS9RN74",
-    "title": "RV Sewer Hose Storage Carrier, Adjustable 50 to 94 Inch PVC Tube",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 59.99,
-    "bsr": 50930,
-    "image_url": "https://m.media-amazon.com/images/I/81-5ydnkv9L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNS9RN74",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HHMDZXSJ",
     "title": "301702 RV Entry Step Control Module &amp; 300-1406 Motor Kit | Fit for RV Coach Motorhome and Transport Vehicles,for Stromberg Ca",
     "type": "candidate",
@@ -39069,6 +39058,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61J4WFdUVBL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBBJB4QP",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNS9RN74",
+    "title": "RV Sewer Hose Storage Carrier, Adjustable 50 to 94 Inch PVC Tube",
+    "type": "candidate",
+    "score": 42.75,
+    "price": 59.99,
+    "bsr": 49321,
+    "image_url": "https://m.media-amazon.com/images/I/81-5ydnkv9L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNS9RN74",
     "walmart_url": null
   },
   {
