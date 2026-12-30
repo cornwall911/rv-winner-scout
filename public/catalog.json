@@ -2799,7 +2799,7 @@
     "type": "winner",
     "score": 81.25,
     "price": 29.99,
-    "bsr": 19832,
+    "bsr": 17743,
     "image_url": "https://m.media-amazon.com/images/I/71cH86Uj-JL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ6YVG6L",
     "walmart_url": null
@@ -24662,6 +24662,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKY6SXM",
+    "title": "Adjustable Trailer Hitch for 2&quot; Receiver, Heavy Duty 6&quot; Drop Tow Hitch",
+    "type": "candidate",
+    "score": 54.0,
+    "price": 139.99,
+    "bsr": 16125,
+    "image_url": "https://m.media-amazon.com/images/I/61AFT1Tsg7L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKY6SXM",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H824JHTQ",
     "title": "RV Shower Faucet with Oversized Showerhead &amp; 59&quot; Hose &amp; On/Off Diverter",
     "type": "candidate",
@@ -25894,17 +25905,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGKY6SXM",
-    "title": "Adjustable Trailer Hitch for 2&quot; Receiver, Heavy Duty 6&quot; Drop Tow Hitch",
-    "type": "candidate",
-    "score": 52.5,
-    "price": 139.99,
-    "bsr": 10308,
-    "image_url": "https://m.media-amazon.com/images/I/61AFT1Tsg7L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKY6SXM",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HC6KR24X",
     "title": "2 in 1 RV Gravity Water Fill Inlet Funnel,Hands-Free Water Tank Fill Funnel",
     "type": "candidate",
@@ -27016,6 +27016,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HGKP721G",
+    "title": "Adjustable Trailer Hitch for 2.5&quot; Receiver,Heavy Duty 6&quot; Drop Tow Hitch",
+    "type": "candidate",
+    "score": 51.75,
+    "price": 139.99,
+    "bsr": 14427,
+    "image_url": "https://m.media-amazon.com/images/I/71HXzRRdHbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKP721G",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HK7WMFBF",
     "title": "RV Exterior Trash Bag Holder, No Drill Suction Cup Collapsible Rack (White)",
     "type": "candidate",
@@ -27728,17 +27739,6 @@
     "bsr": 507675,
     "image_url": "https://m.media-amazon.com/images/I/71cCgqBTCsL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHH1CFCZ",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGKP721G",
-    "title": "Adjustable Trailer Hitch for 2.5&quot; Receiver,Heavy Duty 6&quot; Drop Tow Hitch",
-    "type": "candidate",
-    "score": 51.0,
-    "price": 139.99,
-    "bsr": 10949,
-    "image_url": "https://m.media-amazon.com/images/I/71HXzRRdHbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKP721G",
     "walmart_url": null
   },
   {
@@ -41052,17 +41052,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNX3H851",
-    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
-    "type": "candidate",
-    "score": 40.75,
-    "price": 64.99,
-    "bsr": 3676883,
-    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8SLZGNW",
     "title": "RV Tension Rods, Adjustable Cabinet Rods 16-27.5 in, 6 Pack",
     "type": "candidate",
@@ -41335,6 +41324,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jQehMeoJL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7WN3KG4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNX3H851",
+    "title": "RV801-001 420617 Slide Out and Seat Motor Fits For Atwood RV Mobile Motor",
+    "type": "candidate",
+    "score": 40.5,
+    "price": 64.99,
+    "bsr": 3749832,
+    "image_url": "https://m.media-amazon.com/images/I/51yJUjTD0jL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNX3H851",
     "walmart_url": null
   },
   {
@@ -53201,7 +53201,7 @@
     "type": "candidate",
     "score": 17.25,
     "price": 26.88,
-    "bsr": 250742,
+    "bsr": 221944,
     "image_url": "https://m.media-amazon.com/images/I/71LsDppK+4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ7K7RLH",
     "walmart_url": null
