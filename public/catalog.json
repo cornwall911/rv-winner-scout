@@ -2387,17 +2387,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKG7BXY5",
-    "title": "135W Boost Starlink Mini Car Adapter, 12V to 30V, 45W PD + 30W USB, 6.5 FT",
-    "type": "winner",
-    "score": 82.25,
-    "price": 32.99,
-    "bsr": 3041,
-    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJZRWX41",
     "title": "NEVERLAND Magnetic RV Insulated Door Cover for Winter, 33&quot; x 80&quot;, Grey | Clear EVA Windows, 3-Layer Thermal Insulation, Remov",
     "type": "winner",
@@ -2835,6 +2824,17 @@
     "bsr": 474271,
     "image_url": "https://m.media-amazon.com/images/I/71nZKarNj5L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFL3Q925",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKG7BXY5",
+    "title": "135W Boost Starlink Mini Car Adapter, 12V to 30V, 45W PD + 30W USB, 6.5 FT",
+    "type": "winner",
+    "score": 81.25,
+    "price": 39.99,
+    "bsr": 7375,
+    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -5181,17 +5181,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HCZZ39DX",
-    "title": "Anker SOLIX S5000 Portable Power Station, 5,024Wh, 4,500W Rated (120V/240V)",
-    "type": "should_test",
-    "score": 76.1,
-    "price": 2999.99,
-    "bsr": 3990,
-    "image_url": "https://m.media-amazon.com/images/I/71U3EEelixL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HCZZ39DX",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYPMJCN8",
     "title": "2 Pack Magnetic Solar Lights Outdoor, 3 Color Temps, Motion Sensor, Remote | 92-LED 600LM RV exterior lights with remote cont",
     "type": "should_test",
@@ -6751,6 +6740,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61aNwxd+iFL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HTSZ9QL4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HCZZ39DX",
+    "title": "Anker SOLIX S5000 Portable Power Station, 5,024Wh, 4,500W Rated (120V/240V)",
+    "type": "should_test",
+    "score": 71.9,
+    "price": 2999.99,
+    "bsr": 4904,
+    "image_url": "https://m.media-amazon.com/images/I/71U3EEelixL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HCZZ39DX",
     "walmart_url": null
   },
   {
