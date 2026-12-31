@@ -660,17 +660,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HSRL5MW5",
-    "title": "2026 7L Large Diesel Heater, 10kw 240V/110V/12V/24V All in One Diesel Heater with Plateau Mod, LCD Switch, Remote Controller, 10-35H Runtime, Ideal for Truck, RV, Tent, Car, Boat, Warehouse, Green",
-    "type": "winner",
-    "score": 89.2,
-    "price": 129.69,
-    "bsr": 423159,
-    "image_url": "https://m.media-amazon.com/images/I/61wmzw06FyL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HSRL5MW5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HPT6R9XH",
     "title": "8KW Diesel Heater, 12V/24V Parking Heater with App Control and LCD Display",
     "type": "winner",
@@ -679,6 +668,17 @@
     "bsr": 80608,
     "image_url": "https://m.media-amazon.com/images/I/71iE23mWZ2L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPT6R9XH",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HSRL5MW5",
+    "title": "2026 7L Large Diesel Heater, 10kw 240V/110V/12V/24V All in One Diesel Heater with Plateau Mod, LCD Switch, Remote Controller, 10-35H Runtime, Ideal for Truck, RV, Tent, Car, Boat, Warehouse, Green",
+    "type": "winner",
+    "score": 89.15,
+    "price": 129.69,
+    "bsr": 525411,
+    "image_url": "https://m.media-amazon.com/images/I/61wmzw06FyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HSRL5MW5",
     "walmart_url": null
   },
   {
@@ -30734,6 +30734,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRFVP79L",
+    "title": "Boat Engine Compartment Heater, Bilge Heater for Boats, Black",
+    "type": "candidate",
+    "score": 49.05,
+    "price": 139.99,
+    "bsr": 496093,
+    "image_url": "https://m.media-amazon.com/images/I/71jp3znNXqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRFVP79L",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HRK2YWPQ",
     "title": "briidea RV Accessories 12V DC Replacement kit, Black | Digital Display, Adjustable Settings, 85dB Alarm",
     "type": "candidate",
@@ -32612,17 +32623,6 @@
     "bsr": 574409,
     "image_url": "https://m.media-amazon.com/images/I/71MPqT-ZNAL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HH4429KV",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRFVP79L",
-    "title": "Boat Engine Compartment Heater, Bilge Heater for Boats, Black",
-    "type": "candidate",
-    "score": 47.9,
-    "price": 139.99,
-    "bsr": 356087,
-    "image_url": "https://m.media-amazon.com/images/I/71jp3znNXqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRFVP79L",
     "walmart_url": null
   },
   {
@@ -40254,7 +40254,7 @@
     "type": "candidate",
     "score": 42.0,
     "price": 19.99,
-    "bsr": 113387,
+    "bsr": 495957,
     "image_url": "https://m.media-amazon.com/images/I/81jWzhVYQ1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJG7C2JN",
     "walmart_url": null
@@ -44319,17 +44319,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKFY9QRZ",
-    "title": "RV Roof Vent Operator Assembly with Knob &amp; Screws, Gray",
-    "type": "candidate",
-    "score": 38.0,
-    "price": 15.69,
-    "bsr": 290341,
-    "image_url": "https://m.media-amazon.com/images/I/61vxwRtAgqL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKFY9QRZ",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJZH89XB",
     "title": "Gas Can Spout Replacement Kit, Gas Can Nozzle Replacement (2 Kits-Yellow)",
     "type": "candidate",
@@ -45064,6 +45053,17 @@
     "bsr": 351862,
     "image_url": "https://m.media-amazon.com/images/I/61nv6krYqYL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKFY9QRZ",
+    "title": "RV Roof Vent Operator Assembly with Knob &amp; Screws, Gray",
+    "type": "candidate",
+    "score": 37.0,
+    "price": 15.69,
+    "bsr": 479825,
+    "image_url": "https://m.media-amazon.com/images/I/61vxwRtAgqL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKFY9QRZ",
     "walmart_url": null
   },
   {
@@ -47927,17 +47927,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLKF7XJN",
-    "title": "RV Roof Vent Operator for 14 x 14 Inch Wedge Lid Vents",
-    "type": "candidate",
-    "score": 33.0,
-    "price": 15.99,
-    "bsr": 477786,
-    "image_url": "https://m.media-amazon.com/images/I/6136eIjQ7NL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLKF7XJN",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8MW7BHC",
     "title": "Upgraded Brass RV Vacuum Breaker Check Valve Fit for B&amp;B Model 571 Check Valve, Black Tank Flusher Check Valve for Camper Tra",
     "type": "candidate",
@@ -48815,6 +48804,17 @@
     "bsr": 626105,
     "image_url": "https://m.media-amazon.com/images/I/51fRYl5MrpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQN5VDKG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLKF7XJN",
+    "title": "RV Roof Vent Operator for 14 x 14 Inch Wedge Lid Vents",
+    "type": "candidate",
+    "score": 31.75,
+    "price": 14.99,
+    "bsr": 498912,
+    "image_url": "https://m.media-amazon.com/images/I/6136eIjQ7NL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLKF7XJN",
     "walmart_url": null
   },
   {
