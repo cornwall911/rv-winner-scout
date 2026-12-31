@@ -1331,17 +1331,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HDSFWNN1",
-    "title": "Starlink Mini&amp;V5 Clamp Mount, Widen‑Jaw Design, for RV Boat Rail Pole Mount",
-    "type": "winner",
-    "score": 85.0,
-    "price": 33.99,
-    "bsr": 45582,
-    "image_url": "https://m.media-amazon.com/images/I/61BLYGlZcHL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
-    "walmart_url": null
-  },
-  {
     "asin": "B0GYPJRC7C",
     "title": "AUTO-VOX Magnetic Solar Wireless Backup Camera with WiFi Connection | No Monitor Needed, Snaps On in 1 Sec, Solar Powered for",
     "type": "winner",
@@ -1801,6 +1790,17 @@
     "bsr": 9738,
     "image_url": "https://m.media-amazon.com/images/I/71H7k1lFpdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQBV1QTL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDSFWNN1",
+    "title": "Starlink Mini&amp;V5 Clamp Mount, Widen‑Jaw Design, for RV Boat Rail Pole Mount",
+    "type": "winner",
+    "score": 83.25,
+    "price": 33.99,
+    "bsr": 37540,
+    "image_url": "https://m.media-amazon.com/images/I/61BLYGlZcHL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
     "walmart_url": null
   },
   {
@@ -11682,6 +11682,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC2TR9TB",
+    "title": "Air Dryer for Boat RV,Storage Room,Small RV Boat Dehumidifier Ship Dryer",
+    "type": "should_test",
+    "score": 63.5,
+    "price": 53.99,
+    "bsr": 33427,
+    "image_url": "https://m.media-amazon.com/images/I/61-Ej3X+mJL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC2TR9TB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJ2STYC9",
     "title": "KISLOT Power Loveseat Recliner Sofa, Zero Wall Hugger, Saddle Brown",
     "type": "should_test",
@@ -18469,17 +18480,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HC2TR9TB",
-    "title": "Air Dryer for Boat RV,Storage Room,Small RV Boat Dehumidifier Ship Dryer",
-    "type": "should_test",
-    "score": 55.0,
-    "price": 53.99,
-    "bsr": 25947,
-    "image_url": "https://m.media-amazon.com/images/I/61-Ej3X+mJL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC2TR9TB",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HBQ77WV5",
     "title": "3000W Power Inverter 12V to 110V/120V AC, 6000W Peak for RV Truck Home Use | Car Inverter,3 AC Outlets, 3.4A USB Port,LCD Dis",
     "type": "should_test",
@@ -19280,17 +19280,6 @@
     "bsr": 45104,
     "image_url": "https://m.media-amazon.com/images/I/71U65We2DjL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HGL1MM5H",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HG1KLMBW",
-    "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
-    "type": "should_test",
-    "score": 52.9,
-    "price": 139.99,
-    "bsr": 447088,
-    "image_url": "https://m.media-amazon.com/images/I/612wgaBot2L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HG1KLMBW",
     "walmart_url": null
   },
   {
@@ -28611,6 +28600,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HG1KLMBW",
+    "title": "400W Boat Engine Compartment Heater, Bilge Heater for Boats",
+    "type": "candidate",
+    "score": 50.55,
+    "price": 139.99,
+    "bsr": 531529,
+    "image_url": "https://m.media-amazon.com/images/I/612wgaBot2L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HG1KLMBW",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMR9836S",
     "title": "RV Toilet Seal Replacement Kit for Dometic 300/310/320 Toilets, 385311658 | 2-Pack RV Toilet Flush Ball Seals, Durable Rubber",
     "type": "candidate",
@@ -31504,17 +31504,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H1QS6HN9",
-    "title": "ONETIGRIS CAMPING 4-Season Cot Mattress Pad, Reversible Sleeping Pad",
-    "type": "candidate",
-    "score": 48.5,
-    "price": 59.99,
-    "bsr": 32553,
-    "image_url": "https://m.media-amazon.com/images/I/71uN6fIAOBL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H1QS6HN9",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH76TJDF",
     "title": "50 Amp RV EV Extension Cord 35 FT 14-50P to 14-50R Heavy Duty Outdoor ETL | 35 Foot 50A 125/250V NEMA 14-50 Power Cord Waterp",
     "type": "candidate",
@@ -33030,6 +33019,17 @@
     "bsr": 139147,
     "image_url": "https://m.media-amazon.com/images/I/71MNLyP-yJL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQHP98ZX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H1QS6HN9",
+    "title": "ONETIGRIS CAMPING 4-Season Cot Mattress Pad, Reversible Sleeping Pad",
+    "type": "candidate",
+    "score": 47.6,
+    "price": 59.99,
+    "bsr": 34388,
+    "image_url": "https://m.media-amazon.com/images/I/71uN6fIAOBL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H1QS6HN9",
     "walmart_url": null
   },
   {
@@ -45441,17 +45441,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HFVSSF48",
-    "title": "Hot Plate for Cooking,1800W Double Burner Electric, Dual Coil Burners, Electric Stove with Two Burner, Adjustable Temperature Control, Black",
-    "type": "candidate",
-    "score": 36.5,
-    "price": 24.79,
-    "bsr": 17888,
-    "image_url": "https://m.media-amazon.com/images/I/71T7QviLnML.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HFVSSF48",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH8YRBLY",
     "title": "45Pcs Heavy Duty Lock Grip Tarp Clips Kit with Carabiners | Nylon Lock Grip Tarp Clamps with Adjustable Screw for Camping, RV",
     "type": "candidate",
@@ -46131,6 +46120,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/51kY-f+DZVL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFMSYRPW",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HFVSSF48",
+    "title": "Hot Plate for Cooking,1800W Double Burner Electric, Dual Coil Burners, Electric Stove with Two Burner, Adjustable Temperature Control, Black",
+    "type": "candidate",
+    "score": 35.5,
+    "price": 24.79,
+    "bsr": 16773,
+    "image_url": "https://m.media-amazon.com/images/I/71T7QviLnML.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HFVSSF48",
     "walmart_url": null
   },
   {
