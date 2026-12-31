@@ -583,17 +583,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNXQVFDC",
-    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
-    "type": "winner",
-    "score": 89.25,
-    "price": 279.95,
-    "bsr": 613467,
-    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H364TLH7",
     "title": "Wireless Magnetic Backup Camera Solar with 360° Rotatable Lens",
     "type": "winner",
@@ -1075,6 +1064,17 @@
     "bsr": 27659,
     "image_url": "https://m.media-amazon.com/images/I/71ZsRP0hJdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ5TJ2R8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNXQVFDC",
+    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
+    "type": "winner",
+    "score": 87.35,
+    "price": 279.95,
+    "bsr": 727230,
+    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
   },
   {
@@ -20020,6 +20020,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 67.0,
+    "price": 269.0,
+    "bsr": 399448,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HDHTDNXB",
     "title": "2 PCS RV Door Window Shade Cover, Hanging Blackout Privacy Curtain for RV Entry Door Window, Oxford Fabric Sunshade with Hook",
     "type": "candidate",
@@ -22924,17 +22935,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 55.75,
-    "price": 269.0,
-    "bsr": 261293,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6SBBX4Y",
     "title": "2-Pack RV Awning Support Poles, 44-116 in Fiberglass Telescoping Tarp Poles | Quick Twist Lock,4 Pulley Guylines,Ground Stake",
     "type": "candidate",
@@ -25696,17 +25696,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0H6CBVR1T",
-    "title": "Rockford Fosgate A0-65B Prime 6.5&quot; RV Adventure Speakers - Black (Pair)",
-    "type": "candidate",
-    "score": 52.95,
-    "price": 149.99,
-    "bsr": 1664215,
-    "image_url": "https://m.media-amazon.com/images/I/71FFqm93VFL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H6CBVR1T",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HF4F68RW",
     "title": "Heavy Duty RV Roof Cover, Waterproof Campers Roof Cover for Class A/B/C | Motorhomes, Travel Trailers, Truck Campers, Wind Ra",
     "type": "candidate",
@@ -27871,6 +27860,17 @@
     "bsr": 326229,
     "image_url": "https://m.media-amazon.com/images/I/61Nd+AnncRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7HMMM91",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0H6CBVR1T",
+    "title": "Rockford Fosgate A0-65B Prime 6.5&quot; RV Adventure Speakers - Black (Pair)",
+    "type": "candidate",
+    "score": 51.0,
+    "price": 149.99,
+    "bsr": 415490,
+    "image_url": "https://m.media-amazon.com/images/I/71FFqm93VFL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H6CBVR1T",
     "walmart_url": null
   },
   {
@@ -41866,6 +41866,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HS52BQR4",
+    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
+    "type": "candidate",
+    "score": 40.5,
+    "price": 253.12,
+    "bsr": 644287,
+    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HGKF3W7Y",
     "title": "T1029-2 RV Sewer Termination Adapter with Thread Seal Tape, 3-Inch Hub x 3-Inch Bayonet RV Sewer Hose Adapter, Camper Sewer Fitting for 3-Inch PVC and ABS Pipe",
     "type": "candidate",
@@ -42713,6 +42724,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0H73WKJVX",
+    "title": "Antenna Replacement for Furrion Back Up RV Camera",
+    "type": "candidate",
+    "score": 39.75,
+    "price": 6.99,
+    "bsr": 571797,
+    "image_url": "https://m.media-amazon.com/images/I/61vIl1CBcUL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0H73WKJVX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HPK83XRK",
     "title": "White Large-23-1/8 W x 15&quot; H RV Refrigerator Side Vent Cover Kit, Equipped with 6 Bug Screens, Fits RV Trailer Camper",
     "type": "candidate",
@@ -42999,17 +43021,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HS52BQR4",
-    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
-    "type": "candidate",
-    "score": 39.25,
-    "price": 253.12,
-    "bsr": 489984,
-    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HL6D5D33",
     "title": "12 Inch RV Propane Hose with 1/4&quot; Male NPT &amp; QCC1/Typel, 2-Pack",
     "type": "candidate",
@@ -43293,17 +43304,6 @@
     "bsr": 94245,
     "image_url": "https://m.media-amazon.com/images/I/71YnImmyghL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRR8PGY",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0H73WKJVX",
-    "title": "Antenna Replacement for Furrion Back Up RV Camera",
-    "type": "candidate",
-    "score": 39.0,
-    "price": 6.99,
-    "bsr": 402282,
-    "image_url": "https://m.media-amazon.com/images/I/61vIl1CBcUL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0H73WKJVX",
     "walmart_url": null
   },
   {
