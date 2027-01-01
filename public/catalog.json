@@ -1606,6 +1606,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HD6GN86Q",
+    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
+    "type": "winner",
+    "score": 83.85,
+    "price": 429.99,
+    "bsr": 5321,
+    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H8JG1LBY",
     "title": "RV Airflow Compatible with Dometic FreshJet III Fast Cooling RV AC Silencer",
     "type": "winner",
@@ -2120,17 +2131,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/81qS1b2P5mL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBB6PS4G",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HD6GN86Q",
-    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
-    "type": "winner",
-    "score": 82.75,
-    "price": 429.99,
-    "bsr": 4547,
-    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
     "walmart_url": null
   },
   {
@@ -8852,6 +8852,17 @@
     "bsr": 28086,
     "image_url": "https://m.media-amazon.com/images/I/51FW14Q8ROL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHPRR2CG",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJCRX5PF",
+    "title": "4PCS Rear View Camera Rain Cover, Extra Lens Guard, Curved Camera Protector",
+    "type": "should_test",
+    "score": 67.55,
+    "price": 14.99,
+    "bsr": 1200,
+    "image_url": "https://m.media-amazon.com/images/I/61vNZvzgJyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJCRX5PF",
     "walmart_url": null
   },
   {
@@ -26070,6 +26081,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HL8CD5KF",
+    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
+    "type": "candidate",
+    "score": 52.75,
+    "price": 7.99,
+    "bsr": 1771,
+    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HM7T1DXG",
     "title": "RV Roof Cover Oxford Cloth Waterproof Camper Cover，White：35 ft | Waterproof, Oxford Cloth, RV Protection, 35 ft Size, Black",
     "type": "candidate",
@@ -26133,17 +26155,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/511x5gG-ywL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ13SBVK",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HL8CD5KF",
-    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
-    "type": "candidate",
-    "score": 52.5,
-    "price": 7.99,
-    "bsr": 2036,
-    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
     "walmart_url": null
   },
   {
@@ -27959,6 +27970,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61dZkotvp-L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF4C1QJ7",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDCSW6BG",
+    "title": "Diesel Heater Hose, Flexible Nylon Air Ducting Black",
+    "type": "candidate",
+    "score": 51.2,
+    "price": 15.29,
+    "bsr": 2749,
+    "image_url": "https://m.media-amazon.com/images/I/81UxHHpcUzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDCSW6BG",
     "walmart_url": null
   },
   {
@@ -38351,7 +38373,7 @@
     "type": "candidate",
     "score": 43.5,
     "price": 31.99,
-    "bsr": 4711,
+    "bsr": 5100,
     "image_url": "https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0GF27BWJ6",
     "walmart_url": null
