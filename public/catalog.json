@@ -762,10 +762,10 @@
     "asin": "B0HSXXJLWG",
     "title": "8KW Diesel Heater, 12V/24V/110V/240V All-in-One 10L Portable Diesel Air Heater with LCD Screen&amp; Remote Control, Wireless Temperature Sensing and Altitude Mode for Truck, RV, Home, Car, Campers, Garage",
     "type": "winner",
-    "score": 88.85,
+    "score": 88.9,
     "price": 199.99,
-    "bsr": null,
-    "image_url": "https://m.media-amazon.com/images/I/71grpeITD1L.jpg",
+    "bsr": 183594,
+    "image_url": "https://m.media-amazon.com/images/I/71KG2zhmhpL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HSXXJLWG",
     "walmart_url": null
   },
@@ -891,17 +891,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKYXJH9L",
-    "title": "8KW Diesel Heater, 12V/24V Parking Heater with App Control and LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
-    "type": "winner",
-    "score": 88.6,
-    "price": 97.99,
-    "bsr": 144960,
-    "image_url": "https://m.media-amazon.com/images/I/61Fl1DvaXbL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKYXJH9L",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H6Q61W9P",
     "title": "Magnetic RV Backup Camera Wireless Clear Picture: Install-Free Super Strong | Magnet Stays Firm on Roads &amp; Scratch Proof Stab",
     "type": "winner",
@@ -954,6 +943,17 @@
     "bsr": 464656,
     "image_url": "https://m.media-amazon.com/images/I/61tqScqstkL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H97B3X45",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKYXJH9L",
+    "title": "8KW Diesel Heater, 12V/24V Parking Heater with App Control and LCD Display, Automatic Start and Stop, for RV Garage Camper Fishing SUV Car Trailer Camper Van Boat",
+    "type": "winner",
+    "score": 88.3,
+    "price": 97.99,
+    "bsr": 340388,
+    "image_url": "https://m.media-amazon.com/images/I/61Fl1DvaXbL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKYXJH9L",
     "walmart_url": null
   },
   {
@@ -4686,6 +4686,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HRV3R6SK",
+    "title": "Magnetic Diesel Heater Wall Pass Through, 75mm Duct Port for Camper",
+    "type": "should_test",
+    "score": 77.6,
+    "price": 40.99,
+    "bsr": 191923,
+    "image_url": "https://m.media-amazon.com/images/I/71L-MFiJ2rL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HRV3R6SK",
+    "walmart_url": null
+  },
+  {
     "asin": "B0GYK3SZXK",
     "title": "Magnetic RV Screen Door, Mosquito Net Mesh Curtain for Camper, Travel Trailer, Fifth Wheel, Tear-Resistant Pet-Friendly Self",
     "type": "should_test",
@@ -4760,17 +4771,6 @@
     "bsr": 52443,
     "image_url": "https://m.media-amazon.com/images/I/61BuF7b9CPL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H9RVBTVR",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HRV3R6SK",
-    "title": "Magnetic Diesel Heater Wall Pass Through, 75mm Duct Port for Camper",
-    "type": "should_test",
-    "score": 77.45,
-    "price": 40.99,
-    "bsr": 192707,
-    "image_url": "https://m.media-amazon.com/images/I/71L-MFiJ2rL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HRV3R6SK",
     "walmart_url": null
   },
   {
@@ -7689,17 +7689,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HGF73NJ3",
-    "title": "2Pack RV Tank Heater Pads with Automatic Thermostat,17.9 x 11.8in,120V",
-    "type": "should_test",
-    "score": 70.0,
-    "price": 29.99,
-    "bsr": 176508,
-    "image_url": "https://m.media-amazon.com/images/I/61BJtVbp-CL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGF73NJ3",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H7BC6SKC",
     "title": "12,000 lbs Electric Trailer Jack Kit Made for Bulldog Jacks 1824200100 | 12V Electric Conversion Kit Made for Bulldog Single-",
     "type": "should_test",
@@ -8214,6 +8203,17 @@
     "bsr": 48202,
     "image_url": "https://m.media-amazon.com/images/I/616bn1zVehL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HCZHSKXM",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGF73NJ3",
+    "title": "2Pack RV Tank Heater Pads with Automatic Thermostat,17.9 x 11.8in,120V",
+    "type": "should_test",
+    "score": 68.75,
+    "price": 29.99,
+    "bsr": 153931,
+    "image_url": "https://m.media-amazon.com/images/I/61BJtVbp-CL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGF73NJ3",
     "walmart_url": null
   },
   {
@@ -14322,6 +14322,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HPJH2WQ1",
+    "title": "3 Inch Diesel Heater Hose Kit, Two 16FT Ducts, for RVs, Trucks &amp; Campers",
+    "type": "should_test",
+    "score": 61.25,
+    "price": 45.99,
+    "bsr": 35059,
+    "image_url": "https://m.media-amazon.com/images/I/81dLoVZg6IL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HPJH2WQ1",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HND1N1L8",
     "title": "Heavy Duty RV Skirting for Winter, Travel Trailers &amp; Camper Insulated Skirt | Windproof Cold Weather Underbody Cover for 5th",
     "type": "should_test",
@@ -14748,17 +14759,6 @@
     "bsr": 309279,
     "image_url": "https://m.media-amazon.com/images/I/61GqZJM9A4L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HQ6MWNMW",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HPJH2WQ1",
-    "title": "3 Inch Diesel Heater Hose Kit, Two 16FT Ducts, for RVs, Trucks &amp; Campers",
-    "type": "should_test",
-    "score": 60.65,
-    "price": 45.99,
-    "bsr": 45520,
-    "image_url": "https://m.media-amazon.com/images/I/81dLoVZg6IL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HPJH2WQ1",
     "walmart_url": null
   },
   {
@@ -19434,17 +19434,6 @@
     "bsr": 106077,
     "image_url": "https://m.media-amazon.com/images/I/61uQex7KnrL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HMC8RMBD",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMCGXFQB",
-    "title": "Haoguo 900W Boat Engine Compartment Heater with Thermostat, Yellow",
-    "type": "should_test",
-    "score": 52.8,
-    "price": 199.99,
-    "bsr": 149102,
-    "image_url": "https://m.media-amazon.com/images/I/61ccCCbEizL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMCGXFQB",
     "walmart_url": null
   },
   {
@@ -33462,6 +33451,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HMCGXFQB",
+    "title": "Haoguo 900W Boat Engine Compartment Heater with Thermostat, Yellow",
+    "type": "candidate",
+    "score": 47.25,
+    "price": 199.99,
+    "bsr": 163617,
+    "image_url": "https://m.media-amazon.com/images/I/61ccCCbEizL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMCGXFQB",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HJWG89FB",
     "title": "Miisiya Wireless Truck Bed Lights Motion Sensor for RV Pickup White 2Pack | Truck Roof Ceiling Light Motion Sensor &amp; Constant",
     "type": "candidate",
@@ -33811,17 +33811,6 @@
     "bsr": 131609,
     "image_url": "https://m.media-amazon.com/images/I/71Lv48mUt6L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFHVTH48",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HC3SSVLX",
-    "title": "RV Air Louver Ceiling Vent 6.5&quot; White Adjustable for 4-5/8&quot; Ducting AC/Heat",
-    "type": "candidate",
-    "score": 47.25,
-    "price": 4.99,
-    "bsr": 364340,
-    "image_url": "https://m.media-amazon.com/images/I/71Nn-87PDSL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HC3SSVLX",
     "walmart_url": null
   },
   {
@@ -41140,6 +41129,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HC3SSVLX",
+    "title": "RV Air Louver Ceiling Vent 6.5&quot; White Adjustable for 4-5/8&quot; Ducting AC/Heat",
+    "type": "candidate",
+    "score": 41.25,
+    "price": 4.99,
+    "bsr": 338913,
+    "image_url": "https://m.media-amazon.com/images/I/71Nn-87PDSL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HC3SSVLX",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HHHRVLTG",
     "title": "25FT RV Rain Gutter 3/4 Inch Plastic Drip Rail with J Shape RV Trim Molding",
     "type": "candidate",
@@ -41393,6 +41393,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HQ48G3HF",
+    "title": "Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home, 2 Pack",
+    "type": "candidate",
+    "score": 41.25,
+    "price": 31.99,
+    "bsr": 191079,
+    "image_url": "https://m.media-amazon.com/images/I/61nv6krYqYL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HMCM82T5",
     "title": "LULLYY *12 VOLT RV LED DREAM LIGHTING LED WHITE 4 1/2&quot; ROUND",
     "type": "candidate",
@@ -41610,6 +41621,17 @@
     "bsr": 163880,
     "image_url": "https://m.media-amazon.com/images/I/71YnImmyghL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HHRR8PGY",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HMVVNYCX",
+    "title": "6&quot; RV Vent Fan Blade &amp; 12V D-Shaft Motor Replacement, White Blades",
+    "type": "candidate",
+    "score": 41.0,
+    "price": 12.99,
+    "bsr": 148962,
+    "image_url": "https://m.media-amazon.com/images/I/71XTxeCEK0L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HMVVNYCX",
     "walmart_url": null
   },
   {
@@ -42215,17 +42237,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/71jYQDGGhFL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0CPDPCNM1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HGKWJGD3",
-    "title": "RV Roof Vent Operator Assembly with Knob and Screw, Gray",
-    "type": "candidate",
-    "score": 40.5,
-    "price": 13.99,
-    "bsr": 135155,
-    "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
     "walmart_url": null
   },
   {
@@ -43337,17 +43348,6 @@
     "bsr": 61613,
     "image_url": "https://m.media-amazon.com/images/I/71oCba2RZdL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HPD6PLL7",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HMVVNYCX",
-    "title": "6&quot; RV Vent Fan Blade &amp; 12V D-Shaft Motor Replacement, White Blades",
-    "type": "candidate",
-    "score": 39.25,
-    "price": 12.99,
-    "bsr": 334561,
-    "image_url": "https://m.media-amazon.com/images/I/71XTxeCEK0L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HMVVNYCX",
     "walmart_url": null
   },
   {
@@ -45287,17 +45287,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HQ48G3HF",
-    "title": "Aluminum RV Floor Register 2&quot;x10&quot; with Magnetic Vent Cover, RV Vent Accessories for Inside, Floor Vent Covers for Home, 2 Pack",
-    "type": "candidate",
-    "score": 37.25,
-    "price": 31.99,
-    "bsr": 351862,
-    "image_url": "https://m.media-amazon.com/images/I/61nv6krYqYL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HQ48G3HF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKFY9QRZ",
     "title": "RV Roof Vent Operator Assembly with Knob &amp; Screws, Gray",
     "type": "candidate",
@@ -45658,6 +45647,17 @@
     "bsr": 1889520,
     "image_url": "https://m.media-amazon.com/images/I/91HmpTgw2ML.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H8QN3GQS",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HGKWJGD3",
+    "title": "RV Roof Vent Operator Assembly with Knob and Screw, Gray",
+    "type": "candidate",
+    "score": 36.5,
+    "price": 13.99,
+    "bsr": 156104,
+    "image_url": "https://m.media-amazon.com/images/I/51ChbqpBc+L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HGKWJGD3",
     "walmart_url": null
   },
   {
