@@ -1078,17 +1078,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HNXQVFDC",
-    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
-    "type": "winner",
-    "score": 87.35,
-    "price": 279.95,
-    "bsr": 727230,
-    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HKRLFMQB",
     "title": "11.4&quot; Ultra-Large Monitor Wireless Backup Camera, Magnetic 1s Install",
     "type": "winner",
@@ -1548,6 +1537,17 @@
     "bsr": 417496,
     "image_url": "https://m.media-amazon.com/images/I/51iZGrPJXZL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJN8FCP8",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HNXQVFDC",
+    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
+    "type": "winner",
+    "score": 84.0,
+    "price": 279.95,
+    "bsr": 337557,
+    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
   },
   {
@@ -20262,17 +20262,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 67.0,
-    "price": 269.0,
-    "bsr": 399448,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HDHTDNXB",
     "title": "2 PCS RV Door Window Shade Cover, Hanging Blackout Privacy Curtain for RV Entry Door Window, Oxford Fabric Sunshade with Hook",
     "type": "candidate",
@@ -20292,6 +20281,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71qJW9gSX0L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HBB9KKYK",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "candidate",
+    "score": 66.75,
+    "price": 269.0,
+    "bsr": 250793,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
