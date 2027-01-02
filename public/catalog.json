@@ -1584,17 +1584,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HD6GN86Q",
-    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
-    "type": "winner",
-    "score": 83.85,
-    "price": 429.99,
-    "bsr": 5321,
-    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H8JG1LBY",
     "title": "RV Airflow Compatible with Dometic FreshJet III Fast Cooling RV AC Silencer",
     "type": "winner",
@@ -2915,17 +2904,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HKG7BXY5",
-    "title": "135W Boost Starlink Mini Car Adapter, 12V to 30V, 45W PD + 30W USB, 6.5 FT",
-    "type": "winner",
-    "score": 81.25,
-    "price": 39.99,
-    "bsr": 7375,
-    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HFJGFYMT",
     "title": "Magnetic RV Insulated Door Cover for Winter, Size 28&#x27;&#x27; x 75&#x27;&#x27;",
     "type": "winner",
@@ -3396,6 +3374,17 @@
     "bsr": 453151,
     "image_url": "https://m.media-amazon.com/images/I/716PKInLVIL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJYWMHSX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HD6GN86Q",
+    "title": "BLUETTI Elite 100 mini Portable Power Station for Camping 1004.8Wh 700W LFP",
+    "type": "winner",
+    "score": 80.25,
+    "price": 429.99,
+    "bsr": 6018,
+    "image_url": "https://m.media-amazon.com/images/I/71GLt3VSqTL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HD6GN86Q",
     "walmart_url": null
   },
   {
@@ -4969,6 +4958,17 @@
     "bsr": 49475,
     "image_url": "https://m.media-amazon.com/images/I/81xsQ78S6xL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HC75HVPV",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HKG7BXY5",
+    "title": "135W Boost Starlink Mini Car Adapter, 12V to 30V, 45W PD + 30W USB, 6.5 FT",
+    "type": "should_test",
+    "score": 77.2,
+    "price": 31.99,
+    "bsr": 4101,
+    "image_url": "https://m.media-amazon.com/images/I/61V69AJHLNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HKG7BXY5",
     "walmart_url": null
   },
   {
@@ -9020,17 +9020,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJCRX5PF",
-    "title": "4PCS Rear View Camera Rain Cover, Extra Lens Guard, Curved Camera Protector",
-    "type": "should_test",
-    "score": 67.55,
-    "price": 14.99,
-    "bsr": 1200,
-    "image_url": "https://m.media-amazon.com/images/I/61vNZvzgJyL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJCRX5PF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HH9BYJBB",
     "title": "RV Skirting for Winter - Heavy Duty Insulated Camper Skirt for Travel Trailer,5th Wheel,Motorhome &amp; Class A/B/C,Windproof Waterproof Snowproof Bottom Cover with Lock Cable (2.6ft High, 20ft Length)",
     "type": "should_test",
@@ -9336,6 +9325,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/716ooKpiFzL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF854JLL",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJCRX5PF",
+    "title": "4PCS Rear View Camera Rain Cover, Extra Lens Guard, Curved Camera Protector",
+    "type": "should_test",
+    "score": 67.1,
+    "price": 14.99,
+    "bsr": 1266,
+    "image_url": "https://m.media-amazon.com/images/I/61vNZvzgJyL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJCRX5PF",
     "walmart_url": null
   },
   {
@@ -15950,17 +15950,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HJZSDJZP",
-    "title": "EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output",
-    "type": "should_test",
-    "score": 59.25,
-    "price": 3299.0,
-    "bsr": 7799,
-    "image_url": "https://m.media-amazon.com/images/I/61cmA0DYmzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HJZSDJZP",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HGY3VFMM",
     "title": "FOGATTI RV Furnace 35,000 BTU for Camper, Motorhome, RV Owners",
     "type": "should_test",
@@ -19555,6 +19544,17 @@
     "bsr": 50779,
     "image_url": "https://m.media-amazon.com/images/I/51xxCtHEEmL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HL7CP5QH",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HJZSDJZP",
+    "title": "EF EcoFlow TITAN 5000 Classic Power Station, 5017Wh, 4000W AC Output",
+    "type": "should_test",
+    "score": 52.95,
+    "price": 2399.0,
+    "bsr": 5554,
+    "image_url": "https://m.media-amazon.com/images/I/61cmA0DYmzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HJZSDJZP",
     "walmart_url": null
   },
   {
@@ -26290,17 +26290,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HL8CD5KF",
-    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
-    "type": "candidate",
-    "score": 52.75,
-    "price": 7.99,
-    "bsr": 1771,
-    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HMZ6JR86",
     "title": "RV Camper Cord and Plug Protector for Large 30 &amp; 50 Amp Plugs - Outdoor Electrical Cord Cover -Elevates &amp; Shields Outdoor Ext",
     "type": "candidate",
@@ -26408,6 +26397,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/511x5gG-ywL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HJ13SBVK",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HL8CD5KF",
+    "title": "4pcs Backup Camera rain Shield with Curved Black PVC Canopy and Adhesive Backed mounting",
+    "type": "candidate",
+    "score": 52.5,
+    "price": 7.99,
+    "bsr": 2024,
+    "image_url": "https://m.media-amazon.com/images/I/81GDrj4CUZL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HL8CD5KF",
     "walmart_url": null
   },
   {
@@ -27266,6 +27266,17 @@
     "bsr": 71418,
     "image_url": "https://m.media-amazon.com/images/I/61vgCOUdq1L.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HT12C33W",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HDCSW6BG",
+    "title": "Diesel Heater Hose, Flexible Nylon Air Ducting Black",
+    "type": "candidate",
+    "score": 51.95,
+    "price": 15.29,
+    "bsr": 2673,
+    "image_url": "https://m.media-amazon.com/images/I/81UxHHpcUzL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HDCSW6BG",
     "walmart_url": null
   },
   {
@@ -28212,17 +28223,6 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61dZkotvp-L._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HF4C1QJ7",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HDCSW6BG",
-    "title": "Diesel Heater Hose, Flexible Nylon Air Ducting Black",
-    "type": "candidate",
-    "score": 51.2,
-    "price": 15.29,
-    "bsr": 2749,
-    "image_url": "https://m.media-amazon.com/images/I/81UxHHpcUzL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HDCSW6BG",
     "walmart_url": null
   },
   {
@@ -38368,6 +38368,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0GF27BWJ6",
+    "title": "AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black",
+    "type": "candidate",
+    "score": 44.0,
+    "price": 31.99,
+    "bsr": 5402,
+    "image_url": "https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0GF27BWJ6",
+    "walmart_url": null
+  },
+  {
     "asin": "B0HF87HW8D",
     "title": "RV Sewer Hose 3FT Blue Retractable Waste Tank Hose with Fittings",
     "type": "candidate",
@@ -38695,17 +38706,6 @@
     "bsr": 12489,
     "image_url": "https://m.media-amazon.com/images/I/71PMJJU2LRL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HFJMFC3N",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0GF27BWJ6",
-    "title": "AHD1080P Backup Camera for Cars, CCD Sensor (Outperforms CMOS),Black",
-    "type": "candidate",
-    "score": 43.5,
-    "price": 31.99,
-    "bsr": 5100,
-    "image_url": "https://m.media-amazon.com/images/I/61B+fUgXWvL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0GF27BWJ6",
     "walmart_url": null
   },
   {
