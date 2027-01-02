@@ -1155,17 +1155,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HLSGNQJG",
-    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
-    "type": "winner",
-    "score": 86.55,
-    "price": 199.99,
-    "bsr": 113311,
-    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HCTV77KN",
     "title": "HEECOOMI 2 Magnetic Solar Wireless Backup Camera System, 7&quot; IPS Touchscreen with DVR, Dual Rechargeable IR Night Vision Rear",
     "type": "winner",
@@ -1419,6 +1408,17 @@
     "walmart_url": null
   },
   {
+    "asin": "B0HNXQVFDC",
+    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
+    "type": "winner",
+    "score": 84.5,
+    "price": 279.95,
+    "bsr": 494259,
+    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
+    "walmart_url": null
+  },
+  {
     "asin": "B0H2FTSR68",
     "title": "HUDEX RV Tankless Water Heater, 67,000 BTU, Propane, 4.23 GPM, Black Door | CSA Certified,12V DC, High Altitude Available, In",
     "type": "winner",
@@ -1504,17 +1504,6 @@
     "bsr": 52312,
     "image_url": "https://m.media-amazon.com/images/I/61BLYGlZcHL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HDSFWNN1",
-    "walmart_url": null
-  },
-  {
-    "asin": "B0HNXQVFDC",
-    "title": "SpaceX Mini Satellite Internet Kit 4th Gen – High-Speed, Low Latency Phased Array Antenna – Portable Internet for RV, Camping, Boats, Remote Work &amp; Off-Grid Locations, Compatible with Starlink",
-    "type": "winner",
-    "score": 84.0,
-    "price": 279.95,
-    "bsr": 337557,
-    "image_url": "https://m.media-amazon.com/images/I/614XPu4oPNL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HNXQVFDC",
     "walmart_url": null
   },
   {
@@ -2582,6 +2571,17 @@
     "bsr": null,
     "image_url": "https://m.media-amazon.com/images/I/71sm9kWaTvL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H1HKQBCX",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HLSGNQJG",
+    "title": "Starlink Mini Mount with Magnetic &amp; Suction Cup, 30V Booster &amp; 3m Cable",
+    "type": "winner",
+    "score": 81.75,
+    "price": 199.99,
+    "bsr": 100751,
+    "image_url": "https://m.media-amazon.com/images/I/71M0lnQP9WL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HLSGNQJG",
     "walmart_url": null
   },
   {
@@ -8423,6 +8423,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61PrEBppErL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HL58WNDF",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HF7CSL83",
+    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
+    "type": "should_test",
+    "score": 68.5,
+    "price": 269.0,
+    "bsr": 146879,
+    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
     "walmart_url": null
   },
   {
@@ -20438,17 +20449,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HF7CSL83",
-    "title": "SYLVOX 24 Inch Smart RV TV, 12V DC TV for Camper Truck, 1080P FHD",
-    "type": "candidate",
-    "score": 66.75,
-    "price": 269.0,
-    "bsr": 250793,
-    "image_url": "https://m.media-amazon.com/images/I/71Ijlqszu1L.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HF7CSL83",
-    "walmart_url": null
-  },
-  {
     "asin": "B0HJ2F2Y18",
     "title": "RV Fiberglass Gloss Oil Shine Restorer, RV FiberglassGloss Restorer，A#3 | 100ML Rv Fiberglass Shell Gloss Oil, Rv Fiberglass",
     "type": "candidate",
@@ -21378,7 +21378,7 @@
     "type": "candidate",
     "score": 61.0,
     "price": 329.0,
-    "bsr": 52038,
+    "bsr": 72740,
     "image_url": "https://m.media-amazon.com/images/I/71v5s-TaRqL.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0HLDW924D",
     "walmart_url": null
@@ -35420,17 +35420,6 @@
     "walmart_url": null
   },
   {
-    "asin": "B0HS52BQR4",
-    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
-    "type": "candidate",
-    "score": 46.25,
-    "price": 253.12,
-    "bsr": 772498,
-    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
-    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
-    "walmart_url": null
-  },
-  {
     "asin": "B0H1R45Z29",
     "title": "Anderson Connector 50A 8AWG 20in Pure Tinned Cable with M8 Terminals, 2PCS",
     "type": "candidate",
@@ -42248,6 +42237,17 @@
     "bsr": null,
     "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jQehMeoJL._AC_UL300_SR300,200_.jpg",
     "amazon_url": "https://www.amazon.com/dp/B0H7WN3KG4",
+    "walmart_url": null
+  },
+  {
+    "asin": "B0HS52BQR4",
+    "title": "RV Control System RVMC201B Smart Multiplex Keypad Panel App WiFi Bluetooth",
+    "type": "candidate",
+    "score": 40.5,
+    "price": 253.12,
+    "bsr": 330482,
+    "image_url": "https://m.media-amazon.com/images/I/71uD+-pg6KL.jpg",
+    "amazon_url": "https://www.amazon.com/dp/B0HS52BQR4",
     "walmart_url": null
   },
   {
